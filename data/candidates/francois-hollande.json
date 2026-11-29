@@ -8,8 +8,8 @@
   "couleur": "#FF8080",
   "statutCandidature": "potentiel",
   "candidature": {
-    "texte": "Non déclaré au 13 novembre 2026. Après avoir dit au Point fin août qu'il tirerait « au mois de décembre » les conclusions sur la possibilité d'un rassemblement dont il serait l'expression, François Hollande a refusé de participer à la primaire du camp social-démocrate d'octobre 2026, remportée dès le premier tour par Raphaël Glucksmann. Début novembre, selon l'AFP, il poursuit sa campagne mais repousse sa décision à janvier 2027, son entourage jugeant le paysage « pas encore dégagé » et indiquant qu'il ne se présentera pas « contre » Glucksmann ; son équipe précise qu'il « ne va pas s'autodéclarer candidat ». Il était crédité d'environ 7 à 8 % des intentions de vote. Une association, « Démocratie 2030 », a été créée pour financer sa campagne. Le 19 novembre 2026, sur LCI, il a repoussé sa décision à fin janvier ou début février 2027, laissant à Raphaël Glucksmann le temps de montrer une dynamique, et a indiqué qu'il n'assisterait pas au meeting de lancement de ce dernier le 6 décembre ; face à un éventuel duel Le Pen-Mélenchon, il estime qu'« une solution » devra être proposée, qui apparaîtra en février. Il a jugé qu'avec le programme de Jean-Luc Mélenchon « on va vers l'incident de crédit en deux jours ».",
-    "date": "2026-11-19",
+    "texte": "Non déclaré au 29 novembre 2026. Après avoir dit au Point fin août qu'il tirerait « au mois de décembre » les conclusions sur la possibilité d'un rassemblement dont il serait l'expression, François Hollande a refusé de participer à la primaire du camp social-démocrate d'octobre 2026, remportée dès le premier tour par Raphaël Glucksmann. Début novembre, selon l'AFP, il poursuit sa campagne mais repousse sa décision à janvier 2027, son entourage jugeant le paysage « pas encore dégagé » et indiquant qu'il ne se présentera pas « contre » Glucksmann ; son équipe précise qu'il « ne va pas s'autodéclarer candidat ». Il était crédité d'environ 7 à 8 % des intentions de vote. Une association, « Démocratie 2030 », a été créée pour financer sa campagne. Le 19 novembre 2026, sur LCI, il a repoussé sa décision à fin janvier ou début février 2027, laissant à Raphaël Glucksmann le temps de montrer une dynamique, et a indiqué qu'il n'assisterait pas au meeting de lancement de ce dernier le 6 décembre ; face à un éventuel duel Le Pen-Mélenchon, il estime qu'« une solution » devra être proposée, qui apparaîtra en février. Il a jugé qu'avec le programme de Jean-Luc Mélenchon « on va vers l'incident de crédit en deux jours ». Le 28 novembre 2026 à Verdun, il a redit qu’« au mois de janvier ou février » il y aurait « une prise de décision » ; le même jour, le porte-parole des députés PS Romain Eskenazi a affirmé que Raphaël Glucksmann le soutiendrait s’il tombait à 8 % et que Hollande montait à 15 %.",
+    "date": "2026-11-28",
     "sources": [
       {
         "titre": "Présidentielle : Hollande ne lâche rien, malgré la victoire de Glucksmann",
@@ -52,6 +52,18 @@
         "url": "https://www.bluewin.ch/fr/infos/monde/on-va-vers-l-incident-de-credit-en-deux-jours-hollande-tacle-melenchon-li.3680382",
         "media": "Bluewin (AFP)",
         "date": "2026-11-20"
+      },
+      {
+        "titre": "Présidentielle 2027 : François Hollande prêt à se déclarer candidat ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html",
+        "media": "franceinfo",
+        "date": "2026-11-28"
+      },
+      {
+        "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+        "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html",
+        "media": "franceinfo",
+        "date": "2026-11-28"
       }
     ]
   },

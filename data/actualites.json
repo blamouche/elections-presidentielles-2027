@@ -1,7 +1,96 @@
 {
-  "miseAJour": "2026-11-28",
-  "periode": "2026-11-01/2026-11-28",
+  "miseAJour": "2026-11-29",
+  "periode": "2026-11-01/2026-11-29",
   "items": [
+    {
+      "date": "2026-11-28",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Marine Le Pen rebaptise le RN Jeunes « Jeunes Bleu Marine » et leur demande de ne « jamais » se poser en victimes",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+          "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html",
+          "media": "franceinfo",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "candidats": [
+        "francois-hollande"
+      ],
+      "categorie": "candidature",
+      "titre": "À Verdun, François Hollande annonce une décision sur sa candidature en janvier ou février",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : François Hollande prêt à se déclarer candidat ?",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-francois-hollande-pret-a-se-declarer-candidat_8305059.html",
+          "media": "franceinfo",
+          "date": "2026-11-28"
+        },
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+          "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html",
+          "media": "franceinfo",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "candidats": [
+        "raphael-glucksmann",
+        "francois-hollande"
+      ],
+      "categorie": "candidature",
+      "titre": "Romain Eskenazi (PS) affirme que Glucksmann soutiendrait Hollande s'il tombait à 8 % et Hollande montait à 15 %",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+          "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html",
+          "media": "franceinfo",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "candidats": [
+        "francois-hollande",
+        "gabriel-attal",
+        "dominique-de-villepin"
+      ],
+      "categorie": "autre",
+      "titre": "Hollande, Attal et Villepin débattent de l'Europe à Verdun lors des rencontres des Gracques",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+          "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html",
+          "media": "franceinfo",
+          "date": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "international",
+      "titre": "À Berlin, Jean-Luc Mélenchon appelle à une « remise à plat » de la relation franco-allemande et récuse toute germanophobie",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen appelle les jeunes RN à ne \"jamais\" se poser en \"victimes\"",
+          "url": "https://www.franceinfo.fr/elections/direct-election-presidentielle-raphael-glucksmann-soutiendra-francois-hollande-s-il-se-presente-en-recours_8304636.html",
+          "media": "franceinfo",
+          "date": "2026-11-28"
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "candidats": [
