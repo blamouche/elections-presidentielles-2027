@@ -1,7 +1,95 @@
 {
-  "miseAJour": "2026-11-29",
-  "periode": "2026-11-01/2026-11-29",
+  "miseAJour": "2026-11-30",
+  "periode": "2026-11-01/2026-11-30",
   "items": [
+    {
+      "date": "2026-11-30",
+      "candidats": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "Gérard Larcher réunit Philippe, Attal, Retailleau et Lisnard le 30 novembre au soir pour chercher une « méthode de départage »",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : les candidats du centre et de la droite se réunissent autour de Gérard Larcher pour sortir de l'impasse",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/direct-election-presidentielle-les-candidats-du-centre-et-de-la-droite-se-reunissent-autour-de-gerard-larcher-pour-sortir-de-l-impasse_8306520.html",
+          "media": "franceinfo",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "judiciaire",
+      "titre": "À la foire des Hérolles, Marine Le Pen balaie l'affaire des « fuites » : « Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles »",
+      "sources": [
+        {
+          "titre": "\"Des enquêtes, j'en ai vu un certain nombre tomber dans les poubelles\", affirme Marine Le Pen en pleine affaire des \"fuites\" au profit du RN",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-des-enquetes-j-en-ai-vu-un-certain-nombre-tomber-dans-les-poubelles-affirme-marine-le-pen-en-pleine-affaire-des-fuites-au-profit-du-rn_8306103.html",
+          "media": "franceinfo",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "international",
+      "titre": "Au 20 Heures de France 2, Teddy Riner dit avoir été « mal compris » sur l'envoi de troupes en Ukraine et revendique 500 mesures",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : la campagne de Teddy Riner en pleine polémique après ses propos sur l'Ukraine",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-campagne-de-teddy-riner-en-pleine-polemique-apres-ses-propos-sur-l-ukraine_8306145.html",
+          "media": "franceinfo",
+          "date": "2026-11-29"
+        },
+        {
+          "titre": "VIDEO. \"Je savais que ce n'était pas le même tatami\", reconnaît Teddy Riner après ses débuts en politique et dans la campagne pour la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/video-presidentielle-2027-je-savais-que-ce-n-etait-pas-le-meme-tatami-teddy-riner-revient-sur-les-debuts-de-sa-campagne_8306133.html",
+          "media": "franceinfo",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "candidats": [
+        "eric-zemmour",
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Éric Zemmour se dit « le seul à vouloir l'union des droites » et regrette de ne pas être invité chez Gérard Larcher",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Éric Zemmour se dit \"le seul à vouloir l'union des droites\"",
+          "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/le-grand-enjeu/presidentielle-2027-eric-zemmour-se-dit-le-seul-a-vouloir-l-union-des-droites_8306058.html",
+          "media": "franceinfo",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Alexis Corbière (L'Après) appelle à une « trêve générale » à gauche pour la présidentielle et les législatives de 2027",
+      "sources": [
+        {
+          "titre": "Alexis Corbière appelle à une \"trêve générale\" à gauche \"jusqu'à la victoire totale\" en 2027",
+          "url": "https://www.franceinfo.fr/elections/alexis-corbiere-appelle-a-une-treve-generale-a-gauche-jusqu-a-la-victoire-totale-en-2027_8305455.html",
+          "media": "franceinfo",
+          "date": "2026-11-29"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "candidats": [
