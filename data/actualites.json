@@ -1,7 +1,99 @@
 {
-  "miseAJour": "2026-11-30",
-  "periode": "2026-11-01/2026-11-30",
+  "miseAJour": "2026-12-01",
+  "periode": "2026-11-01/2026-12-01",
   "items": [
+    {
+      "date": "2026-12-01",
+      "candidats": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "Après le dîner chez Gérard Larcher, constat d'échec : « À ce stade, les divergences demeurent » ; Lisnard refuse un débat à quatre sans vote et « se concentre sur [sa] démarche »",
+      "sources": [
+        {
+          "titre": "\"A ce stade, les divergences demeurent\" : Gérard Larcher dresse un constat d'échec après le dîner qu'il a organisé entre les candidats du centre et de la droite à la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/a-ce-stade-les-divergences-demeurent-gerard-larcher-dresse-un-constat-d-echec-apres-le-diner-qu-il-a-organise-entre-les-candidats-du-centre-et-de-la-droite-a-la-presidentielle_8307084.html",
+          "media": "franceinfo",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "candidats": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "candidature",
+      "titre": "Marine Tondelier annonce un accord entre Les Écologistes et LFI pour « faire campagne pour que Jean-Luc Mélenchon gagne » ; les adhérents tranchent du 10 au 13 décembre",
+      "sources": [
+        {
+          "titre": "Marine Tondelier annonce que Les Ecologistes ont conclu un accord avec LFI et souhaite \"faire campagne pour que Jean-Luc Mélenchon gagne\" la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/marine-tondelier-annonce-que-les-ecologistes-ont-conclu-un-accord-avec-lfi-et-souhaite-faire-campagne-pour-que-jean-luc-melenchon-gagne-l-election-presidentielle_8307546.html",
+          "media": "franceinfo",
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "Présidentielle 2027 : \"Les Insoumis n'ont pas demandé aux Ecologistes de se renier\", assure Manuel Bompard",
+          "url": "https://www.franceinfo.fr/politique/la-france-insoumise/presidentielle-2027-les-insoumis-n-ont-pas-demande-aux-ecologistes-de-se-renier-assure-manuel-bompard_8308206.html",
+          "media": "franceinfo",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Dans un entretien à Politico, Emmanuel Macron appelle Donald Trump à ne pas « interférer » dans la présidentielle française",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : le projet d'accord entre les Écologistes et La France insoumise \"respecte tout le monde\", salue Manuel Bompard",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-appelle-donald-trump-a-ne-pas-s-ingerer-dans-l-election-francaise_8307978.html",
+          "media": "franceinfo",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "candidature",
+      "titre": "Le responsable des parrainages de Teddy Riner, Cédric Viot, quitte la campagne après la polémique sur l'Ukraine",
+      "sources": [
+        {
+          "titre": "Le responsable des parrainages en faveur de la candidature de Teddy Riner quitte la campagne présidentielle du judoka",
+          "url": "https://www.franceinfo.fr/elections/le-responsable-des-parrainages-en-faveur-de-la-candidature-de-teddy-riner-quitte-la-campagne-presidentielle-du-judoka_8307162.html",
+          "media": "franceinfo",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "categorie": "sondage",
+      "titre": "Sondage Cluster17-Politico (24-26 novembre) : Le Pen 28,5 à 35 %, Mélenchon 20 à 22 %, Lisnard devant Philippe dans les hypothèses où ils sont tous deux testés",
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : 10404-pres-iv-cluster17-politico-30-novembre.pdf",
+          "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+          "media": "Commission des sondages",
+          "date": "2026-11-30"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "candidats": [
