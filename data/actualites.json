@@ -1,7 +1,113 @@
 {
-  "miseAJour": "2026-12-01",
-  "periode": "2026-11-01/2026-12-01",
+  "miseAJour": "2026-12-02",
+  "periode": "2026-11-01/2026-12-02",
   "items": [
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "ralliement",
+      "titre": "Sur franceinfo, Marine Tondelier dit souscrire à « chaque mot » de l'accord avec LFI, qui prévoit la livraison d'armes à l'Ukraine",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+          "media": "franceinfo",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "marine-le-pen",
+        "edouard-philippe",
+        "david-lisnard",
+        "raphael-glucksmann"
+      ],
+      "categorie": "programme",
+      "titre": "Six des principaux candidats, dont Le Pen, Philippe, Lisnard et Glucksmann, présentent leurs propositions à France Industrie ; Mélenchon absent",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+          "media": "franceinfo",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "candidats": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "Gérard Larcher assure qu'en janvier les quatre choisiront « un seul candidat de la droite et du centre » ; Retailleau juge le dîner « désolant »",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+          "media": "franceinfo",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "programme",
+      "titre": "Une note de l'entourage du ministre du Travail étrille la réforme des retraites du RN ; Jean-Philippe Tanguy veut saisir la Cour de justice de la République",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+          "media": "franceinfo",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Marine Le Pen prononcera un discours dimanche 6 décembre à Rome lors d'un événement de Fratelli d'Italia, le parti de Giorgia Meloni",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : \"L'union, il y a ceux qui en parlent et il y a ceux qui la font\", lance Marine Tondelier, après le rapprochement des Ecologistes et de LFI",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+          "media": "franceinfo",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard",
+        "jean-luc-melenchon",
+        "teddy-riner"
+      ],
+      "categorie": "sondage",
+      "titre": "Sondage Ifop-Fiducial (27-30 novembre) : Le Pen 34 à 39 % ; candidat unique de la droite, Lisnard (22 %) devancerait Mélenchon (20 %) ; Riner 1,5 %",
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : 10405-pres-iv-ifop-1er-decembre.pdf",
+          "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+          "media": "Commission des sondages",
+          "date": "2026-12-01"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "candidats": [
