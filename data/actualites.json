@@ -1,7 +1,190 @@
 {
-  "miseAJour": "2026-12-02",
-  "periode": "2026-11-01/2026-12-02",
+  "miseAJour": "2026-12-03",
+  "periode": "2026-11-01/2026-12-03",
   "items": [
+    {
+      "date": "2026-12-03",
+      "candidats": [
+        "karim-bouamrane",
+        "raphael-glucksmann"
+      ],
+      "categorie": "ralliement",
+      "titre": "Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann, dont il rejoindra le meeting dimanche à La Villette",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+          "media": "LCP",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "judiciaire",
+      "titre": "Enquête de franceinfo : des sociétés liées à Teddy Riner condamnées à payer environ 100 000 € d'impayés ; le candidat n'a pas réagi",
+      "sources": [
+        {
+          "titre": "ENQUÊTE. Factures impayées, entreprises condamnées… Les \"ardoises\" de Teddy Riner",
+          "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-factures-impayees-entreprises-condamnees-les-ardoises-de-teddy-riner_8311605.html",
+          "media": "franceinfo (cellule investigation de Radio France)",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Le président du Medef, Patrick Martin, salue la « philosophie » du programme de David Lisnard et appelle le bloc central à « se réaffirmer »",
+      "sources": [
+        {
+          "titre": "\"La philosophie du programme de David Lisnard s'inscrit dans cette perspective de liberté\" dont \"notre pays a besoin\", selon le président du Medef",
+          "url": "https://www.franceinfo.fr/elections/la-philosophie-du-programme-de-david-lisnard-s-inscrit-dans-cette-perspective-de-liberte-dont-notre-pays-a-besoin-selon-le-president-du-medef_8312337.html",
+          "media": "franceinfo",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "programme",
+      "titre": "Gabriel Attal présente 74 engagements et se donne « jusqu'à Noël » pour décider d'un mode de départage à droite et au centre",
+      "sources": [
+        {
+          "titre": "\"Jusqu'à Noël pour décider\": Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier",
+          "url": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+          "media": "LCP",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "categorie": "candidature",
+      "titre": "Marine Le Pen : « Il n'y a aucune chance que je ne sois pas candidate » ; elle promet un gouvernement « d'union nationale »",
+      "sources": [
+        {
+          "titre": "Dans une interview à \"Valeurs actuelles\", Marine Le Pen assure qu'\"il n'y a aucune chance\" qu'elle ne soit pas candidate à la présidentielle, malgré sa situation judiciaire encore floue",
+          "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
+          "media": "franceinfo",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "jordan-bardella"
+      ],
+      "categorie": "judiciaire",
+      "titre": "Écrits antisémites attribués à Jordan Bardella : le parquet de Paris enquête pour faux et usage de faux après sa plainte",
+      "sources": [
+        {
+          "titre": "Ecrits antisémites attribués à Jordan Bardella : le parquet de Paris ouvre une enquête pour faux et usage de faux après une plainte du président du RN",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html",
+          "media": "franceinfo",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "Édouard Philippe juge que le second quinquennat d'Emmanuel Macron « sera le plus raté de la Ve République »",
+      "sources": [
+        {
+          "titre": "Le second quinquennat d'Emmanuel Macron \"sera le plus raté de la Ve République\", juge Edouard Philippe",
+          "url": "https://www.franceinfo.fr/politique/edouard-philippe/le-second-quinquennat-d-emmanuel-macron-sera-le-plus-rate-de-la-ve-republique-juge-edouard-philippe_8312316.html",
+          "media": "franceinfo",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "candidature",
+      "titre": "Teddy Riner dément tout retrait de sa candidature : « j'irai jusqu'au bout de cette campagne »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : \"J'irai au bout de cette campagne\", assure Teddy Riner, qui dément tout retrait de sa candidature",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+          "media": "franceinfo",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "jordan-bardella"
+      ],
+      "categorie": "autre",
+      "titre": "Après la Martinique, Jordan Bardella arrive en Guadeloupe, où des militants nationalistes contestent sa venue",
+      "sources": [
+        {
+          "titre": "Jordan Bardella en Guadeloupe : une arrivée discrète mais pas inaperçue",
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/jordan-bardella-en-guadeloupe-une-arrivee-discrete-mais-pas-inapercue-1763873.html",
+          "media": "Guadeloupe La 1ère",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "categorie": "sondage",
+      "titre": "Sondage OpinionWay pour RCF et La Vie (25-26 novembre) : Le Pen 33 %, Mélenchon 16 %, Lisnard 11 %, Glucksmann 10 %",
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : 10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+          "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+          "media": "Commission des sondages",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella",
+        "david-lisnard",
+        "bruno-retailleau"
+      ],
+      "categorie": "sondage",
+      "titre": "Baromètre Verian-Figaro Magazine : la cote d'avenir de David Lisnard bondit de 9 points à 32 %, derrière Le Pen (41 %) et Bardella (40 %)",
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : 10407-pres-barometre-politique-verian-le-figaro-magazine-2-decembre.pdf",
+          "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10407-pres-barometre-politique-verian-le-figaro-magazine-2-decembre.pdf",
+          "media": "Commission des sondages",
+          "date": "2026-12-02"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "candidats": [
@@ -35,6 +218,23 @@
           "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
           "media": "franceinfo",
           "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "candidats": [
+        "dominique-de-villepin",
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Dominique de Villepin range David Lisnard parmi les « trois figures populistes » et ne lui donne « aucune chance » de l'emporter",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: pour Dominique de Villepin, David Lisnard n'a 'aucune chance d'arriver au pouvoir'",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
+          "media": "LCP",
+          "date": "2026-12-01"
         }
       ]
     },

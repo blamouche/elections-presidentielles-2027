@@ -1,13 +1,13 @@
 {
   "id": "marine-le-pen",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-03",
   "resume": "Marine Le Pen défend une « Europe des nations » sans sortie de l'UE, une baisse de la contribution française au budget européen et une sortie du commandement intégré de l'OTAN au cours du quinquennat. Sur l'Ukraine, elle annonce la fin de l'aide financière française six mois après son élection tout en proposant de poursuivre la formation de soldats ukrainiens. En septembre 2026, elle a cosigné avec Jordan Bardella un communiqué dénonçant les pressions russes.",
   "axes": {
     "europe": {
       "position": -1,
       "titre": "Europe des nations, contribution européenne réduite",
-      "resume": "Le plan budgétaire présenté le 6 octobre 2026 prévoit une baisse de la contribution française au budget de l'UE (contribution nette plafonnée à 5 Md€/an selon Euronews). Elle promet de réduire la réglementation européenne au « strict minimum », de « stopper » le Pacte vert et de revoir le mandat de la BCE, et demande de reporter l'accord sur le budget 2028-2034. Selon l'Ifri (octobre 2026), le RN n'entend plus sortir de l'UE mais vise à la « transformer de l'intérieur » et à affirmer la primauté du droit national.",
-      "date": "2026-10-17",
+      "resume": "Le plan budgétaire présenté le 6 octobre 2026 prévoit une baisse de la contribution française au budget de l'UE (contribution nette plafonnée à 5 Md€/an selon Euronews). Elle promet de réduire la réglementation européenne au « strict minimum », de « stopper » le Pacte vert et de revoir le mandat de la BCE, et demande de reporter l'accord sur le budget 2028-2034. Selon l'Ifri (octobre 2026), le RN n'entend plus sortir de l'UE mais vise à la « transformer de l'intérieur » et à affirmer la primauté du droit national. Dans Valeurs actuelles (3 décembre 2026), elle annonce que son premier déplacement de présidente serait à Bruxelles, pour reprocher à la Commission européenne de « s'attribuer des compétences que les peuples ont refusé de lui transmettre ».",
+      "date": "2026-12-02",
       "sources": [
         {
           "titre": "Moins de fonds pour l'Ukraine et budget de l'UE en baisse : que changerait une victoire de Le Pen ?",
@@ -32,6 +32,12 @@
           "url": "https://www.ifri.org/sites/default/files/2026-09/ifri_hecker_politique_etrangere_rn_2026.pdf",
           "media": "Ifri (Marc Hecker)",
           "date": "2026-10"
+        },
+        {
+          "titre": "Dans une interview à \"Valeurs actuelles\", Marine Le Pen assure qu'\"il n'y a aucune chance\" qu'elle ne soit pas candidate à la présidentielle, malgré sa situation judiciaire encore floue",
+          "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
+          "media": "franceinfo",
+          "date": "2026-12-02"
         }
       ]
     },

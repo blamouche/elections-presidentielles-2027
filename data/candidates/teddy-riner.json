@@ -8,7 +8,7 @@
   "couleur": "#4A90A4",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Déclaré le 9 novembre 2026 dans une vidéo publiée sur ses réseaux sociaux et un entretien au Parisien (« je suis candidat à l'élection présidentielle »), sous le slogan « La France qu'on veut ». Il se dit « ni de droite, ni de gauche », sans parti, et s'appuie sur un noyau d'une vingtaine de personnalités (société civile, haute fonction publique, anciens ministres, dont l'ex-ministre de la Santé François Braun selon l'AFP). L'association de financement de sa campagne est présidée par l'entrepreneur Philippe Véran. Il doit encore réunir 500 parrainages d'élus avant le 12 mars 2027. Emmanuel Macron a salué sa candidature sur France 5. LCP le classe parmi les candidats déclarés issus de la société civile (liste du 10/11/2026).",
+    "texte": "Déclaré le 9 novembre 2026 dans une vidéo publiée sur ses réseaux sociaux et un entretien au Parisien (« je suis candidat à l'élection présidentielle »), sous le slogan « La France qu'on veut ». Il se dit « ni de droite, ni de gauche », sans parti, et s'appuie sur un noyau d'une vingtaine de personnalités (société civile, haute fonction publique, anciens ministres, dont l'ex-ministre de la Santé François Braun selon l'AFP). L'association de financement de sa campagne est présidée par l'entrepreneur Philippe Véran. Il doit encore réunir 500 parrainages d'élus avant le 12 mars 2027. Emmanuel Macron a salué sa candidature sur France 5. LCP le classe parmi les candidats déclarés issus de la société civile (liste du 10/11/2026). Le 2 décembre 2026, après plusieurs départs dans son équipe, il a démenti sur X vouloir se retirer : « j'irai jusqu'au bout de cette campagne ».",
     "date": "2026-11-09",
     "sources": [
       {
@@ -40,6 +40,12 @@
         "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
         "media": "LCP",
         "date": "2026-11-10"
+      },
+      {
+        "titre": "Présidentielle 2027 : \"J'irai au bout de cette campagne\", assure Teddy Riner, qui dément tout retrait de sa candidature",
+        "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
+        "media": "franceinfo",
+        "date": "2026-12-02"
       }
     ]
   },
@@ -157,7 +163,7 @@
   },
   "parcoursPolitique": [],
   "judiciaire": {
-    "note": "Aucune procédure pénale en cours connue le visant à ce jour. Il a perdu, devant la justice administrative (cour administrative d'appel de Versailles, 15 octobre 2026), un contentieux contre un redressement fiscal : il ne s'agit pas d'une condamnation pénale ni d'une poursuite pour fraude fiscale.",
+    "note": "Aucune procédure pénale en cours connue le visant à ce jour. Il a perdu, devant la justice administrative (cour administrative d'appel de Versailles, 15 octobre 2026), un contentieux contre un redressement fiscal : il ne s'agit pas d'une condamnation pénale ni d'une poursuite pour fraude fiscale. Des sociétés qui lui sont liées ont par ailleurs été condamnées à régler des impayés (litiges commerciaux et civils), selon franceinfo.",
     "affaires": [
       {
         "titre": "Redressement fiscal lié à la société Pullman Limousine (véhicules de luxe, années 2016-2017)",
@@ -296,6 +302,59 @@
             "url": "https://lessentieldeleco.fr/9356-teddy-riner-candidat-epingle-par-le-fisc/",
             "media": "L'Essentiel de l'Éco",
             "date": "2026-11-09"
+          }
+        ]
+      },
+      {
+        "titre": "Factures et loyers impayés de sociétés liées à Teddy Riner",
+        "statut": "autre",
+        "role": "dirigeant ou associé des sociétés condamnées (litiges commerciaux et civils)",
+        "misEnCause": false,
+        "resume": "Selon une enquête de la cellule investigation de Radio France publiée le 3 décembre 2026, des sociétés liées à Teddy Riner ont été condamnées à payer environ 100 000 € d'impayés entre 2020 et 2026 : TR Leader Group (15 000 € à WeGo Productions), FA Company (42 210 € de factures d'un transporteur), et solidairement Tedimar Invest Company et TR Leader Group, caution, pour 54 583 € de loyers d'un associé. Ces décisions visent les sociétés, pas Teddy Riner personnellement, et ne sont pas pénales. Sollicité par franceinfo, il n'a pas souhaité réagir.",
+        "chronologie": [
+          {
+            "date": "2020-12-09",
+            "evenement": "Le tribunal de commerce de Nanterre condamne TR Leader Group à verser 15 000 € à WeGo Productions.",
+            "sources": [
+              {
+                "titre": "ENQUÊTE. Factures impayées, entreprises condamnées… Les \"ardoises\" de Teddy Riner",
+                "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-factures-impayees-entreprises-condamnees-les-ardoises-de-teddy-riner_8311605.html",
+                "media": "franceinfo (cellule investigation de Radio France)",
+                "date": "2026-12-03"
+              }
+            ]
+          },
+          {
+            "date": "2026-03-19",
+            "evenement": "Le tribunal de commerce d'Orléans condamne FA Company pour trois factures impayées (42 210 €).",
+            "sources": [
+              {
+                "titre": "ENQUÊTE. Factures impayées, entreprises condamnées… Les \"ardoises\" de Teddy Riner",
+                "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-factures-impayees-entreprises-condamnees-les-ardoises-de-teddy-riner_8311605.html",
+                "media": "franceinfo (cellule investigation de Radio France)",
+                "date": "2026-12-03"
+              }
+            ]
+          },
+          {
+            "date": "2026-04-07",
+            "evenement": "La cour d'appel de Paris confirme la condamnation solidaire de Tedimar Invest Company et TR Leader Group pour des loyers impayés (54 583 €).",
+            "sources": [
+              {
+                "titre": "ENQUÊTE. Factures impayées, entreprises condamnées… Les \"ardoises\" de Teddy Riner",
+                "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-factures-impayees-entreprises-condamnees-les-ardoises-de-teddy-riner_8311605.html",
+                "media": "franceinfo (cellule investigation de Radio France)",
+                "date": "2026-12-03"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "titre": "ENQUÊTE. Factures impayées, entreprises condamnées… Les \"ardoises\" de Teddy Riner",
+            "url": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-factures-impayees-entreprises-condamnees-les-ardoises-de-teddy-riner_8311605.html",
+            "media": "franceinfo (cellule investigation de Radio France)",
+            "date": "2026-12-03"
           }
         ]
       }
@@ -613,5 +672,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-13"
+  "derniereMiseAJour": "2026-12-03"
 }

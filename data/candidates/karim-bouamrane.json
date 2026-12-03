@@ -6,9 +6,9 @@
   "partiAbrev": "PS",
   "famillePolitique": "gauche",
   "couleur": "#FF8080",
-  "statutCandidature": "declare",
+  "statutCandidature": "retire",
   "candidature": {
-    "texte": "Karim Bouamrane, maire socialiste de Saint-Ouen-sur-Seine, a officialisé sa candidature le 9 juin 2026 sur France Inter (« Moi, Karim Bouamrane, je suis candidat pour la prochaine élection présidentielle »), en se présentant comme un candidat qui « fédère » la gauche non mélenchoniste. Il a refusé de participer à la primaire du pôle socialiste, remportée le 11 octobre 2026 par Raphaël Glucksmann, jugeant notamment « scandaleux » le droit de vote de 15 euros. Fin août, il disait vouloir faire « le point fin octobre » puis se déterminer « au mois de janvier ». Le 9 novembre 2026, sur Sud Radio, il a réaffirmé : « Je suis candidat à l'élection présidentielle », sans se rallier à Glucksmann, et a indiqué que la suite dépendrait de sa position dans les sondages (« On verra »). LCP (10/11/2026) range sa candidature parmi celles dont le maintien reste en suspens. Il devra réunir 500 parrainages avant le 12 mars 2027.",
+    "texte": "Karim Bouamrane, maire socialiste de Saint-Ouen-sur-Seine, a officialisé sa candidature le 9 juin 2026 sur France Inter (« Moi, Karim Bouamrane, je suis candidat pour la prochaine élection présidentielle »), en se présentant comme un candidat qui « fédère » la gauche non mélenchoniste. Il a refusé de participer à la primaire du pôle socialiste, remportée le 11 octobre 2026 par Raphaël Glucksmann, jugeant notamment « scandaleux » le droit de vote de 15 euros. Fin août, il disait vouloir faire « le point fin octobre » puis se déterminer « au mois de janvier ». Le 9 novembre 2026, sur Sud Radio, il a réaffirmé : « Je suis candidat à l'élection présidentielle », sans se rallier à Glucksmann, et a indiqué que la suite dépendrait de sa position dans les sondages (« On verra »). LCP (10/11/2026) range sa candidature parmi celles dont le maintien reste en suspens. Le 3 décembre 2026, sur BFMTV, il a annoncé le retrait de sa candidature et son soutien à Raphaël Glucksmann, « le meilleur candidat pour incarner la social-démocratie » ; il a appelé François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre sa campagne.",
     "date": "2026-06-09",
     "sources": [
       {
@@ -40,6 +40,12 @@
         "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
         "media": "LCP",
         "date": "2026-11-10"
+      },
+      {
+        "titre": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+        "media": "LCP",
+        "date": "2026-12-03"
       }
     ]
   },
@@ -449,5 +455,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-13"
+  "derniereMiseAJour": "2026-12-03"
 }

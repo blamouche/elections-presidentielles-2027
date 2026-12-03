@@ -8,7 +8,7 @@
   "couleur": "#E8556D",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Candidature annoncée le 23 août 2026 au journal de 20 heures de TF1 (« Oui, je suis candidat à l'élection présidentielle »), en s'engageant à participer à la primaire sociale-démocrate et à en respecter le résultat. Après l'abandon à l'été 2026 d'une primaire unitaire de toute la gauche, il remporte dès le premier tour, le 11 octobre 2026, la primaire organisée par le Parti socialiste, Place publique et la Gauche républicaine et socialiste : 66,17 % des suffrages exprimés (79 613 voix, pour 120 787 votants), selon les résultats proclamés par Patrick Mennucci, président de la commission d'organisation de la primaire, devant Olivier Faure (14,46 %), Ségolène Royal (7,62 %), Emmanuel Maurel (5,92 %) et Jérôme Guedj (5,83 %) ; le chiffre de 66,13 % parfois repris ne correspond pas au résultat proclamé. Il exclut tout accord avec La France insoumise. Il est crédité d'environ 9 à 14 % des intentions de vote au premier tour selon les sondages cités par la presse (environ 12 % dans un sondage Ifop pour LCI publié le 3 novembre 2026). Le 7 novembre 2026, dans La Tribune Dimanche, il a rejeté l'idée, prêtée à Emmanuel Macron, d'une large coalition allant de lui à David Lisnard, qui selon lui « décrédibilise la politique » (« Comment imaginer une seconde une fusion entre mon projet et celui de David Lisnard ? »). Au 14 novembre 2026, aucun retrait ni ralliement de candidat de gauche en sa faveur n'était rapporté (LCP) ; sa campagne prépare un meeting présenté comme « le vrai coup d'envoi de la campagne », le 6 décembre 2026 au Paris Event Center. Le 19 novembre 2026, sur franceinfo, il a appelé les militants et électeurs écologistes à le rejoindre après l'ouverture de Marine Tondelier vers Jean-Luc Mélenchon, qu'il a qualifié d'« europhobe », et a invité ses soutiens à son meeting du 6 décembre à La Villette. François Hollande a indiqué le même jour qu'il n'assisterait pas à ce meeting.",
+    "texte": "Candidature annoncée le 23 août 2026 au journal de 20 heures de TF1 (« Oui, je suis candidat à l'élection présidentielle »), en s'engageant à participer à la primaire sociale-démocrate et à en respecter le résultat. Après l'abandon à l'été 2026 d'une primaire unitaire de toute la gauche, il remporte dès le premier tour, le 11 octobre 2026, la primaire organisée par le Parti socialiste, Place publique et la Gauche républicaine et socialiste : 66,17 % des suffrages exprimés (79 613 voix, pour 120 787 votants), selon les résultats proclamés par Patrick Mennucci, président de la commission d'organisation de la primaire, devant Olivier Faure (14,46 %), Ségolène Royal (7,62 %), Emmanuel Maurel (5,92 %) et Jérôme Guedj (5,83 %) ; le chiffre de 66,13 % parfois repris ne correspond pas au résultat proclamé. Il exclut tout accord avec La France insoumise. Il est crédité d'environ 9 à 14 % des intentions de vote au premier tour selon les sondages cités par la presse (environ 12 % dans un sondage Ifop pour LCI publié le 3 novembre 2026). Le 7 novembre 2026, dans La Tribune Dimanche, il a rejeté l'idée, prêtée à Emmanuel Macron, d'une large coalition allant de lui à David Lisnard, qui selon lui « décrédibilise la politique » (« Comment imaginer une seconde une fusion entre mon projet et celui de David Lisnard ? »). Au 14 novembre 2026, aucun retrait ni ralliement de candidat de gauche en sa faveur n'était rapporté (LCP) ; sa campagne prépare un meeting présenté comme « le vrai coup d'envoi de la campagne », le 6 décembre 2026 au Paris Event Center. Le 19 novembre 2026, sur franceinfo, il a appelé les militants et électeurs écologistes à le rejoindre après l'ouverture de Marine Tondelier vers Jean-Luc Mélenchon, qu'il a qualifié d'« europhobe », et a invité ses soutiens à son meeting du 6 décembre à La Villette. François Hollande a indiqué le même jour qu'il n'assisterait pas à ce meeting. Le 3 décembre 2026, le maire PS de Saint-Ouen Karim Bouamrane a retiré sa candidature en sa faveur et annoncé sa présence au meeting du 6 décembre.",
     "date": "2026-08-23",
     "sources": [
       {
@@ -76,6 +76,12 @@
         "url": "https://www.arabnews.fr/france/pr%C3%A9sidentielle-hollande-laisse-%C3%A0-glucksmann-jusqu%C3%A0-f%C3%A9vrier-pour-convaincre-3000674",
         "media": "Arab News en français (AFP)",
         "date": "2026-11-20"
+      },
+      {
+        "titre": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+        "media": "LCP",
+        "date": "2026-12-03"
       }
     ]
   },
@@ -1180,5 +1186,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-20"
+  "derniereMiseAJour": "2026-12-03"
 }
