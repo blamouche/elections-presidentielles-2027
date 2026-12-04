@@ -152,7 +152,7 @@
         }
       ]
     },
-    "resume": "Élu cannois depuis 2001, David Lisnard est maire de Cannes depuis 2014 (réélu en 2020 et en 2026), président de l'agglomération Cannes Pays de Lérins depuis 2017 et président de l'Association des maires de France depuis 2021, poste pour lequel il est candidat à sa réélection au congrès de novembre 2026. Ancien membre du RPR, de l'UMP puis des Républicains, dont il a été vice-président, il a quitté LR fin mars 2026 pour se présenter sous l'étiquette de Nouvelle Énergie, le mouvement qu'il préside. Il défend un programme libéral centré sur une forte baisse de la dépense publique, la réduction des normes et de l'administration, la décentralisation et un durcissement de la politique migratoire et pénale.",
+    "resume": "Élu cannois depuis 2001, David Lisnard est maire de Cannes depuis 2014 (réélu en 2020 et en 2026), président de l'agglomération Cannes Pays de Lérins depuis 2017 et président de l'Association des maires de France depuis 2021 (réélu en novembre 2026). Ancien membre du RPR, de l'UMP puis des Républicains, dont il a été vice-président, il a quitté LR fin mars 2026 pour se présenter sous l'étiquette de Nouvelle Énergie, le mouvement qu'il préside. Il défend un programme libéral centré sur une forte baisse de la dépense publique, la réduction des normes et de l'administration, la décentralisation et un durcissement de la politique migratoire et pénale.",
     "formation": [
       {
         "texte": "Baccalauréat au lycée Bristol de Cannes ; diplômé de l'Institut d'études politiques de Bordeaux (promotion 1992) ; études de droit public à l'université Paris-Panthéon-Assas.",
@@ -201,6 +201,17 @@
             "date": "2026-11-13"
           }
         ]
+      },
+      {
+        "texte": "Gérant de 2014 à 2016 de la boutique familiale de vêtements pour enfants, dont la liquidation a été engagée en 2016. Selon la vérification de franceinfo, l'essentiel des emplois déclarés par David Lisnard relève du secteur public et rien n'établit qu'il ait mené l'entreprise à la perte, sa rentabilité étant déjà faible. Il répond ne pas prétendre être un grand homme d'affaires.",
+        "sources": [
+          {
+            "titre": "Présidentielle 2027 : l'expérience de David Lisnard dans le privé est-elle une réussite ?",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-2027-l-experience-de-david-lisnard-dans-le-prive-est-elle-une-reussite_8301930.html",
+            "media": "franceinfo",
+            "date": "2026-11-26"
+          }
+        ]
       }
     ],
     "sources": [
@@ -221,6 +232,12 @@
         "url": "https://fr.wikipedia.org/wiki/David_Lisnard",
         "media": "Wikipédia",
         "date": "2026-11-13"
+      },
+      {
+        "titre": "Présidentielle 2027 : l'expérience de David Lisnard dans le privé est-elle une réussite ?",
+        "url": "https://www.franceinfo.fr/elections/presidentielle-2027-l-experience-de-david-lisnard-dans-le-prive-est-elle-une-reussite_8301930.html",
+        "media": "franceinfo",
+        "date": "2026-11-26"
       }
     ]
   },
@@ -946,5 +963,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-26"
+  "derniereMiseAJour": "2026-12-04"
 }

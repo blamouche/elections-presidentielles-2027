@@ -1,7 +1,215 @@
 {
-  "miseAJour": "2026-12-03",
-  "periode": "2026-11-01/2026-12-03",
+  "miseAJour": "2026-12-04",
+  "periode": "2026-11-01/2026-12-04",
   "items": [
+    {
+      "date": "2026-12-04",
+      "candidats": [
+        "david-lisnard",
+        "marine-le-pen",
+        "jordan-bardella",
+        "edouard-philippe"
+      ],
+      "categorie": "sondage",
+      "titre": "Baromètre Elabe-Les Échos : David Lisnard gagne 5 points d'image positive et passe troisième, derrière Le Pen et Bardella (34 %)",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: David Lisnard se hisse sur le podium des personnalités politiques préférées des Français, selon un sondage",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-se-hisse-sur-le-podium-des-personnalites-politiques-preferees-des-francais-selon-un-sondage_AV-202612040350.html",
+          "media": "BFMTV",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "candidats": [
+        "dominique-de-villepin"
+      ],
+      "categorie": "programme",
+      "titre": "Dominique de Villepin défend le vote à 16 ans et le vote obligatoire, et de nouvelles élections si le vote blanc atteint 50 %",
+      "sources": [
+        {
+          "titre": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html",
+          "media": "franceinfo",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "candidats": [
+        "raphael-glucksmann",
+        "francois-hollande"
+      ],
+      "categorie": "ralliement",
+      "titre": "Lamia El Aaraje, porte-parole de Raphaël Glucksmann, appelle François Hollande à rejoindre sa campagne",
+      "sources": [
+        {
+          "titre": "DIRECT. Budget 2027: des annonces importantes concernant les lycéens et les étudiants dévoilées lundi par le Premier ministre",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-la-course-a-l-elysee-continue-un-debat-sur-l-intelligence-artificielle-autour-de-cinq-candidats-organise-sur-bfmtv_LN-202612040184.html",
+          "media": "BFMTV (direct)",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Marine Le Pen annonce que, élue, elle dénoncerait la reconnaissance de l'État de Palestine par la France",
+      "sources": [
+        {
+          "titre": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+          "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+          "media": "LCP",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "« Il faut parler à tout le monde, même aux méchants » : à l'international, Marine Le Pen veut renverser la table",
+          "url": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204",
+          "media": "Le Figaro",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [
+        "jordan-bardella"
+      ],
+      "categorie": "autre",
+      "titre": "En Guadeloupe, des manifestants bloquent le convoi de Jordan Bardella, qui dénonce un « guet-apens » et annonce des plaintes",
+      "sources": [
+        {
+          "titre": "Le convoi de Jordan Bardella bloqué en Guadeloupe, le patron du RN dénonce un \"guet-apens\" et dit envisager une plainte \"pour des violences\"",
+          "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html",
+          "media": "franceinfo",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "candidature",
+      "titre": "À Ajaccio, Édouard Philippe écarte un retrait malgré les sondages et se dit favorable à un statut d'autonomie de la Corse",
+      "sources": [
+        {
+          "titre": "Edouard Philippe écarte l'hypothèse d'un retrait de la présidentielle 2027",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/edouard-philippe-ecarte-l-hypothese-d-un-retrait-de-la-presidentielle-2027_8313318.html",
+          "media": "franceinfo",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "\"L'aboutissement du projet d'autonomie avant la fin du quinquennat me paraît peu envisageable\", estime Édouard Philippe en campagne à Ajaccio",
+          "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/l-aboutissement-du-projet-d-autonomie-avant-la-fin-du-quinquennat-me-parait-peu-envisageable-estime-edouard-philippe-en-campagne-a-ajaccio-3460532.html",
+          "media": "France 3 Corse",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [
+        "fabien-roussel"
+      ],
+      "categorie": "candidature",
+      "titre": "Fabien Roussel promet d'être « sur la ligne de départ » ; son premier meeting de campagne a lieu dimanche à Avion",
+      "sources": [
+        {
+          "titre": "Fabien Roussel affirme que le PCF est \"la seule force de gauche avec un plan climat qui trace une trajectoire jusqu'en 2050\"",
+          "url": "https://www.franceinfo.fr/politique/fabien-roussel/un-candidat-unique-de-la-gauche-ca-ne-permet-pas-de-gagner-assure-fabien-roussel-pour-la-presidentielle-2027_8313348.html",
+          "media": "franceinfo",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "DIRECT. Présidentielle 2027 : \"La vie politique est de plus en plus violente\", déplore le ministre des Comptes publics",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html",
+          "media": "franceinfo (direct)",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [],
+      "categorie": "judiciaire",
+      "titre": "Le parquet de Valenciennes ouvre deux enquêtes concernant Sébastien Chenu, président du groupe RN, qui conteste toute infraction",
+      "sources": [
+        {
+          "titre": "Deux enquêtes ouvertes concernant le député RN Sébastien Chenu, notamment pour \"détournement de fonds publics\"",
+          "url": "https://www.franceinfo.fr/politique/front-national/deux-enquetes-ouvertes-concernant-le-depute-rn-sebastien-chenu-notamment-pour-detournement-de-fonds-publics_8313609.html",
+          "media": "franceinfo (avec AFP)",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [],
+      "categorie": "judiciaire",
+      "titre": "Frédéric Chatillon, ex-prestataire du RN, et Axel Loustau, ex-élu FN, placés en garde à vue selon Le Monde",
+      "sources": [
+        {
+          "titre": "Frédéric Chatillon, cet ami gênant que Marine Le Pen ne veut pas lâcher",
+          "url": "https://www.huffingtonpost.fr/politique/article/frederic-chatillon-cet-ami-genant-que-marine-le-pen-ne-veut-pas-lacher_368662.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "Une quarantaine de députés signalent à la justice l'appel de Mathilde Panot aux jeunes à convaincre leurs grands-parents de voter Mélenchon",
+      "sources": [
+        {
+          "titre": "LFI appelle les jeunes à convaincre leurs grands-parents de voter Mélenchon, réactions outrées à droite",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/lfi-appelle-les-jeunes-a-convaincre-leurs-grands-parents-de-voter-melenchon-reactions-outrees-a-droite-8cc155ba182df10bcde501086ec8557e",
+          "media": "AFP / Boursorama",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Des élus RN relaient d'anciens tweets de David Lisnard visant Marine Le Pen ; franceinfo confirme leur authenticité",
+      "sources": [
+        {
+          "titre": "\"Des propos misogynes et orduriers\" : il se passe quelque chose avec les vieux tweets de David Lisnard, relayés en masse par le RN",
+          "url": "https://www.franceinfo.fr/politique/david-lisnard/des-propos-misogynes-et-orduriers-il-se-passe-quelque-chose-avec-les-vieux-tweets-de-david-lisnard-relayes-en-masse-par-le-rn_8312466.html",
+          "media": "franceinfo",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "candidats": [],
+      "categorie": "sondage",
+      "titre": "Sondage Elabe : 70 % des Français jugent cette campagne présidentielle plus violente que les précédentes",
+      "sources": [
+        {
+          "titre": "Le député insoumis Louis Boyard va déposer une proposition de loi pour instaurer le droit de vote à 16 ans (info BFMTV/RMC)",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-presidentielle-2027-edouard-philippe-etrille-le-second-quinquennat-rate-d-emmanuel-macron-et-provoque-la-colere-de-l-entourage-du-president_LN-202612030174.html",
+          "media": "BFMTV (direct)",
+          "date": "2026-12-03"
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "candidats": [
@@ -48,6 +256,39 @@
           "url": "https://www.franceinfo.fr/elections/la-philosophie-du-programme-de-david-lisnard-s-inscrit-dans-cette-perspective-de-liberte-dont-notre-pays-a-besoin-selon-le-president-du-medef_8312337.html",
           "media": "franceinfo",
           "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "international",
+      "titre": "Édouard Philippe veut « changer d'approche » avec l'Algérie et dénoncer l'accord de 1968 sur le séjour des Algériens",
+      "sources": [
+        {
+          "titre": "Présidentielle: Édouard Philippe veut \"changer d'approche\" avec Alger, notamment en dénonçant le traité de 1968",
+          "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-%C3%A9douard-philippe-veut-changer-172857525.html",
+          "media": "BFMTV (via Yahoo Actualités)",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "candidats": [
+        "bruno-retailleau",
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "« On verra » : Bruno Retailleau ne dit pas s'il soutiendrait Édouard Philippe dans un second tour face à Marine Le Pen",
+      "sources": [
+        {
+          "titre": "\"On verra\": Bruno Retailleau n'assure pas Édouard Philippe de son soutien en cas de second tour face à Marine Le Pen",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/on-verra-bruno-retailleau-n-assure-pas-edouard-philippe-de-son-soutien-en-cas-de-second-tour-face-a-marine-le-pen_AV-202612020935.html",
+          "media": "BFMTV",
+          "date": "2026-12-02"
         }
       ]
     },

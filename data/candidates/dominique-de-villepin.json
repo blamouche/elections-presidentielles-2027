@@ -953,19 +953,25 @@
         "id": "droit-vote-16-ans",
         "theme": "institutions-democratie",
         "type": "proposition",
-        "titre": "Droit de vote à 16 ans",
-        "description": "Lors de l'officialisation de sa candidature le 20 novembre 2026, Dominique de Villepin a présenté un projet d'environ 258 propositions comprenant notamment le droit de vote à 16 ans, des référendums réguliers, la nationalisation des autoroutes, la fin des « privilèges » fiscaux et le maintien du déficit sous 3 % (AFP).",
+        "titre": "Droit de vote à 16 ans, vote obligatoire et reconnaissance du vote blanc",
+        "description": "Lors de l'officialisation de sa candidature le 20 novembre 2026, Dominique de Villepin a présenté un projet d'environ 258 propositions comprenant notamment le droit de vote à 16 ans, des référendums réguliers, la nationalisation des autoroutes, la fin des « privilèges » fiscaux et le maintien du déficit sous 3 % (AFP). Le 4 décembre 2026 sur ICI Isère, il se dit aussi favorable au vote obligatoire, sans sanction prévue, et à la reconnaissance du vote blanc, avec de nouvelles élections si celui-ci atteint 50 %.",
         "chiffres": [
           "Âge du droit de vote abaissé de 18 à 16 ans",
           "Projet revendiqué : environ 258 propositions"
         ],
-        "date": "2026-11-20",
+        "date": "2026-12-04",
         "sources": [
           {
             "titre": "Villepin lance son pari présidentiel",
             "url": "https://www.lagazettefrance.fr/article/villepin-lance-son-pari-presidentiel",
             "media": "La Gazette France (AFP)",
             "date": "2026-11-20"
+          },
+          {
+            "titre": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html",
+            "media": "franceinfo",
+            "date": "2026-12-04"
           }
         ],
         "factCheck": {
@@ -980,8 +986,39 @@
             }
           ]
         }
+      },
+      {
+        "id": "bourse-autonomie-18-25-ans",
+        "theme": "pouvoir-achat-social",
+        "type": "proposition",
+        "titre": "Bourse d'autonomie de 400 € par mois de 18 à 25 ans",
+        "description": "Verser une bourse d'autonomie de 400 € par mois entre 18 et 25 ans et créer une garantie d'emploi et de formation pour les jeunes qui ne sont ni en emploi, ni en études, ni en formation.",
+        "chiffres": [
+          "Bourse d'autonomie : 400 € par mois"
+        ],
+        "date": "2026-12-04",
+        "sources": [
+          {
+            "titre": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html",
+            "media": "franceinfo",
+            "date": "2026-12-04"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Aucun chiffrage ni vérification indépendante n'a été trouvé au 4 décembre 2026. L'article consulté ne précise ni les conditions d'attribution, ni l'articulation avec les bourses existantes, ni le financement.",
+          "sources": [
+            {
+              "titre": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
+              "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html",
+              "media": "franceinfo",
+              "date": "2026-12-04"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-21"
+  "derniereMiseAJour": "2026-12-04"
 }

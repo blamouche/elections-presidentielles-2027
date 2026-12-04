@@ -1,6 +1,6 @@
 {
   "id": "marine-le-pen",
-  "derniereMiseAJour": "2026-12-03",
+  "derniereMiseAJour": "2026-12-04",
   "resume": "Marine Le Pen défend une « Europe des nations » sans sortie de l'UE, une baisse de la contribution française au budget européen et une sortie du commandement intégré de l'OTAN au cours du quinquennat. Sur l'Ukraine, elle annonce la fin de l'aide financière française six mois après son élection tout en proposant de poursuivre la formation de soldats ukrainiens. En septembre 2026, elle a cosigné avec Jordan Bardella un communiqué dénonçant les pressions russes.",
   "axes": {
     "europe": {
@@ -44,8 +44,8 @@
     "otan": {
       "position": -1,
       "titre": "Sortie du commandement intégré, maintien dans l'Alliance",
-      "resume": "Le 22 mai 2026, elle écrit sur X : « Nous ne souhaitons pas sortir de l'OTAN. Nous sortirons du commandement intégré de l'OTAN dans le quinquennat », et souhaite réorienter l'organisation vers la lutte contre le fondamentalisme islamique. Le 24 septembre 2026, elle met en garde contre une entrée en guerre de l'OTAN (« ce sera la Troisième Guerre mondiale »).",
-      "date": "2026-05-22",
+      "resume": "Le 22 mai 2026, elle écrit sur X : « Nous ne souhaitons pas sortir de l'OTAN. Nous sortirons du commandement intégré de l'OTAN dans le quinquennat », et souhaite réorienter l'organisation vers la lutte contre le fondamentalisme islamique. Le 24 septembre 2026, elle met en garde contre une entrée en guerre de l'OTAN (« ce sera la Troisième Guerre mondiale »). Le 3 décembre 2026, devant la presse diplomatique, elle précise que la sortie du commandement intégré interviendrait une fois la guerre en Ukraine terminée (Le Figaro).",
+      "date": "2026-12-03",
       "sources": [
         {
           "titre": "Une politique étrangère souverainiste ? Le monde vu par les députés du RN",
@@ -64,6 +64,12 @@
           "url": "https://legrandcontinent.eu/fr/2026/09/28/marine-le-pen-peut-elle-vraiment-rompre-avec-poutine/",
           "media": "Le Grand Continent",
           "date": "2026-09-28"
+        },
+        {
+          "titre": "« Il faut parler à tout le monde, même aux méchants » : à l'international, Marine Le Pen veut renverser la table",
+          "url": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204",
+          "media": "Le Figaro",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -180,8 +186,8 @@
     "proche-orient": {
       "position": -1,
       "titre": "Soutien à Israël, opposée à la reconnaissance palestinienne",
-      "resume": "En juillet 2025, elle juge que « reconnaître aujourd'hui un État palestinien, c'est reconnaître un État Hamas et donc un État terroriste ». Le 25 mars 2026 à l'Assemblée, elle rappelle le droit d'Israël à se défendre au Liban tout en l'appelant à respecter le droit international et à éviter les « dommages collatéraux ». Selon l'Ifri, les dirigeants du RN soutiennent officiellement la solution à deux États.",
-      "date": "2026-03-25",
+      "resume": "En juillet 2025, elle juge que « reconnaître aujourd'hui un État palestinien, c'est reconnaître un État Hamas et donc un État terroriste ». Le 25 mars 2026 à l'Assemblée, elle rappelle le droit d'Israël à se défendre au Liban tout en l'appelant à respecter le droit international et à éviter les « dommages collatéraux ». Selon l'Ifri, les dirigeants du RN soutiennent officiellement la solution à deux États. Le 3 décembre 2026, elle annonce que, élue, elle dénoncerait la reconnaissance de l'État de Palestine, tout en se disant favorable à deux États une fois la Palestine sortie de la main du Hamas.",
+      "date": "2026-12-03",
       "sources": [
         {
           "titre": "Etat de Palestine : les principales réactions à l'annonce de Macron",
@@ -194,6 +200,18 @@
           "url": "https://www.ifri.org/sites/default/files/2026-09/ifri_hecker_politique_etrangere_rn_2026.pdf",
           "media": "Ifri (Marc Hecker)",
           "date": "2026-10"
+        },
+        {
+          "titre": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+          "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+          "media": "LCP",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "« Il faut parler à tout le monde, même aux méchants » : à l'international, Marine Le Pen veut renverser la table",
+          "url": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204",
+          "media": "Le Figaro",
+          "date": "2026-12-04"
         }
       ]
     }

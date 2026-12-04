@@ -1120,7 +1120,7 @@
         "theme": "immigration",
         "type": "proposition",
         "titre": "Diviser par deux l'immigration légale",
-        "description": "Diviser par deux l'immigration légale pour revenir à un niveau « largement inférieur à 200 000 » titres par an : suspension du regroupement familial pendant le quinquennat, dénonciation de l'accord franco-algérien de 1968, hausse effective des droits d'inscription des étudiants extra-européens, liste de pays sûrs votée chaque année et liste européenne commune, suspension des demandes d'asile à Mayotte et en Guyane, quotas pour l'immigration de travail (sans moratoire sur celle-ci).",
+        "description": "Diviser par deux l'immigration légale pour revenir à un niveau « largement inférieur à 200 000 » titres par an : suspension du regroupement familial pendant le quinquennat, dénonciation de l'accord franco-algérien de 1968, hausse effective des droits d'inscription des étudiants extra-européens, liste de pays sûrs votée chaque année et liste européenne commune, suspension des demandes d'asile à Mayotte et en Guyane, quotas pour l'immigration de travail (sans moratoire sur celle-ci). Le 2 décembre 2026, il a de nouveau plaidé pour dénoncer l'accord de 1968 afin de revenir « au droit commun » pour les ressortissants algériens.",
         "chiffres": [
           "Objectif : division par deux de l'immigration légale",
           "Niveau cible : « largement inférieur à 200 000 » titres par an"
@@ -1138,17 +1138,29 @@
             "url": "https://www.edouardphilippe.fr/programme/immigration",
             "media": "Site de campagne d'Édouard Philippe",
             "date": "2026-11-13"
+          },
+          {
+            "titre": "Présidentielle: Édouard Philippe veut \"changer d'approche\" avec Alger, notamment en dénonçant le traité de 1968",
+            "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-%C3%A9douard-philippe-veut-changer-172857525.html",
+            "media": "BFMTV (via Yahoo Actualités)",
+            "date": "2026-12-02"
           }
         ],
         "factCheck": {
           "verdict": "plutot-vrai",
-          "analyse": "Le chiffre invoqué est cohérent avec les statistiques officielles : la DGEF recense 377 462 premiers titres de séjour délivrés en 2025 (données provisoires, +9,2 % sur un an), dont la moitié représente environ 189 000, soit un niveau inférieur à 200 000. La faisabilité n'est pas évaluée : en 2025, les étudiants (31 %), le motif familial (24 %) et le motif humanitaire (23 %) dominent, ce dernier relevant largement d'obligations de protection ; aucune analyse indépendante de la réalisabilité de l'objectif n'a été trouvée.",
+          "analyse": "Le chiffre invoqué est cohérent avec les statistiques officielles : la DGEF recense 377 462 premiers titres de séjour délivrés en 2025 (données provisoires, +9,2 % sur un an), dont la moitié représente environ 189 000, soit un niveau inférieur à 200 000. La faisabilité n'est pas évaluée : en 2025, les étudiants (31 %), le motif familial (24 %) et le motif humanitaire (23 %) dominent, ce dernier relevant largement d'obligations de protection ; aucune analyse indépendante de la réalisabilité de l'objectif n'a été trouvée. Sur l'accord franco-algérien de 1968, Le Club des juristes juge une dénonciation unilatérale juridiquement délicate.",
           "sources": [
             {
               "titre": "Les titres de séjour en 2025 : Les protections subsidiaires ont plus que doublé",
               "url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html",
               "media": "Ministère de l'Intérieur (DGEF)",
               "date": "2026-06-30"
+            },
+            {
+              "titre": "Peut-on vraiment dénoncer le Traité franco-algérien du 27 décembre 1968 ?",
+              "url": "https://www.leclubdesjuristes.com/politique/peut-on-vraiment-denoncer-le-traite-franco-algerien-du-27-decembre-1968-8973/",
+              "media": "Le Club des juristes",
+              "date": "2025-10"
             }
           ]
         }
@@ -1685,8 +1697,49 @@
             }
           ]
         }
+      },
+      {
+        "id": "statut-autonomie-corse",
+        "theme": "institutions-democratie",
+        "type": "proposition",
+        "titre": "Inscrire un statut d'autonomie de la Corse dans la Constitution",
+        "description": "Reprendre, après l'élection, le processus d'autonomie de la Corse s'il n'aboutit pas avant la fin du quinquennat, « pour déterminer la bonne façon d'écrire dans la Constitution ce statut d'autonomie ». En déplacement à Ajaccio le 3 décembre 2026, Édouard Philippe se dit favorable à l'autonomie mais gêné par le terme « communauté », et juge que la dévolution du pouvoir législatif « n'est pas une question simple ».",
+        "chiffres": [],
+        "date": "2026-12-03",
+        "sources": [
+          {
+            "titre": "Autonomie de la Corse : \"Le processus doit être poursuivi et devra être repris\" le cas échéant, estime Édouard Philippe",
+            "url": "https://www.ici.fr/emissions/l-invite-de-la-redaction-ici-rcfm/autonomie-de-la-corse-le-processus-doit-etre-poursuivi-et-devra-etre-repris-le-cas-echeant-estime-edouard-philippe-6587191?at_locale=11",
+            "media": "ICI RCFM",
+            "date": "2026-12-04"
+          },
+          {
+            "titre": "\"L'aboutissement du projet d'autonomie avant la fin du quinquennat me paraît peu envisageable\", estime Édouard Philippe en campagne à Ajaccio",
+            "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/l-aboutissement-du-projet-d-autonomie-avant-la-fin-du-quinquennat-me-parait-peu-envisageable-estime-edouard-philippe-en-campagne-a-ajaccio-3460532.html",
+            "media": "France 3 Corse",
+            "date": "2026-12-03"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "L'engagement ne précise ni le degré d'autonomie ni le contenu du texte. Une révision constitutionnelle suppose que l'Assemblée nationale et le Sénat votent un texte identique : le projet actuel a été adopté par la première et rejeté par le second. Édouard Philippe juge lui-même « peu probable » un accord entre les deux chambres avant l'élection.",
+          "sources": [
+            {
+              "titre": "Autonomie de la Corse : \"Le processus doit être poursuivi et devra être repris\" le cas échéant, estime Édouard Philippe",
+              "url": "https://www.ici.fr/emissions/l-invite-de-la-redaction-ici-rcfm/autonomie-de-la-corse-le-processus-doit-etre-poursuivi-et-devra-etre-repris-le-cas-echeant-estime-edouard-philippe-6587191?at_locale=11",
+              "media": "ICI RCFM",
+              "date": "2026-12-04"
+            },
+            {
+              "titre": "\"L'aboutissement du projet d'autonomie avant la fin du quinquennat me paraît peu envisageable\", estime Édouard Philippe en campagne à Ajaccio",
+              "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/l-aboutissement-du-projet-d-autonomie-avant-la-fin-du-quinquennat-me-parait-peu-envisageable-estime-edouard-philippe-en-campagne-a-ajaccio-3460532.html",
+              "media": "France 3 Corse",
+              "date": "2026-12-03"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-25"
+  "derniereMiseAJour": "2026-12-04"
 }

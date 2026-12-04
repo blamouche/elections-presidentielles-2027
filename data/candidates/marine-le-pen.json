@@ -1038,7 +1038,7 @@
         ],
         "factCheck": {
           "verdict": "trompeur",
-          "analyse": "La mesure est présentée comme une économie budgétaire acquise, alors qu'une baisse de la contribution nécessiterait l'accord des 26 autres États membres et une renégociation des règles européennes, sans garantie de succès selon l'économiste Nathalie Janson et le ministre de l'Économie Roland Lescure. Une réduction des versements toucherait aussi les retours dont bénéficie la France (agriculteurs, entreprises, laboratoires financés par des programmes européens). Le compte rendu de Public Sénat du 6 octobre 2026 attribue à Jordan Bardella un montant de 9 Md€ d'économies sur la contribution à l'UE, sans préciser l'horizon, ce qui rejoint le chiffre de Planet.fr ; l'écart avec les 11,1 Md€ « dès 2027 » rapportés par franceinfo n'a pas pu être résolu faute de document chiffré publié par le RN. Sur la faisabilité, des économistes interrogés par Public Sénat dès 2024 (Jacques Le Cacheux, Eulalia Rubio) rappelaient que le cadre financier pluriannuel ne peut être modifié qu'à l'unanimité au Conseil et qu'un rabais pour la France reporterait la charge sur les autres États membres, ce qui rend la renégociation « presque impossible » avant la prochaine négociation.",
+          "analyse": "La mesure est présentée comme une économie budgétaire acquise, alors qu'une baisse de la contribution nécessiterait l'accord des 26 autres États membres et une renégociation des règles européennes, sans garantie de succès selon l'économiste Nathalie Janson et le ministre de l'Économie Roland Lescure. Une réduction des versements toucherait aussi les retours dont bénéficie la France (agriculteurs, entreprises, laboratoires financés par des programmes européens). Le compte rendu de Public Sénat du 6 octobre 2026 attribue à Jordan Bardella un montant de 9 Md€ d'économies sur la contribution à l'UE, sans préciser l'horizon, ce qui rejoint le chiffre de Planet.fr ; l'écart avec les 11,1 Md€ « dès 2027 » rapportés par franceinfo n'a pas pu être résolu faute de document chiffré publié par le RN. Sur la faisabilité, des économistes interrogés par Public Sénat dès 2024 (Jacques Le Cacheux, Eulalia Rubio) rappelaient que le cadre financier pluriannuel ne peut être modifié qu'à l'unanimité au Conseil et qu'un rabais pour la France reporterait la charge sur les autres États membres, ce qui rend la renégociation « presque impossible » avant la prochaine négociation. Sur le retour financier, franceinfo a vérifié l'affirmation du porte-parole du RN Laurent Jacobelli (« quand on donne 100 à l'Europe, on en reçoit 80 ») : en 2025, la France a versé 23 Md€ et reçu 18 Md€, soit environ 80 %, mais plutôt 70 % (16 Md€) sans le plan de relance européen, exclu des calculs officiels du solde net.",
           "sources": [
             {
               "titre": "\"Ce n'est pas du tout crédible\" : le budget de Marine Le Pen et ses 140 milliards d'économies sous le feu des critiques",
@@ -1063,6 +1063,12 @@
               "url": "https://www.publicsenat.fr/actualites/politique/diminuer-la-part-francaise-au-budget-de-lunion-la-promesse-incertaine-du-rassemblement-national",
               "media": "Public Sénat",
               "date": "2024-06-25"
+            },
+            {
+              "titre": "VRAI OU FAUX. Budget de l'Europe : est-il vrai que quand la France donne 100 euros à l'Europe, elle en reçoit 80 en retour ?",
+              "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-budget-de-l-europe-est-il-vrai-que-la-france-perd-de-l-argent-en-contribuant-a-l-ue_8280254.html",
+              "media": "franceinfo",
+              "date": "2026-11-27"
             }
           ]
         }
@@ -1846,8 +1852,43 @@
             }
           ]
         }
+      },
+      {
+        "id": "denoncer-reconnaissance-palestine",
+        "theme": "europe-international",
+        "type": "proposition",
+        "titre": "Revenir sur la reconnaissance de l'État de Palestine",
+        "description": "Dénoncer la reconnaissance de l'État de Palestine par la France, officialisée le 22 septembre 2025. Devant l'Association de la presse diplomatique, le 3 décembre 2026, Marine Le Pen dit rester favorable à l'existence de deux États et renvoie la reconnaissance au moment où la Palestine « ne sera plus un État terroriste à la main du Hamas ».",
+        "chiffres": [],
+        "date": "2026-12-03",
+        "sources": [
+          {
+            "titre": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+            "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+            "media": "LCP",
+            "date": "2026-12-03"
+          },
+          {
+            "titre": "« Il faut parler à tout le monde, même aux méchants » : à l'international, Marine Le Pen veut renverser la table",
+            "url": "https://www.lefigaro.fr/politique/il-faut-parler-a-tout-le-monde-meme-aux-mechants-a-l-international-marine-le-pen-veut-renverser-la-table-20261204",
+            "media": "Le Figaro",
+            "date": "2026-12-04"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Aucune vérification indépendante de la faisabilité n'a été trouvée au 4 décembre 2026. Sur l'argument invoqué, LCP rappelle que le Hamas n'exerce plus officiellement l'administration de la bande de Gaza depuis juillet, tout en conservant une influence et des capacités armées importantes, et que 157 États reconnaissaient la Palestine après les annonces de septembre 2025.",
+          "sources": [
+            {
+              "titre": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+              "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+              "media": "LCP",
+              "date": "2026-12-03"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-03"
+  "derniereMiseAJour": "2026-12-04"
 }
