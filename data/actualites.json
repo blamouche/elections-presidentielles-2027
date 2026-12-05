@@ -1,7 +1,140 @@
 {
-  "miseAJour": "2026-12-04",
-  "periode": "2026-11-01/2026-12-04",
+  "miseAJour": "2026-12-05",
+  "periode": "2026-11-01/2026-12-05",
   "items": [
+    {
+      "date": "2026-12-05",
+      "candidats": [
+        "jean-luc-melenchon",
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "Jean-Luc Mélenchon tient meeting au Havre ; le maire Édouard Philippe juge ses promesses « extrêmement dangereuse[s] » pour le pays",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon « placerait le pays dans une situation extrêmement dangereuse », estime Edouard Philippe avant le meeting de LFI au Havre",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html",
+          "media": "franceinfo",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "categorie": "autre",
+      "titre": "Le prochain meeting du RN, avec Marine Le Pen et Jordan Bardella, aura lieu à Vannes le 16 janvier, selon franceinfo",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon « placerait le pays dans une situation extrêmement dangereuse », estime Edouard Philippe avant le meeting de LFI au Havre",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html",
+          "media": "franceinfo",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "candidats": [
+        "raphael-glucksmann",
+        "fabien-roussel",
+        "francois-hollande"
+      ],
+      "categorie": "candidature",
+      "titre": "Glucksmann et Roussel tiennent dimanche leur premier grand meeting ; selon Yannick Jadot, François Hollande ne devrait pas venir à celui de Glucksmann",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon « placerait le pays dans une situation extrêmement dangereuse », estime Edouard Philippe avant le meeting de LFI au Havre",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-suivez-la-journee-du-samedi-5-decembre-marquee-par-le-meeting-de-jean-luc-melenchon-au-havre_8315838.html",
+          "media": "franceinfo",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "candidats": [
+        "bruno-retailleau"
+      ],
+      "categorie": "autre",
+      "titre": "Bruno Retailleau saisit le Conseil constitutionnel pour avancer d'une semaine le scrutin (11 et 25 avril au lieu des 18 avril et 2 mai)",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Bruno Retailleau saisit le Conseil constitutionnel sur les dates des premier et second tours qu'il conteste",
+          "url": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-des-premier-et-second-tours-quil-conteste-83685326-f084-11f1-92a4-d1a3d49e8576",
+          "media": "Ouest-France",
+          "date": "2026-12-05"
+        },
+        {
+          "titre": "Bruno Retailleau saisit le Conseil Constitutionnel sur les dates de la présidentielle",
+          "url": "https://www.europe1.fr/politique/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle-1251743",
+          "media": "Europe 1",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "candidats": [
+        "marine-le-pen",
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ],
+      "categorie": "programme",
+      "titre": "Débat BFMTV sur l'IA : Retailleau veut supprimer 150 000 postes de fonctionnaires, Glucksmann s'y oppose ; Le Pen et Attal misent sur la formation",
+      "sources": [
+        {
+          "titre": "Intelligence artificielle : les Français entre craintes et espoirs, le sujet s'invite dans le débat pour la présidentielle 2027",
+          "url": "https://www.franceinfo.fr/internet/intelligence-artificielle/intelligence-artificielle-les-francais-entre-craintes-et-espoirs-le-sujet-s-invite-dans-le-debat-pour-la-presidentielle-2027_8315340.html",
+          "media": "franceinfo",
+          "date": "2026-12-04"
+        },
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen dénonce « une stratégie de la tension de LFI » après le blocage du convoi de Jordan Bardella en Guadeloupe",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html",
+          "media": "franceinfo",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "categorie": "autre",
+      "titre": "Après le blocage du convoi de Jordan Bardella en Guadeloupe, Marine Le Pen dénonce « une stratégie de la tension de LFI »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen dénonce « une stratégie de la tension de LFI » après le blocage du convoi de Jordan Bardella en Guadeloupe",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html",
+          "media": "franceinfo",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "Gérald Darmanin exhorte Édouard Philippe, en recul dans les sondages, à « sort[ir] ses tripes » et à s'emparer de la droite sociale",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen dénonce « une stratégie de la tension de LFI » après le blocage du convoi de Jordan Bardella en Guadeloupe",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html",
+          "media": "franceinfo",
+          "date": "2026-12-04"
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "candidats": [
