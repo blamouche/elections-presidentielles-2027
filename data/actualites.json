@@ -1,7 +1,84 @@
 {
-  "miseAJour": "2026-12-05",
-  "periode": "2026-11-01/2026-12-05",
+  "miseAJour": "2026-12-06",
+  "periode": "2026-11-01/2026-12-06",
   "items": [
+    {
+      "date": "2026-12-06",
+      "candidats": [
+        "david-lisnard",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "edouard-philippe"
+      ],
+      "categorie": "sondage",
+      "titre": "Baromètre Toluna Harris Interactive (M6, RTL, L'Express) : David Lisnard monte à 16-18 % et fait jeu égal (50-50) avec Marine Le Pen au second tour ; Le Pen 31-33 %, Mélenchon 17-18 %, Philippe recule à 6-8 %",
+      "sources": [
+        {
+          "titre": "Intentions de vote à l'élection présidentielle – Vague 11 – 7 décembre 2026 (rapport Toluna Harris Interactive pour M6, RTL et L'Express)",
+          "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+          "media": "Toluna Harris Interactive",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "candidats": [
+        "raphael-glucksmann",
+        "karim-bouamrane",
+        "francois-hollande",
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "candidature",
+      "titre": "Raphaël Glucksmann tient à Paris son premier grand meeting, avec Olivier Faure et Emmanuel Grégoire ; programme annoncé pour janvier, Les Écologistes appelés à voter la semaine prochaine sur un ralliement à Mélenchon",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Raphaël Glucksmann joue gros pour son premier meeting à Paris",
+          "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
+          "media": "France 24",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "candidats": [
+        "fabien-roussel"
+      ],
+      "categorie": "candidature",
+      "titre": "Fabien Roussel tient son premier meeting de campagne à Avion (Pas-de-Calais), au même moment que celui de Raphaël Glucksmann",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Raphaël Glucksmann joue gros pour son premier meeting à Paris",
+          "url": "https://www.france24.com/fr/france/20261206-pr%C3%A9sidentielle-2027-rapha%C3%ABl-glucksmann-joue-gros-pour-son-premier-meeting-%C3%A0-paris",
+          "media": "France 24",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Marine Le Pen invitée à Atreju, la fête de Fratelli d'Italia à Rome, où une rencontre avec Giorgia Meloni est prévue, malgré son intention affichée de ne pas faire campagne à l'étranger",
+      "sources": [
+        {
+          "titre": "Marine Le Pen sera l'invitée vedette du parti de Giorgia Meloni dimanche à Rome",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/04/marine-le-pen-sera-linvitee-vedette-du-parti-de-giorgia-meloni-dimanche-a-rome-WDH2SRCAPVEEJEKLCQW3OXLGX4/",
+          "media": "DH (AFP)",
+          "date": "2026-12-04"
+        },
+        {
+          "titre": "Le Pen to share Rome stage with Meloni despite ruling out foreign campaign trips",
+          "url": "https://www.euronews.com/2026/12/02/le-pen-to-share-rome-stage-with-meloni-despite-ruling-out-foreign-campaign-trips",
+          "media": "Euronews",
+          "date": "2026-12-02"
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "candidats": [

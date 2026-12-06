@@ -1,6 +1,495 @@
 {
-  "derniereMiseAJour": "2026-12-05",
+  "derniereMiseAJour": "2026-12-06",
   "sondages": [
+    {
+      "id": "harris-2026-12-03-t1",
+      "institut": "Toluna Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "terrainDebut": "2026-12-02",
+      "terrainFin": "2026-12-03",
+      "publication": "2026-12-06",
+      "echantillon": 2103,
+      "methode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "tour": 1,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 (Attal, Philippe et Tondelier) : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Gabriel Attal, Éric Zemmour, Bruno Retailleau, Dominique de Villepin, Nathalie Arthaud, Fabien Roussel, Marine Tondelier, Nicolas Dupont-Aignan, Teddy Riner",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 31
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 17
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 16
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 9
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 6
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 5
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 5
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 4
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 1
+            },
+            {
+              "candidat": "Marine Tondelier",
+              "id": "marine-tondelier",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 2 (Attal et Philippe, sans Tondelier) : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Gabriel Attal, Éric Zemmour, Bruno Retailleau, Dominique de Villepin, Nathalie Arthaud, Fabien Roussel, Nicolas Dupont-Aignan, Teddy Riner",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 31
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 17
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 16
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 10
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 6
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 5
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 5
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 4
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 3 (Philippe candidat unique du centre, avec Tondelier) : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Éric Zemmour, Bruno Retailleau, Dominique de Villepin, Nathalie Arthaud, Fabien Roussel, Marine Tondelier, Nicolas Dupont-Aignan, Teddy Riner",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 32
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 18
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 18
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 10
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 8
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 3
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 1
+            },
+            {
+              "candidat": "Marine Tondelier",
+              "id": "marine-tondelier",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 4 (Philippe candidat unique du centre, sans Tondelier) : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Bruno Retailleau, Éric Zemmour, Fabien Roussel, Dominique de Villepin, Nathalie Arthaud, Nicolas Dupont-Aignan, Teddy Riner",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 32
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 18
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 17
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 10
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 8
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 4
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 5 (Attal candidat unique du centre, avec Tondelier) : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Gabriel Attal, Bruno Retailleau, Éric Zemmour, Fabien Roussel, Dominique de Villepin, Nathalie Arthaud, Marine Tondelier, Nicolas Dupont-Aignan, Teddy Riner",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 33
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 17
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 16
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 11
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 6
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 5
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Marine Tondelier",
+              "id": "marine-tondelier",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 6 (Attal candidat unique du centre, sans Tondelier) : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Gabriel Attal, Bruno Retailleau, Éric Zemmour, Fabien Roussel, Dominique de Villepin, Nathalie Arthaud, Nicolas Dupont-Aignan, Teddy Riner",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 33
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 18
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 17
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 11
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 6
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 4
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            }
+          ]
+        }
+      ],
+      "note": "Vague 11 du baromètre (rapport daté du 7 décembre 2026, en ligne dès le 6) ; David Lisnard à 16-18 % selon les hypothèses (+5 points par rapport à la vague des 18-19 novembre dans l'hypothèse 1).",
+      "sources": [
+        {
+          "titre": "Intentions de vote à l'élection présidentielle – Vague 11 – 7 décembre 2026 (rapport Toluna Harris Interactive pour M6, RTL et L'Express)",
+          "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+          "media": "Toluna Harris Interactive",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "harris-2026-12-03-t2",
+      "institut": "Toluna Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "terrainDebut": "2026-12-02",
+      "terrainFin": "2026-12-03",
+      "publication": "2026-12-06",
+      "echantillon": 2103,
+      "methode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "tour": 2,
+      "hypotheses": [
+        {
+          "label": "Le Pen / Mélenchon",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 69
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 31
+            }
+          ]
+        },
+        {
+          "label": "Le Pen / Lisnard",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 50
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 50
+            }
+          ]
+        }
+      ],
+      "note": "Vague 11 du baromètre ; deux duels testés.",
+      "sources": [
+        {
+          "titre": "Intentions de vote à l'élection présidentielle – Vague 11 – 7 décembre 2026 (rapport Toluna Harris Interactive pour M6, RTL et L'Express)",
+          "url": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf",
+          "media": "Toluna Harris Interactive",
+          "date": "2026-12-06"
+        }
+      ]
+    },
     {
       "id": "opinionway-rcf-2026-11-26",
       "institut": "OpinionWay",
