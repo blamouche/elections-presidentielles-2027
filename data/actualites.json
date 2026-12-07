@@ -1,7 +1,83 @@
 {
-  "miseAJour": "2026-12-06",
-  "periode": "2026-11-01/2026-12-06",
+  "miseAJour": "2026-12-07",
+  "periode": "2026-11-01/2026-12-07",
   "items": [
+    {
+      "date": "2026-12-07",
+      "candidats": [
+        "edouard-philippe",
+        "dominique-de-villepin",
+        "bruno-retailleau",
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "eric-zemmour",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "Huit candidats passent un grand oral devant l'Association de la presse présidentielle ; Édouard Philippe juge « dangereux » de privatiser l'audiovisuel public",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+          "media": "franceinfo",
+          "date": "2026-12-07"
+        },
+        {
+          "titre": "Présidentielle 2027, les candidats face aux journalistes de la presse présidentielle - 07/12/2026",
+          "url": "https://lcp.fr/programmes/evenements/presidentielle-2027-les-candidats-face-aux-journalistes-de-la-presse",
+          "media": "LCP",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "candidats": [],
+      "categorie": "sondage",
+      "titre": "Sondage Ifop pour l'Association de la presse présidentielle : 68 % des Français estiment que la liberté des médias s'est dégradée depuis 2017",
+      "sources": [
+        {
+          "titre": "Depuis l’élection d’Emmanuel Macron, deux Français sur trois estiment que la liberté des médias s’est dégradée",
+          "url": "https://lcp.fr/actualites/depuis-l-election-d-emmanuel-macron-deux-francais-sur-trois-estiment-que-la-liberte-des",
+          "media": "LCP",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "ralliement",
+      "titre": "Le député et ancien ministre Guillaume Kasbarian (Renaissance) rallie David Lisnard et rejoint Nouvelle Énergie",
+      "sources": [
+        {
+          "titre": "Présidentielle: le député et ancien ministre macroniste Guillaume Kasbarian rejoint les rangs de David Lisnard",
+          "url": "https://lcp.fr/actualites/presidentielle-le-depute-et-ancien-ministre-macroniste-guillaume-kasbarian-rejoint-les",
+          "media": "LCP",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "candidats": [
+        "natacha-polony",
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Natacha Polony exclut d'entrer dans un gouvernement RN en cas de victoire de Marine Le Pen",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : Edouard Philippe estime que vendre ou privatiser l'audiovisuel public serait \"dangereux\", lors de son oral devant les journalistes",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-principaux-candidats-dont-marine-le-pen-et-jean-luc-melenchon-passent-un-grand-oral-sur-leur-rapport-a-la-presse_8317764.html",
+          "media": "franceinfo",
+          "date": "2026-12-07"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "candidats": [
