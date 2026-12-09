@@ -1,7 +1,45 @@
 {
-  "miseAJour": "2026-12-08",
-  "periode": "2026-11-01/2026-12-08",
+  "miseAJour": "2026-12-09",
+  "periode": "2026-11-01/2026-12-09",
   "items": [
+    {
+      "date": "2026-12-09",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "programme",
+      "titre": "Dans un entretien au Grand Continent, Marine Le Pen se dit favorable au retour du septennat et exclut un troisième mandat",
+      "sources": [
+        {
+          "titre": "Comment Marine Le Pen veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-09"
+        },
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen favorable au retour du septennat",
+          "url": "https://www.cnews.fr/france/2026-12-09/presidentielle-2027-marine-le-pen-favorable-au-retour-du-septennat-1969015",
+          "media": "CNEWS",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "programme",
+      "titre": "Édouard Philippe publie « Le Pari de la vérité » (JC Lattès, 192 pages, 9,90 €), livre-programme de campagne",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Édouard Philippe mise-t-il sur son livre-programme pour relancer sa campagne ?",
+          "url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-edouard-philippe-mise-t-il-sur-son-livre-programme-pour-relancer-sa-campagne",
+          "media": "Sud Radio",
+          "date": "2026-12-09"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "candidats": [
