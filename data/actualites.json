@@ -1,7 +1,66 @@
 {
-  "miseAJour": "2026-12-10",
-  "periode": "2026-11-01/2026-12-10",
+  "miseAJour": "2026-12-11",
+  "periode": "2026-11-01/2026-12-11",
   "items": [
+    {
+      "date": "2026-12-11",
+      "candidats": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Bruno Retailleau, sur ICI Nord, réaffirme qu'« il faudra un seul candidat » de la droite et du centre pour éviter un duel Mélenchon - Le Pen",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html",
+          "media": "franceinfo",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Invité de « L'Heure de vérité » sur France 2, David Lisnard défend un projet de « rupture » libérale : Sécurité sociale ouverte au privé, « crédits éducation » à la place de la carte scolaire, déchéance de nationalité pour des délinquants récemment naturalisés ; il maintient son soutien à une primaire de la droite et du centre",
+      "sources": [
+        {
+          "titre": "« Je suis le meilleur antidote à tous les extrêmes » : les séquences à retenir du passage de David Lisnard dans L'Heure de vérité sur France 2",
+          "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
+          "media": "franceinfo",
+          "date": "2026-12-10"
+        },
+        {
+          "titre": "DIRECT. Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html",
+          "media": "franceinfo",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "raphael-glucksmann"
+      ],
+      "categorie": "sondage",
+      "titre": "Sondage Ifop-Fiducial (LCI, Sud Radio, 7-9 décembre) : Le Pen 31 %, Mélenchon 18 %, Lisnard 17 % dans l'offre élargie ; au second tour, Lisnard et Le Pen à égalité (50-50)",
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : Ifop-Fiducial pour LCI et Sud Radio, 10 décembre 2026 (étude n°123014)",
+          "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+          "media": "Commission des sondages",
+          "date": "2026-12-10"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "candidats": [

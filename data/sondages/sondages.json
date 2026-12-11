@@ -1,6 +1,400 @@
 {
-  "derniereMiseAJour": "2026-12-10",
+  "derniereMiseAJour": "2026-12-11",
   "sondages": [
+    {
+      "id": "ifop-2026-12-09-t1",
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI, Sud Radio",
+      "terrainDebut": "2026-12-07",
+      "terrainFin": "2026-12-09",
+      "publication": "2026-12-10",
+      "echantillon": 1884,
+      "methode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "tour": 1,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 (offre élargie) : Arthaud (LO), Mélenchon (LFI), Roussel (PCF), Tondelier (LE), Glucksmann (PP), Attal (RE), Philippe (HOR), de Villepin (LFH), Retailleau (LR), Lisnard (NE), Dupont-Aignan (DLF), Le Pen (RN), Zemmour (REC), Polony (NSLF), Riner (SE)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 31
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 18
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 17
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 10
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 7
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 3
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 3
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 2
+            },
+            {
+              "candidat": "Marine Tondelier",
+              "id": "marine-tondelier",
+              "pct": 1.5
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 1.5
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1.5
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1.5
+            },
+            {
+              "candidat": "Natacha Polony",
+              "id": "natacha-polony",
+              "pct": 1
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 0,
+              "pctPublie": "-"
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 2 (quatre candidats de la droite et du centre) : Arthaud (LO), Mélenchon (LFI), Roussel (PCF), Glucksmann (PP), Attal (RE), Philippe (HOR), de Villepin (LFH), Retailleau (LR), Lisnard (NE), Dupont-Aignan (DLF), Le Pen (RN), Zemmour (REC)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 32
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 18.5
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 18
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 11
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 7
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 3
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 3
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 2
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 0.5
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 3 (Philippe et Lisnard) : Arthaud (LO), Mélenchon (LFI), Roussel (PCF), Glucksmann (PP), Philippe (HOR), de Villepin (LFH), Lisnard (NE), Dupont-Aignan (DLF), Le Pen (RN), Zemmour (REC)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 32
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 19
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 18.5
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 12
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 9
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 3
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 3
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 0.5
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 4 (Philippe candidat unique de la droite et du centre) : Arthaud (LO), Mélenchon (LFI), Roussel (PCF), Glucksmann (PP), Philippe (HOR), Dupont-Aignan (DLF), Le Pen (RN), Zemmour (REC)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 35
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 20
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 17
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 15.5
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 5
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 3.5
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 3
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 5 (Lisnard candidat unique de la droite et du centre) : Arthaud (LO), Mélenchon (LFI), Roussel (PCF), Glucksmann (PP), Lisnard (NE), Dupont-Aignan (DLF), Le Pen (RN), Zemmour (REC)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 32
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 23
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 21
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 15
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 3.5
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 3
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 0.5
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : Ifop-Fiducial pour LCI et Sud Radio, 10 décembre 2026 (étude n°123014)",
+          "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+          "media": "Commission des sondages",
+          "date": "2026-12-10"
+        }
+      ],
+      "note": "1 884 inscrits extraits d'un échantillon de 2 020 personnes ; un score publié « - » (Arthaud, hypothèse 1) est codé 0 et affiché « - »."
+    },
+    {
+      "id": "ifop-2026-12-09-t2",
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI, Sud Radio",
+      "terrainDebut": "2026-12-07",
+      "terrainFin": "2026-12-09",
+      "publication": "2026-12-10",
+      "echantillon": 1884,
+      "methode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "tour": 2,
+      "hypotheses": [
+        {
+          "label": "Mélenchon / Le Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 67
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 33
+            }
+          ]
+        },
+        {
+          "label": "Glucksmann / Le Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 56
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 44
+            }
+          ]
+        },
+        {
+          "label": "Philippe / Le Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 57
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 43
+            }
+          ]
+        },
+        {
+          "label": "Lisnard / Le Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 50
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 50
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : Ifop-Fiducial pour LCI et Sud Radio, 10 décembre 2026 (étude n°123014)",
+          "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2454",
+          "media": "Commission des sondages",
+          "date": "2026-12-10"
+        }
+      ]
+    },
     {
       "id": "odoxa-2026-12-03-t1",
       "institut": "Odoxa",
