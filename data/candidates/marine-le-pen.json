@@ -8,7 +8,7 @@
   "couleur": "#0D2C54",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Candidature annoncée le 7 juillet 2026 au journal de 20 heures de TF1 (« Ce soir, je suis candidate à l'élection présidentielle »), quelques heures après sa condamnation en appel dans l'affaire des assistants parlementaires européens du FN ; elle a annoncé le même soir un pourvoi en cassation, qui suspend l'exécution de la peine, et a indiqué que Jordan Bardella mènerait campagne à ses côtés et serait son Premier ministre en cas de victoire. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » ; des questions prioritaires de constitutionnalité doivent être examinées le 16 décembre 2026. Son éligibilité fait l'objet d'un débat juridique ; c'est le Conseil constitutionnel qui arrêtera la liste des candidats (au plus tard le 26 mars 2027). Slogan de campagne : « Pour la France, la Renaissance ». Dans Valeurs actuelles (daté du 3 décembre 2026), elle affirme qu'« il n'y a aucune chance » qu'elle ne soit pas candidate, maintient son intention de nommer Jordan Bardella à Matignon et annonce un gouvernement « d'union nationale » ouvert à d'autres formations que le RN.",
+    "texte": "Candidature annoncée le 7 juillet 2026 au journal de 20 heures de TF1 (« Ce soir, je suis candidate à l'élection présidentielle »), quelques heures après sa condamnation en appel dans l'affaire des assistants parlementaires européens du FN ; elle a annoncé le même soir un pourvoi en cassation, qui suspend l'exécution de la peine, et a indiqué que Jordan Bardella mènerait campagne à ses côtés et serait son Premier ministre en cas de victoire. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » et prévoit d'examiner le pourvoi le 4 mars 2027 si les QPC ne sont pas transmises ; des questions prioritaires de constitutionnalité doivent être examinées le 16 décembre 2026. Son éligibilité fait l'objet d'un débat juridique ; c'est le Conseil constitutionnel qui arrêtera la liste des candidats (au plus tard le 26 mars 2027). Slogan de campagne : « Pour la France, la Renaissance ». Dans Valeurs actuelles (daté du 3 décembre 2026), elle affirme qu'« il n'y a aucune chance » qu'elle ne soit pas candidate, maintient son intention de nommer Jordan Bardella à Matignon et annonce un gouvernement « d'union nationale » ouvert à d'autres formations que le RN.",
     "date": "2026-07-07",
     "sources": [
       {
@@ -52,6 +52,12 @@
         "url": "https://www.franceinfo.fr/elections/dans-une-interview-a-valeurs-actuelles-marine-le-pen-assure-qu-il-n-y-a-aucune-chance-qu-elle-ne-soit-pas-candidate-a-la-presidentielle-malgre-sa-situation-judiciaire-encore-floue_8311275.html",
         "media": "franceinfo",
         "date": "2026-12-02"
+      },
+      {
+        "titre": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+        "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html",
+        "media": "franceinfo",
+        "date": "2026-12-10"
       }
     ]
   },
@@ -482,7 +488,7 @@
         "titre": "Affaire des assistants parlementaires européens du Front national",
         "statut": "condamnation-non-definitive",
         "role": "prévenue",
-        "resume": "Il est reproché au Front national (devenu RN) et à plusieurs de ses élus d'avoir rémunéré avec des fonds du Parlement européen des assistants parlementaires travaillant en réalité pour le parti, entre 2004 et 2016. Le 31 mars 2025, le tribunal correctionnel de Paris a condamné Marine Le Pen pour détournement de fonds publics à quatre ans d'emprisonnement dont deux ans ferme aménageables sous bracelet électronique, 100 000 euros d'amende et cinq ans d'inéligibilité avec exécution provisoire ; le parti a été condamné à 2 millions d'euros d'amende dont 1 million avec sursis. Le procès en appel s'est tenu devant la cour d'appel de Paris du 13 janvier au 12 février 2026 (Marine Le Pen, le RN et onze autres prévenus). Le parquet général a requis le 3 février 2026 quatre ans de prison dont un ferme et cinq ans d'inéligibilité sans exécution provisoire. Le 7 juillet 2026, la cour d'appel de Paris l'a déclarée coupable (emplois de Guillaume L'Huillier, Micheline Bruna, Thierry Légier et Catherine Griset notamment, préjudice total du Parlement européen évalué à 2,8 millions d'euros pour 2004-2016) et l'a condamnée à trois ans d'emprisonnement dont deux avec sursis (l'année ferme sous forme de détention à domicile sous surveillance électronique), 100 000 euros d'amende et 45 mois d'inéligibilité dont 30 avec sursis, soit 15 mois ferme considérés comme déjà exécutés depuis le 31 mars 2025 ; le RN a été condamné à 2 millions d'euros d'amende dont 1 million avec sursis et à la confiscation d'un million d'euros. Marine Le Pen a formé un pourvoi en cassation (13 pourvois enregistrés entre le 7 et le 17 juillet 2026), qui suspend l'exécution de l'arrêt. Le parquet général a renoncé le 15 juillet 2026 à former un pourvoi. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » ; les mémoires ont été déposés le 15 octobre 2026 et la Cour a désigné deux conseillers rapporteurs et deux avocats généraux. Une dizaine de QPC déposées par la défense (contestant notamment l'application du délit de détournement de fonds publics aux députés européens) seront examinées à l'audience de la chambre criminelle du 16 décembre 2026, la décision sur leur transmission étant « en principe rendue le jour-même » ; en cas de transmission au Conseil constitutionnel, une décision serait attendue au plus tard le 16 mars 2027, selon Le Club des juristes. La date de l'audience sur le fond des pourvois n'est pas connue au 13 novembre 2026 ; la Cour maintient l'objectif d'une décision avant le premier tour. Des juristes divergent sur l'effet du pourvoi sur son éligibilité : le magistrat honoraire Didier Guérin estime que l'exécution provisoire de première instance s'applique de nouveau, le procureur général près la Cour de cassation Rémy Heitz soutient le contraire ; le Conseil constitutionnel, qui arrête la liste des candidats, tranchera. Au 13 novembre 2026, la condamnation n'est pas définitive.",
+        "resume": "Il est reproché au Front national (devenu RN) et à plusieurs de ses élus d'avoir rémunéré avec des fonds du Parlement européen des assistants parlementaires travaillant en réalité pour le parti, entre 2004 et 2016. Le 31 mars 2025, le tribunal correctionnel de Paris a condamné Marine Le Pen pour détournement de fonds publics à quatre ans d'emprisonnement dont deux ans ferme aménageables sous bracelet électronique, 100 000 euros d'amende et cinq ans d'inéligibilité avec exécution provisoire ; le parti a été condamné à 2 millions d'euros d'amende dont 1 million avec sursis. Le procès en appel s'est tenu devant la cour d'appel de Paris du 13 janvier au 12 février 2026 (Marine Le Pen, le RN et onze autres prévenus). Le parquet général a requis le 3 février 2026 quatre ans de prison dont un ferme et cinq ans d'inéligibilité sans exécution provisoire. Le 7 juillet 2026, la cour d'appel de Paris l'a déclarée coupable (emplois de Guillaume L'Huillier, Micheline Bruna, Thierry Légier et Catherine Griset notamment, préjudice total du Parlement européen évalué à 2,8 millions d'euros pour 2004-2016) et l'a condamnée à trois ans d'emprisonnement dont deux avec sursis (l'année ferme sous forme de détention à domicile sous surveillance électronique), 100 000 euros d'amende et 45 mois d'inéligibilité dont 30 avec sursis, soit 15 mois ferme considérés comme déjà exécutés depuis le 31 mars 2025 ; le RN a été condamné à 2 millions d'euros d'amende dont 1 million avec sursis et à la confiscation d'un million d'euros. Marine Le Pen a formé un pourvoi en cassation (13 pourvois enregistrés entre le 7 et le 17 juillet 2026), qui suspend l'exécution de l'arrêt. Le parquet général a renoncé le 15 juillet 2026 à former un pourvoi. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » ; les mémoires ont été déposés le 15 octobre 2026 et la Cour a désigné deux conseillers rapporteurs et deux avocats généraux. Une dizaine de QPC déposées par la défense (contestant notamment l'application du délit de détournement de fonds publics aux députés européens) seront examinées à l'audience de la chambre criminelle du 16 décembre 2026, la décision sur leur transmission étant « en principe rendue le jour-même » ; en cas de transmission au Conseil constitutionnel, une décision serait attendue au plus tard le 16 mars 2027, selon Le Club des juristes. Le 10 décembre 2026, la Cour de cassation a annoncé que l'examen des pourvois « devrait se tenir » le 4 mars 2027 si aucune suite n'est donnée aux QPC ; en cas de transmission au Conseil constitutionnel, l'audience pourrait être fixée début juin 2027, après l'élection. Le parquet général de la Cour de cassation a préconisé de ne pas transmettre les QPC. Des juristes divergent sur l'effet du pourvoi sur son éligibilité : le magistrat honoraire Didier Guérin estime que l'exécution provisoire de première instance s'applique de nouveau, le procureur général près la Cour de cassation Rémy Heitz soutient le contraire ; le Conseil constitutionnel, qui arrête la liste des candidats, tranchera. Au 12 décembre 2026, la condamnation n'est pas définitive.",
         "chronologie": [
           {
             "date": "2015-03-24",
@@ -707,6 +713,18 @@
             ]
           },
           {
+            "date": "2026-12-10",
+            "evenement": "La Cour de cassation annonce que l'examen des pourvois « devrait se tenir » le 4 mars 2027 si les QPC ne sont pas transmises (sinon début juin 2027, après l'élection) ; le parquet général préconise de ne pas les transmettre.",
+            "sources": [
+              {
+                "titre": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+                "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html",
+                "media": "franceinfo",
+                "date": "2026-12-10"
+              }
+            ]
+          },
+          {
             "date": "2026-12-16",
             "evenement": "À venir : audience de la chambre criminelle de la Cour de cassation sur une dizaine de QPC déposées par la défense ; décision sur leur transmission « en principe rendue le jour-même ».",
             "sources": [
@@ -761,6 +779,12 @@
             "url": "https://lcp.fr/actualites/proces-de-marine-le-pen-retour-sur-plus-de-dix-ans-d-affaire-avant-la-decision-en-appel",
             "media": "LCP",
             "date": "2026-07"
+          },
+          {
+            "titre": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+            "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html",
+            "media": "franceinfo",
+            "date": "2026-12-10"
           }
         ]
       },

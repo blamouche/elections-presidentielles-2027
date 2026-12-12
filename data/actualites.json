@@ -1,7 +1,56 @@
 {
-  "miseAJour": "2026-12-11",
-  "periode": "2026-11-01/2026-12-11",
+  "miseAJour": "2026-12-12",
+  "periode": "2026-11-01/2026-12-12",
   "items": [
+    {
+      "date": "2026-12-11",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "Jean-Luc Mélenchon entame sa tournée aux Antilles par la Martinique (meeting au Robert dimanche), puis la Guadeloupe ; eau, vie chère et chlordécone au programme",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Mélenchon en Martinique vendredi pour consolider son électorat",
+          "url": "https://www.france24.com/fr/france/20261211-pr%C3%A9sidentielle-2027-m%C3%A9lenchon-aux-antilles-vendredi-pour-consolider-son-%C3%A9lectorat",
+          "media": "France 24 (AFP)",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "candidats": [
+        "raphael-glucksmann",
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Raphaël Glucksmann critique la proposition de David Lisnard de déchoir de leur nationalité des délinquants récemment naturalisés : « Il n'y a pas de demi-Français »",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html",
+          "media": "franceinfo",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "programme",
+      "titre": "Après l'annonce d'une hausse du prix du gaz en janvier, Marine Le Pen réclame une baisse de la TVA sur l'énergie de 20 % à 5,5 %",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : plusieurs candidats sont en déplacement vendredi, de la Manche aux Antilles",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html",
+          "media": "franceinfo",
+          "date": "2026-12-11"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "candidats": [
@@ -16,6 +65,42 @@
           "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-plusieurs-candidats-sont-en-deplacement-vendredi-de-la-manche-aux-antilles_8324694.html",
           "media": "franceinfo",
           "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "judiciaire",
+      "titre": "La Cour de cassation annonce que l'examen du pourvoi de Marine Le Pen « devrait se tenir » le 4 mars 2027, sauf transmission des QPC (examinées le 16 décembre)",
+      "sources": [
+        {
+          "titre": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+          "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html",
+          "media": "franceinfo",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "raphael-glucksmann",
+        "edouard-philippe"
+      ],
+      "categorie": "sondage",
+      "titre": "Sondage OpinionWay (Les Echos, Radio Classique, 8-9 décembre) : Le Pen 34 %, Mélenchon 18 %, Lisnard 16 %, Glucksmann 12 %, Philippe 7 %",
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : OpinionWay pour Les Echos et Radio Classique, PrésiTrack vague 5, 10 décembre 2026",
+          "url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2455",
+          "media": "Commission des sondages",
+          "date": "2026-12-10"
         }
       ]
     },
