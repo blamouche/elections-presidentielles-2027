@@ -1,7 +1,123 @@
 {
-  "miseAJour": "2026-12-12",
-  "periode": "2026-11-01/2026-12-12",
+  "miseAJour": "2026-12-13",
+  "periode": "2026-11-01/2026-12-13",
   "items": [
+    {
+      "date": "2026-12-13",
+      "candidats": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "ralliement",
+      "titre": "Les adhérents des Écologistes approuvent à 67 % l'accord de coalition avec LFI : Marine Tondelier renonce à sa candidature au profit de Jean-Luc Mélenchon",
+      "sources": [
+        {
+          "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+          "media": "Public Sénat",
+          "date": "2026-12-13"
+        },
+        {
+          "titre": "DIRECT. Présidentielle 2027 : les militants des Ecologistes approuvent à 67% l'accord de ralliement à Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "media": "franceinfo",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "David Lisnard tient son premier grand meeting de campagne à Eurexpo Lyon (Chassieu), plus de 10 000 personnes attendues, avant la trêve de Noël",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : à Lyon, David Lisnard veut consolider sa campagne avant la trêve de Noël",
+          "url": "https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique",
+          "media": "France 24",
+          "date": "2026-12-13"
+        },
+        {
+          "titre": "DIRECT. Présidentielle 2027 : les militants des Ecologistes approuvent à 67% l'accord de ralliement à Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "media": "franceinfo",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Marine Le Pen en déplacement à Mayotte, où elle défend à Mtsamboro ses mesures sur l'immigration",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : les militants des Ecologistes approuvent à 67% l'accord de ralliement à Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "media": "franceinfo",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "Financement de campagne : Édouard Philippe dispose d'un prêt personnel de 10 millions d'euros non encore utilisé ; prochain grand meeting le 24 janvier à Arras",
+      "sources": [
+        {
+          "titre": "En difficulté dans les sondages, Edouard Philippe pressé de questions sur le financement de sa campagne",
+          "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/en-difficulte-dans-les-sondages-edouard-philippe-presse-de-questions-sur-le-financement-de-sa-campagne_8303952.html",
+          "media": "franceinfo",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Hervé Novelli, coordinateur du projet de David Lisnard, place la réforme de la gouvernance de l'État au cœur du programme : baisse des effectifs de la fonction publique, suppression de normes, simplification du droit du travail",
+      "sources": [
+        {
+          "titre": "Percée de David Lisnard, discussion budgétaire, réforme nécessaire de la gouvernance... Le \"8h30 franceinfo\" d'Hervé Novelli",
+          "url": "https://www.franceinfo.fr/replay-radio/8h30-fauvelle-dely/percee-de-david-lisnard-discussion-budgetaire-reforme-necessaire-de-la-gouvernance-le-8h30-franceinfo-d-herve-novelli_8303940.html",
+          "media": "franceinfo",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "candidats": [
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "categorie": "autre",
+      "titre": "À la veille du résultat du vote des Écologistes, Mediapart révèle des publications antisémites et complotistes sur des comptes Facebook liés à Jean-Luc Mélenchon ; Marine Tondelier estime qu'il « ne pourra pas s'exonérer » de mots forts sur l'antisémitisme",
+      "sources": [
+        {
+          "titre": "\"Ça peut donner une forme de mauvaise conscience\" : le résultat du vote des Ecologistes sur l'alliance avec Jean-Luc Mélenchon attendu dimanche matin, en pleine nouvelle polémique visant LFI",
+          "url": "https://www.franceinfo.fr/elections/ca-peut-donner-une-forme-de-mauvaise-conscience-les-adherents-des-ecologistes-votent-sur-l-alliance-avec-jean-luc-melenchon-alors-qu-une-nouvelle-polemique-touche-lfi_8326704.html",
+          "media": "franceinfo",
+          "date": "2026-12-12"
+        },
+        {
+          "titre": "DIRECT. Présidentielle 2027 : les militants des Ecologistes approuvent à 67% l'accord de ralliement à Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "media": "franceinfo",
+          "date": "2026-12-13"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "candidats": [
