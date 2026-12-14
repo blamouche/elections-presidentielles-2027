@@ -1,7 +1,110 @@
 {
-  "miseAJour": "2026-12-13",
-  "periode": "2026-11-01/2026-12-13",
+  "miseAJour": "2026-12-14",
+  "periode": "2026-11-01/2026-12-14",
   "items": [
+    {
+      "date": "2026-12-14",
+      "candidats": [
+        "bruno-le-maire",
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Bruno Le Maire qualifie de « provocation inutile » le projet de David Lisnard d'ouvrir la Sécurité sociale au privé ; François Bayrou le juge « ultra-libéral »",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle : « Ça accentue la dynamique de rassemblement », se félicite Manon Aubry après le ralliement des Ecologistes à Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "media": "franceinfo",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Le ministre de l'Intérieur Laurent Nuñez réunit mardi les partis pour une nouvelle consultation sur les dates du scrutin (18 avril et 2 mai 2027)",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle : « Ça accentue la dynamique de rassemblement », se félicite Manon Aubry après le ralliement des Ecologistes à Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "media": "franceinfo",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "candidats": [
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "En meeting au Robert (Martinique), Jean-Luc Mélenchon accuse David Lisnard de vouloir « saccager la Sécurité sociale »",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle : « Ça accentue la dynamique de rassemblement », se félicite Manon Aubry après le ralliement des Ecologistes à Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "media": "franceinfo",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "À Chassieu, David Lisnard propose de sortir des 35 heures, de réduire aides et effectifs publics et de faire de la lutte contre l'incivisme une grande cause nationale",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : « Il fallait un budget pour une campagne sereine », estime le ministre des Comptes publics à propos de l'utilisation du 49.3",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "media": "franceinfo",
+          "date": "2026-12-13"
+        },
+        {
+          "titre": "DIRECT. Présidentielle : « Ça accentue la dynamique de rassemblement », se félicite Manon Aubry après le ralliement des Ecologistes à Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
+          "media": "franceinfo",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "candidats": [
+        "dominique-de-villepin",
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Dominique de Villepin qualifie de « malentendu » la percée de David Lisnard dans les sondages, jugeant son programme en décalage avec les Français",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : « Il fallait un budget pour une campagne sereine », estime le ministre des Comptes publics à propos de l'utilisation du 49.3",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "media": "franceinfo",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "candidats": [
+        "marine-tondelier"
+      ],
+      "categorie": "ralliement",
+      "titre": "Après le vote du ralliement à Jean-Luc Mélenchon, l'ancien maire de Bordeaux Pierre Hurmic annonce quitter Les Écologistes",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : « Il fallait un budget pour une campagne sereine », estime le ministre des Comptes publics à propos de l'utilisation du 49.3",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "media": "franceinfo",
+          "date": "2026-12-13"
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "candidats": [
@@ -44,6 +147,48 @@
           "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
           "media": "franceinfo",
           "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "raphael-glucksmann",
+        "edouard-philippe"
+      ],
+      "categorie": "sondage",
+      "titre": "Sondage Elabe (BFMTV, La Tribune Dimanche, 10-11 décembre) : Le Pen 30 à 38,5 %, Mélenchon 17 à 20 %, Lisnard 14,5 à 21 % ; Lisnard 50,5 % face à Le Pen",
+      "sources": [
+        {
+          "titre": "Les Français et l'élection présidentielle 2027",
+          "url": "https://elabe.fr/presidentielle-2027-decembre/",
+          "media": "Elabe",
+          "date": "2026-12-12"
+        },
+        {
+          "titre": "Présidentielle 2027 : « Je suis la candidate de cette civilisation à la française », lance Natacha Polony lors de son premier meeting de campagne",
+          "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html",
+          "media": "franceinfo",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "candidats": [
+        "natacha-polony"
+      ],
+      "categorie": "programme",
+      "titre": "Premier meeting de Natacha Polony à Paris : « New Deal productif », fonds souverain de 400 milliards d'euros, un million d'emplois industriels d'ici 2037",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : « Je suis la candidate de cette civilisation à la française », lance Natacha Polony lors de son premier meeting de campagne",
+          "url": "https://www.franceinfo.fr/elections/direct-emmanuel-macron-attendu-samedi-en-guadeloupe-pour-inaugurer-un-centre-hospitalier-universitaire_8326398.html",
+          "media": "franceinfo",
+          "date": "2026-12-12"
         }
       ]
     },
