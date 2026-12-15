@@ -1,7 +1,67 @@
 {
-  "miseAJour": "2026-12-14",
-  "periode": "2026-11-01/2026-12-14",
+  "miseAJour": "2026-12-15",
+  "periode": "2026-11-01/2026-12-15",
   "items": [
+    {
+      "date": "2026-12-15",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Laurent Nuñez reçoit les partis place Beauvau pour une nouvelle consultation sur les dates du scrutin ; décision attendue fin janvier ou début février",
+      "sources": [
+        {
+          "titre": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier",
+          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html",
+          "media": "franceinfo",
+          "date": "2026-12-15"
+        },
+        {
+          "titre": "Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
+          "media": "LCP",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "candidats": [
+        "bruno-retailleau",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "Retailleau, Philippe et Glucksmann veulent avancer le scrutin aux 11 et 25 avril ; le RN est partagé, LFI s'y oppose",
+      "sources": [
+        {
+          "titre": "Vers de nouvelles dates pour la présidentielle ? On vous explique pourquoi les partis, reçus ce mardi par Laurent Nuñez, sont divisés sur le calendrier",
+          "url": "https://www.franceinfo.fr/elections/vers-de-nouvelles-dates-pour-la-presidentielle-on-vous-explique-pourquoi-les-partis-recus-ce-mardi-par-laurent-nunez-sont-divises-sur-le-calendrier_8328471.html",
+          "media": "franceinfo",
+          "date": "2026-12-15"
+        },
+        {
+          "titre": "Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
+          "media": "LCP",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Sur RTL, François Bayrou espère de « nouveaux candidats » au centre en janvier et exclut de se présenter lui-même",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+          "media": "LCP",
+          "date": "2026-12-14"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "candidats": [
@@ -29,6 +89,22 @@
           "titre": "DIRECT. Présidentielle : « Ça accentue la dynamique de rassemblement », se félicite Manon Aubry après le ralliement des Ecologistes à Jean-Luc Mélenchon",
           "url": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html",
           "media": "franceinfo",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "ralliement",
+      "titre": "Sur France 2, Yaël Braun-Pivet (Renaissance) juge « impossible » de voter pour David Lisnard",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+          "media": "LCP",
           "date": "2026-12-14"
         }
       ]
