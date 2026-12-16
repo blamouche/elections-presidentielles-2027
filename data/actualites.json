@@ -1,6 +1,6 @@
 {
-  "miseAJour": "2026-12-15",
-  "periode": "2026-11-01/2026-12-15",
+  "miseAJour": "2026-12-16",
+  "periode": "2026-11-01/2026-12-16",
   "items": [
     {
       "date": "2026-12-15",
@@ -44,6 +44,29 @@
           "titre": "Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
           "url": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
           "media": "LCP",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "categorie": "candidature",
+      "titre": "Dans Le Figaro, Gabriel Attal prend acte que la primaire de la droite et du centre « n'aura pas lieu », en impute la responsabilité à Édouard Philippe et maintient sa candidature « jusqu'au bout »",
+      "sources": [
+        {
+          "titre": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+          "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+          "media": "LCP",
+          "date": "2026-12-14"
+        },
+        {
+          "titre": "Présidentielle 2027 : Gabriel Attal acte que la primaire n'aura «pas lieu» et maintient sa candidature",
+          "url": "https://www.cnews.fr/france/2026-12-14/presidentielle-2027-gabriel-attal-acte-que-la-primaire-naura-pas-lieu-et",
+          "media": "CNews",
           "date": "2026-12-14"
         }
       ]
