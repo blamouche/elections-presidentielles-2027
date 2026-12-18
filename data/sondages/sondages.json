@@ -1,6 +1,870 @@
 {
-  "derniereMiseAJour": "2026-12-14",
+  "derniereMiseAJour": "2026-12-18",
   "sondages": [
+    {
+      "id": "ifop-2026-12-16-t1",
+      "tour": 1,
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "terrainDebut": "2026-12-14",
+      "terrainFin": "2026-12-16",
+      "publication": "2026-12-16",
+      "echantillon": 1605,
+      "methode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "note": "1 605 inscrits extraits d'un échantillon de 1 703 personnes. Seuls les scores repris par les médias consultés figurent ici ; quatre scénarios testés au premier tour.",
+      "hypotheses": [
+        {
+          "label": "Offre élargie (Lisnard, Philippe, Attal et Retailleau candidats) — scores partiels",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 31.5
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 19
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 17
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 11.5
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 6
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 3
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 2.5
+            }
+          ]
+        },
+        {
+          "label": "Lisnard seul candidat de la droite et du centre — scores partiels",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 33
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 23
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 21.5
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 15
+            }
+          ]
+        },
+        {
+          "label": "Lisnard et Philippe candidats (sans Attal ni Retailleau) — scores partiels",
+          "resultats": [
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 20
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 18.5
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 8
+            }
+          ]
+        },
+        {
+          "label": "Philippe seul candidat de la droite et du centre — scores partiels",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 35.5
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 21.5
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 16.5
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "titre": "EXCLU Présidentielle 2027 : David Lisnard confirme la tendance",
+          "url": "https://sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+          "media": "Sud Radio",
+          "date": "2026-12-17"
+        },
+        {
+          "titre": "SONDAGE Présidentielle 2027 : Mélenchon conserve un léger avantage sur Lisnard alors que Glucksmann grimpe peu à peu selon cette dernière étude",
+          "url": "https://www.midilibre.fr/2026/12/17/sondage-presidentielle-2027-melenchon-conserve-un-leger-avantage-sur-lisnard-alors-que-glucksmann-grimpe-peu-a-peu-selon-cette-derniere-etude-13708347.php",
+          "media": "Midi Libre",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-16-t2",
+      "tour": 2,
+      "institut": "Ifop-Fiducial",
+      "commanditaire": "LCI, Le Figaro, Sud Radio",
+      "terrainDebut": "2026-12-14",
+      "terrainFin": "2026-12-16",
+      "publication": "2026-12-16",
+      "echantillon": 1605,
+      "methode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "note": "Seul le duel Lisnard / Le Pen est repris : les médias consultés citent aussi Glucksmann 45 %, Philippe 43 % et Mélenchon 34 % sans nommer explicitement l'adversaire.",
+      "hypotheses": [
+        {
+          "label": "Lisnard / Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 51
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 49
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "titre": "EXCLU Présidentielle 2027 : David Lisnard confirme la tendance",
+          "url": "https://sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+          "media": "Sud Radio",
+          "date": "2026-12-17"
+        },
+        {
+          "titre": "SONDAGE Présidentielle 2027 : Mélenchon conserve un léger avantage sur Lisnard alors que Glucksmann grimpe peu à peu selon cette dernière étude",
+          "url": "https://www.midilibre.fr/2026/12/17/sondage-presidentielle-2027-melenchon-conserve-un-leger-avantage-sur-lisnard-alors-que-glucksmann-grimpe-peu-a-peu-selon-cette-derniere-etude-13708347.php",
+          "media": "Midi Libre",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "yougov-2026-12-15-t1",
+      "tour": 1,
+      "institut": "YouGov",
+      "commanditaire": "Le HuffPost",
+      "terrainDebut": "2026-12-09",
+      "terrainFin": "2026-12-15",
+      "publication": "2026-12-17",
+      "echantillon": 1045,
+      "methode": "Questionnaire en ligne sur le panel YouGov France ; intentions calculées parmi les votants décidés",
+      "note": "Échantillon de 1 135 personnes dont 1 045 inscrites. Le fichier de résultats est daté du 16 décembre ; publication le 17 selon Toute l'Europe.",
+      "hypotheses": [
+        {
+          "label": "Hypothèse « offre complète » : Arthaud, Mélenchon, Roussel, Tondelier, Glucksmann, de Villepin, Attal, Philippe, Retailleau, Lisnard, Dupont-Aignan, Zemmour, Le Pen, Riner, Polony",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 32
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 14
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 13
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 12
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 6
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 4
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 3
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Marine Tondelier",
+              "id": "marine-tondelier",
+              "pct": 2
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 2
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            },
+            {
+              "candidat": "Natacha Polony",
+              "id": "natacha-polony",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse principale (sans Riner ni Polony)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 31
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 15
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 15
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 12
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 5
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 4
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 4
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 3
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 3
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 3
+            },
+            {
+              "candidat": "Marine Tondelier",
+              "id": "marine-tondelier",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 2
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse Attal (sans Philippe ni Retailleau)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 34
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 18
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 15
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 12
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 5
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 3
+            },
+            {
+              "candidat": "Marine Tondelier",
+              "id": "marine-tondelier",
+              "pct": 3
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 3
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse Philippe (sans Attal ni Retailleau)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 33
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 17
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 14
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 12
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 7
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 4
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 3
+            },
+            {
+              "candidat": "Marine Tondelier",
+              "id": "marine-tondelier",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 2
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 2
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse Lisnard seul candidat de la droite et du centre (sans Tondelier)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 35
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 20
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 16
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 14
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 5
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 3
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 3
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse Philippe seul candidat de la droite et du centre (sans Tondelier)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 39
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 16
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 15
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 12
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 5
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 5
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 4
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 3
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 2
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "titre": "HuffPost – Intentions de vote à l'élection présidentielle 2027 – Décembre 2026 (résultats YouGov)",
+          "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf",
+          "media": "YouGov",
+          "date": "2026-12-16"
+        },
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon",
+          "url": "https://touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-marine-le-pen-toujours-en-tete-des-sondages-a-quatre-mois-du-premier-tour-david-lisnard-talonne-jean-luc-melenchon",
+          "media": "Toute l'Europe",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "yougov-2026-12-15-t2",
+      "tour": 2,
+      "institut": "YouGov",
+      "commanditaire": "Le HuffPost",
+      "terrainDebut": "2026-12-09",
+      "terrainFin": "2026-12-15",
+      "publication": "2026-12-17",
+      "echantillon": 1045,
+      "methode": "Questionnaire en ligne sur le panel YouGov France ; intentions calculées parmi les votants décidés",
+      "note": "Échantillon de 1 135 personnes dont 1 045 inscrites. Le fichier de résultats est daté du 16 décembre ; publication le 17 selon Toute l'Europe.",
+      "hypotheses": [
+        {
+          "label": "Philippe / Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 58
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 42
+            }
+          ]
+        },
+        {
+          "label": "Glucksmann / Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 56
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 44
+            }
+          ]
+        },
+        {
+          "label": "Mélenchon / Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 67
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 33
+            }
+          ]
+        },
+        {
+          "label": "Attal / Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 60
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 40
+            }
+          ]
+        },
+        {
+          "label": "Philippe / Mélenchon",
+          "resultats": [
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 62
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 38
+            }
+          ]
+        },
+        {
+          "label": "Lisnard / Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 53
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 47
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "titre": "HuffPost – Intentions de vote à l'élection présidentielle 2027 – Décembre 2026 (résultats YouGov)",
+          "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf",
+          "media": "YouGov",
+          "date": "2026-12-16"
+        },
+        {
+          "titre": "Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon",
+          "url": "https://touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-marine-le-pen-toujours-en-tete-des-sondages-a-quatre-mois-du-premier-tour-david-lisnard-talonne-jean-luc-melenchon",
+          "media": "Toute l'Europe",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "opinionway-2026-12-15-t1",
+      "tour": 1,
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "terrainDebut": "2026-12-14",
+      "terrainFin": "2026-12-15",
+      "publication": "2026-12-15",
+      "echantillon": 1001,
+      "methode": "Questionnaire auto-administré en ligne (CAWI), méthode des quotas",
+      "note": "1 001 inscrits issus d'un échantillon de 1 032 personnes.",
+      "hypotheses": [
+        {
+          "label": "Hypothèse unique : Arthaud (LO), Mélenchon (LFI), Roussel (PCF), Glucksmann (PP), de Villepin (LFH), Attal (RE), Philippe (HOR), Riner (SE), Retailleau (LR), Lisnard (NE), Dupont-Aignan (DLF), Zemmour (REC), Le Pen (RN)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 32
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 19
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 18
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 12
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 7
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 3
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 2
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 2
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 0.5,
+              "pctPublie": "<1"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : OpinionWay pour CNews, intentions de vote, 15 décembre 2026",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+          "media": "Commission des sondages",
+          "date": "2026-12-15"
+        },
+        {
+          "titre": "SONDAGE - Présidentielle 2027 : David Lisnard talonne Jean-Luc Mélenchon au premier tour et pourrait battre Marine Le Pen au second",
+          "url": "https://www.europe1.fr/politique/sondage-presidentielle-2027-david-lisnard-talonne-jean-luc-melenchon-au-premier-tour-et-pourrait-battre-marine-le-pen-au-second-1258739",
+          "media": "Europe 1",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "opinionway-2026-12-15-t2",
+      "tour": 2,
+      "institut": "OpinionWay",
+      "commanditaire": "CNews",
+      "terrainDebut": "2026-12-14",
+      "terrainFin": "2026-12-15",
+      "publication": "2026-12-15",
+      "echantillon": 1001,
+      "methode": "Questionnaire auto-administré en ligne (CAWI), méthode des quotas",
+      "note": "1 001 inscrits issus d'un échantillon de 1 032 personnes.",
+      "hypotheses": [
+        {
+          "label": "Mélenchon / Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 68
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 32
+            }
+          ]
+        },
+        {
+          "label": "Glucksmann / Pen",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 55
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 45
+            }
+          ]
+        },
+        {
+          "label": "Lisnard / Pen",
+          "resultats": [
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 51
+            },
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 49
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : OpinionWay pour CNews, intentions de vote, 15 décembre 2026",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+          "media": "Commission des sondages",
+          "date": "2026-12-15"
+        },
+        {
+          "titre": "SONDAGE - Présidentielle 2027 : David Lisnard talonne Jean-Luc Mélenchon au premier tour et pourrait battre Marine Le Pen au second",
+          "url": "https://www.europe1.fr/politique/sondage-presidentielle-2027-david-lisnard-talonne-jean-luc-melenchon-au-premier-tour-et-pourrait-battre-marine-le-pen-au-second-1258739",
+          "media": "Europe 1",
+          "date": "2026-12-15"
+        }
+      ]
+    },
     {
       "id": "elabe-2026-12-11-t1",
       "institut": "Elabe",

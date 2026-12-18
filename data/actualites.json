@@ -1,7 +1,138 @@
 {
-  "miseAJour": "2026-12-16",
-  "periode": "2026-11-01/2026-12-16",
+  "miseAJour": "2026-12-18",
+  "periode": "2026-11-01/2026-12-18",
   "items": [
+    {
+      "date": "2026-12-17",
+      "candidats": [
+        "natacha-polony"
+      ],
+      "categorie": "programme",
+      "titre": "Sur franceinfo, Natacha Polony défend « un projet gaulliste » pour « une France puissante, indépendante, volontaire »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html",
+          "media": "franceinfo",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "candidats": [
+        "jordan-bardella",
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Sur CNews, Jordan Bardella qualifie David Lisnard de « seul ultralibéral qui propose d'augmenter les impôts »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html",
+          "media": "franceinfo",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Sur BFMTV, François Bayrou estime que David Lisnard « ouvre la porte à une entente avec l'extrême droite », après ses propos sur Sarah Knafo dans Valeurs actuelles",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html",
+          "media": "franceinfo",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "ralliement",
+      "titre": "Les adhérents de L'Après (Clémentine Autain) votent à 67,2 % pour soutenir la candidature de Jean-Luc Mélenchon",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html",
+          "media": "franceinfo",
+          "date": "2026-12-17"
+        },
+        {
+          "titre": "Présidentielle: Clémentine Autain appelle à soutenir la candidature de Jean-Luc Mélenchon",
+          "url": "https://lcp.fr/actualites/presidentielle-clementine-autain-appelle-a-soutenir-la-candidature-de-jean-luc-melenchon",
+          "media": "LCP",
+          "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "categorie": "sondage",
+      "titre": "YouGov-HuffPost : Le Pen 31 %, Mélenchon et Lisnard 15 % ; Le Pen battrait Lisnard au second tour (53-47)",
+      "sources": [
+        {
+          "titre": "HuffPost – Intentions de vote à l'élection présidentielle 2027 – Décembre 2026 (résultats YouGov)",
+          "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf",
+          "media": "YouGov",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "categorie": "sondage",
+      "titre": "Ifop-Fiducial : Le Pen 31,5 %, Mélenchon 19 %, Lisnard 17 % ; Le Pen l'emporterait de justesse face à Lisnard (51-49)",
+      "sources": [
+        {
+          "titre": "EXCLU Présidentielle 2027 : David Lisnard confirme la tendance",
+          "url": "https://sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+          "media": "Sud Radio",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "categorie": "sondage",
+      "titre": "OpinionWay-CNews : Le Pen 32 %, Mélenchon 19 %, Lisnard 18 % ; Lisnard battrait Le Pen au second tour (51-49)",
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : OpinionWay pour CNews, intentions de vote, 15 décembre 2026",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
+          "media": "Commission des sondages",
+          "date": "2026-12-15"
+        },
+        {
+          "titre": "SONDAGE - Présidentielle 2027 : David Lisnard talonne Jean-Luc Mélenchon au premier tour et pourrait battre Marine Le Pen au second",
+          "url": "https://www.europe1.fr/politique/sondage-presidentielle-2027-david-lisnard-talonne-jean-luc-melenchon-au-premier-tour-et-pourrait-battre-marine-le-pen-au-second-1258739",
+          "media": "Europe 1",
+          "date": "2026-12-15"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "candidats": [],
