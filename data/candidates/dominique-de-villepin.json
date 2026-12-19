@@ -770,7 +770,7 @@
         "theme": "economie-fiscalite",
         "type": "proposition",
         "titre": "« Fonds France » et capitalisation publique garantie",
-        "description": "Réunir 1 200 à 1 500 Md€ d'actifs publics dans une caisse inaliénable (« Fonds France »), créer un livret universel à rendement garanti ouvert dès la naissance et faire revenir les autoroutes en régie publique à l'échéance des concessions.",
+        "description": "Réunir 1 200 à 1 500 Md€ d'actifs publics dans une caisse inaliénable (« Fonds France »), créer un livret universel à rendement garanti ouvert dès la naissance et faire revenir les autoroutes en régie publique à l'échéance des concessions. Le 17 décembre 2026 sur LCP, il a évoqué l'attribution de « quelques dizaines de milliers d'euros » à chaque enfant dès la naissance par ce fonds, et dit regretter l'ouverture des concessions d'autoroutes décidée lorsqu'il était Premier ministre.",
         "chiffres": [
           "1 200 à 1 500 Md€ d'actifs publics regroupés"
         ],
@@ -781,6 +781,12 @@
             "url": "https://lafrancehumaniste.fr/programme/economie.html",
             "media": "La France humaniste (site du mouvement)",
             "date": "2026"
+          },
+          {
+            "titre": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+            "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+            "media": "LCP",
+            "date": "2026-12-17"
           }
         ],
         "factCheck": {
@@ -991,34 +997,46 @@
         "id": "bourse-autonomie-18-25-ans",
         "theme": "pouvoir-achat-social",
         "type": "proposition",
-        "titre": "Bourse d'autonomie de 400 € par mois de 18 à 25 ans",
-        "description": "Verser une bourse d'autonomie de 400 € par mois entre 18 et 25 ans et créer une garantie d'emploi et de formation pour les jeunes qui ne sont ni en emploi, ni en études, ni en formation.",
+        "titre": "Avance de 400 € par mois pour les 18-25 ans",
+        "description": "Verser 400 € par mois, pendant un à deux ans, aux 18-25 ans engagés dans un projet d'études, professionnel ou de création d'entreprise. Présenté le 4 décembre 2026 comme une « bourse d'autonomie », le dispositif est décrit le 17 décembre sur LCP comme une « avance », à rembourser par les bénéficiaires qui en auraient les moyens. Il prévoit aussi une garantie d'emploi et de formation pour les jeunes sans emploi, études ni formation.",
         "chiffres": [
-          "Bourse d'autonomie : 400 € par mois"
+          "400 € par mois pendant un à deux ans"
         ],
-        "date": "2026-12-04",
+        "date": "2026-12-17",
         "sources": [
           {
             "titre": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
             "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html",
             "media": "franceinfo",
             "date": "2026-12-04"
+          },
+          {
+            "titre": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+            "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+            "media": "LCP",
+            "date": "2026-12-17"
           }
         ],
         "factCheck": {
           "verdict": "non-verifie",
-          "analyse": "Aucun chiffrage ni vérification indépendante n'a été trouvé au 4 décembre 2026. L'article consulté ne précise ni les conditions d'attribution, ni l'articulation avec les bourses existantes, ni le financement.",
+          "analyse": "Aucun chiffrage ni vérification indépendante ne figure dans les sources consultées au 19 décembre 2026. Les critères de non-remboursement ne sont pas précisés, selon LCP, pas plus que l'articulation avec les bourses existantes et le financement.",
           "sources": [
             {
               "titre": "\"Le droit de vote peut être un élément qui mobilise et responsabilise cette jeunesse\", estime Dominique de Villepin, favorable au vote dès 16 ans",
               "url": "https://www.franceinfo.fr/elections/presidentielle/le-droit-de-vote-peut-etre-un-element-qui-mobilise-et-responsabilise-cette-jeunesse-estime-dominique-de-villepin-favorable-au-vote-des-16-ans_8313909.html",
               "media": "franceinfo",
               "date": "2026-12-04"
+            },
+            {
+              "titre": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+              "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+              "media": "LCP",
+              "date": "2026-12-17"
             }
           ]
         }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-04"
+  "derniereMiseAJour": "2026-12-19"
 }

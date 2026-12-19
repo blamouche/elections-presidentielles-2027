@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-10",
+  "miseAJour": "2026-12-19",
   "declarees": [
     {
       "nom": "Mira Markovic",
@@ -130,37 +130,6 @@
   ],
   "evoquees": [
     {
-      "nom": "Bernard Cazeneuve",
-      "parti": "La Convention",
-      "detail": "Se dit prêt à être candidat (Le Figaro, 28 avril 2026) et affirme une « volonté pleine et entière » le 19 mai 2026, sans officialiser ; refuse la primaire socialiste (30 juillet 2026). Absent des listes de candidats déclarés de franceinfo (17 novembre 2026) et de LCP (14 novembre 2026).",
-      "sources": [
-        {
-          "titre": "Présidentielle 2027 : Bernard Cazeneuve annonce sa candidature, le barrage à Jean-Luc Mélenchon se précise",
-          "url": "https://www.europe1.fr/politique/presidentielle-2027-bernard-cazeneuve-annonce-sa-candidature-le-barrage-a-jean-luc-melenchon-se-precise-929339",
-          "media": "Europe 1",
-          "date": "2026-04-29"
-        },
-        {
-          "titre": "Présidentielle 2027: Bernard Cazeneuve fait part de sa \"volonté pleine et entière\" d'être candidat",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-fait-part-de-sa-volonte-pleine-et-entiere-d-etre",
-          "media": "LCP",
-          "date": "2026-05-19"
-        },
-        {
-          "titre": "Présidentielle 2027: \"L'objectif\" de Bernard Cazeneuve est de \"devenir président de la République\"",
-          "url": "https://lcp.fr/actualites/presidentielle-2027-l-objectif-de-bernard-cazeneuve-est-de-devenir-president-de-la",
-          "media": "LCP",
-          "date": "2026-07-30"
-        },
-        {
-          "titre": "PORTRAITS. Qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ?",
-          "url": "https://www.franceinfo.fr/elections/presidentielle/portraits-qui-sont-les-candidats-declares-a-l-election-presidentielle-de-2027_8208032.html",
-          "media": "franceinfo",
-          "date": "2026-11-17"
-        }
-      ]
-    },
-    {
       "nom": "Christine Lagarde",
       "parti": "Sans parti",
       "detail": "A annoncé le 29 octobre 2026 qu'elle quittera la présidence de la BCE le 7 février 2027 ; dit ne pas vouloir refaire de politique en France et ne pas vouloir concourir directement. Toujours citée par LCP au 14 novembre 2026, qui la dit aussi pressentie pour présider le Forum économique mondial.",
@@ -219,6 +188,31 @@
     }
   ],
   "retirees": [
+    {
+      "nom": "Bernard Cazeneuve",
+      "parti": "La Convention",
+      "detail": "Un temps prétendant (« volonté pleine et entière » le 19 mai 2026), il renonce et soutient Raphaël Glucksmann le 18 décembre 2026, lors d'une conférence de presse commune.",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+          "media": "LCP",
+          "date": "2026-12-18"
+        },
+        {
+          "titre": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+          "media": "franceinfo",
+          "date": "2026-12-18"
+        },
+        {
+          "titre": "Présidentielle 2027: Bernard Cazeneuve fait part de sa \"volonté pleine et entière\" d'être candidat",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-fait-part-de-sa-volonte-pleine-et-entiere-d-etre",
+          "media": "LCP",
+          "date": "2026-05-19"
+        }
+      ]
+    },
     {
       "nom": "Gérald Darmanin",
       "parti": "Renaissance (ex)",

@@ -8,7 +8,7 @@
   "couleur": "#C9452E",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Candidature annoncée le dimanche 3 mai 2026 au journal de TF1 (« Oui, je suis candidat »), après approbation le même jour par l'intergroupe des élus insoumis (députés, eurodéputés, maires ; environ une centaine d'élus), sans autre candidature ni opposition exprimée selon le coordinateur Manuel Bompard. Il s'agit de sa quatrième candidature après 2012, 2017 et 2022. LFI refuse de participer à une primaire de la gauche. Comme en 2022, LFI s'est fixé l'objectif de recueillir 150 000 parrainages citoyens. Premier grand meeting prévu le 7 juin 2026 à Saint-Denis ; contre-budget pour 2027 présenté le 14 octobre 2026 ; programme « L'Avenir en commun » (édition 2027) publié le 6 novembre 2026, meeting au Bourget le 7 novembre 2026. Le 5 novembre 2026, neuf des dix-sept députés du groupe GDR (communistes et ultramarins), dont son président Stéphane Peu, ont annoncé soutenir sa candidature plutôt que celle de Fabien Roussel, candidat désigné du PCF ; il s'est dit « très ému de me retrouver au coude-à-coude avec le groupe communiste à nos côtés ». Un meeting est annoncé au Havre le 5 décembre 2026. Le 18 novembre 2026, Marine Tondelier (Les Écologistes) s'est dite prête à travailler à une coalition autour de sa candidature ; le coordinateur de LFI Manuel Bompard y a vu « une bonne nouvelle qui renforce la possibilité d'une victoire populaire ». Le 19 novembre 2026, auprès de RTL et de l'AFP, il a jugé que cette alliance « devrait pouvoir se faire » (« Ça devrait pouvoir aboutir positivement »), en posant comme principe que « personne ne se dissout dans personne ». Le 19 novembre 2026, dans une note de blog rapportée par LCP le 20 novembre, la députée Clémentine Autain (L'Après, ex-LFI) a appelé les militants de L'Après à soutenir sa candidature, tout en demandant aux insoumis « une part de compromis » ; L'Après doit trancher lors de son Parlement des 12 et 13 décembre, suivi d'un vote des militants clos le 15 décembre.",
+    "texte": "Candidature annoncée le dimanche 3 mai 2026 au journal de TF1 (« Oui, je suis candidat »), après approbation le même jour par l'intergroupe des élus insoumis (députés, eurodéputés, maires ; environ une centaine d'élus), sans autre candidature ni opposition exprimée selon le coordinateur Manuel Bompard. Il s'agit de sa quatrième candidature après 2012, 2017 et 2022. LFI refuse de participer à une primaire de la gauche. Comme en 2022, LFI s'est fixé l'objectif de recueillir 150 000 parrainages citoyens. Premier grand meeting prévu le 7 juin 2026 à Saint-Denis ; contre-budget pour 2027 présenté le 14 octobre 2026 ; programme « L'Avenir en commun » (édition 2027) publié le 6 novembre 2026, meeting au Bourget le 7 novembre 2026. Le 5 novembre 2026, neuf des dix-sept députés du groupe GDR (communistes et ultramarins), dont son président Stéphane Peu, ont annoncé soutenir sa candidature plutôt que celle de Fabien Roussel, candidat désigné du PCF ; il s'est dit « très ému de me retrouver au coude-à-coude avec le groupe communiste à nos côtés ». Un meeting est annoncé au Havre le 5 décembre 2026. Le 18 novembre 2026, Marine Tondelier (Les Écologistes) s'est dite prête à travailler à une coalition autour de sa candidature ; le coordinateur de LFI Manuel Bompard y a vu « une bonne nouvelle qui renforce la possibilité d'une victoire populaire ». Le 19 novembre 2026, auprès de RTL et de l'AFP, il a jugé que cette alliance « devrait pouvoir se faire » (« Ça devrait pouvoir aboutir positivement »), en posant comme principe que « personne ne se dissout dans personne ». Le 19 novembre 2026, dans une note de blog rapportée par LCP le 20 novembre, la députée Clémentine Autain (L'Après, ex-LFI) a appelé les militants de L'Après à soutenir sa candidature, tout en demandant aux insoumis « une part de compromis » ; L'Après doit trancher lors de son Parlement des 12 et 13 décembre, suivi d'un vote des militants clos le 15 décembre. Il a depuis reçu le soutien du FLNKS (12 décembre 2026), des Écologistes, dont les adhérents ont approuvé l'accord à 67 % (13 décembre), et de L'Après (67,2 % des votants, 17 décembre).",
     "date": "2026-05-03",
     "sources": [
       {
@@ -88,6 +88,24 @@
         "url": "https://lcp.fr/actualites/presidentielle-clementine-autain-appelle-a-soutenir-la-candidature-de-jean-luc-melenchon",
         "media": "LCP",
         "date": "2026-11-20"
+      },
+      {
+        "titre": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+        "url": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html",
+        "media": "franceinfo",
+        "date": "2026-12-13"
+      },
+      {
+        "titre": "Présidentielle 2027 : \"David Lisnard ouvre la porte à une entente avec l'extrême droite\", considère François Bayrou",
+        "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-jean-luc-melenchon-se-dit-tres-surpris-par-le-calendrier-judiciaire-de-marine-le-pen-apres-le-rejet-des-qpc-par-la-cour-de-cassation_8332929.html",
+        "media": "franceinfo",
+        "date": "2026-12-17"
+      },
+      {
+        "titre": "Présidentielle : 67% des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon",
+        "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+        "media": "Public Sénat",
+        "date": "2026-12-13"
       }
     ]
   },
@@ -1603,8 +1621,46 @@
             }
           ]
         }
+      },
+      {
+        "id": "plan-eau-guadeloupe",
+        "theme": "territoires-services-publics",
+        "type": "proposition",
+        "titre": "Plan de 2,3 milliards d'euros pour l'eau en Guadeloupe",
+        "description": "Lancer dès la première année un plan d'investissement pour l'eau et l'assainissement en Guadeloupe, dans une opération d'intérêt national de sept ans, et annuler les dettes des usagers liées aux anciens opérateurs ou à des services non rendus.",
+        "chiffres": [
+          "Total : 2,3 Md€",
+          "Première année : 670 M€"
+        ],
+        "date": "2026-12-17",
+        "sources": [
+          {
+            "titre": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+            "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html",
+            "media": "franceinfo",
+            "date": "2026-12-17"
+          }
+        ],
+        "factCheck": {
+          "verdict": "plutot-vrai",
+          "analyse": "L'ordre de grandeur est cohérent avec le besoin estimé localement : le syndicat de l'eau (SMGEAG) évaluait en septembre 2026 à 2 milliards d'euros le renouvellement général du réseau d'eau potable, alors que le plan LFI inclut aussi l'assainissement. Le financement et la capacité à engager 670 millions d'euros dès la première année ne sont pas documentés dans les sources consultées.",
+          "sources": [
+            {
+              "titre": "SMGEAG : 2 milliards d'euros pour renouveler le réseau, les élus veulent désormais passer à l'action",
+              "url": "https://la1ere.franceinfo.fr/guadeloupe/smgeag-2-milliards-d-euros-pour-renouveler-le-reseau-les-elus-veulent-desormais-passer-a-l-action-1742093.html",
+              "media": "Outre-mer La 1ère",
+              "date": "2026-09-25"
+            },
+            {
+              "titre": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+              "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html",
+              "media": "franceinfo",
+              "date": "2026-12-17"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-21"
+  "derniereMiseAJour": "2026-12-19"
 }

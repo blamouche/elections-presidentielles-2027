@@ -1,7 +1,143 @@
 {
-  "miseAJour": "2026-12-18",
-  "periode": "2026-11-01/2026-12-18",
+  "miseAJour": "2026-12-19",
+  "periode": "2026-11-01/2026-12-19",
   "items": [
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "ralliement",
+      "titre": "L'ancien Premier ministre Bernard Cazeneuve renonce à se présenter et soutient Raphaël Glucksmann, en appelant à « un large rassemblement »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+          "media": "LCP",
+          "date": "2026-12-18"
+        },
+        {
+          "titre": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html",
+          "media": "franceinfo",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "programme",
+      "titre": "Au Grand Continent, Raphaël Glucksmann promet la proportionnelle avant toute dissolution, par référendum si le Parlement s'y refuse, et la suppression du 49.3",
+      "sources": [
+        {
+          "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "categorie": "sondage",
+      "titre": "Baromètre Verian pour Le Monde : l'adhésion aux idées du RN recule de 3 points, à 39 %, première baisse depuis 2018",
+      "sources": [
+        {
+          "titre": "Pour la première fois depuis 2017, « la dynamique du RN s'enraye », pointe une étude d'opinion",
+          "url": "https://www.publicsenat.fr/actualites/politique/pour-la-premiere-fois-depuis-2017-la-dynamique-du-rn-senraye-pointe-une-etude-dopinion",
+          "media": "Public Sénat",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "Yaël Braun-Pivet dit vouloir se battre pour « un vrai candidat du centre » et exclut toute alliance avec le RN",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: Yaël Braun-Pivet veut \"un vrai candidat du centre\" et exclut toute idée d'alliance avec le Rassemblement national",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
+          "media": "LCP",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "natacha-polony"
+      ],
+      "categorie": "programme",
+      "titre": "Natacha Polony propose de remplacer le baccalauréat par des certifications tout au long de la scolarité",
+      "sources": [
+        {
+          "titre": "Elle supprime le bac si elle est présidente",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-supprime-le-bac-si-elle-est-presidente_8335476.html",
+          "media": "franceinfo",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "En Guadeloupe, Jean-Luc Mélenchon promet 2,3 milliards d'euros pour l'eau et l'assainissement, dont 670 millions la première année",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : La France insoumise veut investir 2,3 milliards d'euros pour résoudre la crise de l'eau en Guadeloupe",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-la-france-insoumise-veut-investir-2-3-milliards-d-euros-pour-resoudre-la-crise-de-l-eau-en-guadeloupe_8334723.html",
+          "media": "franceinfo",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "candidats": [
+        "dominique-de-villepin"
+      ],
+      "categorie": "programme",
+      "titre": "Sur LCP, Dominique de Villepin regrette le CPE et l'ouverture des concessions d'autoroutes, et détaille son avance de 400 € par mois aux jeunes",
+      "sources": [
+        {
+          "titre": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+          "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+          "media": "LCP",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "candidats": [
+        "natacha-polony"
+      ],
+      "categorie": "candidature",
+      "titre": "Natacha Polony affirme avoir réuni 320 des 500 parrainages nécessaires",
+      "sources": [
+        {
+          "titre": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+          "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
+          "media": "franceinfo",
+          "date": "2026-12-17"
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "candidats": [
@@ -94,6 +230,84 @@
     {
       "date": "2026-12-16",
       "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "judiciaire",
+      "titre": "La Cour de cassation refuse de transmettre les onze QPC de Marine Le Pen : son pourvoi sera examiné le 4 mars, avec une décision attendue avant le premier tour",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
+          "media": "LCP",
+          "date": "2026-12-16"
+        },
+        {
+          "titre": "Présidentielle 2027 : la Cour de cassation rejette les onze QPC de Marine Le Pen",
+          "url": "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/",
+          "media": "Le Club des Juristes",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "candidature",
+      "titre": "Marine Le Pen n'exclut plus de faire campagne avec un bracelet électronique : elle se dit candidate même « avec un boulet au pied »",
+      "sources": [
+        {
+          "titre": "Marine Le Pen prête à faire campagne pour la présidentielle \"avec un boulet au pied\"",
+          "url": "https://www.franceinfo.fr/elections/marine-le-pen-prete-a-faire-campagne-pour-la-presidentielle-avec-un-boulet-au-pied_8332515.html",
+          "media": "franceinfo",
+          "date": "2026-12-16"
+        },
+        {
+          "titre": "Présidentielle 2027 : la Cour de cassation rejette les onze QPC de Marine Le Pen",
+          "url": "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/",
+          "media": "Le Club des Juristes",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "candidats": [
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Jean-Luc Mélenchon se dit « très surpris » par le calendrier judiciaire de Marine Le Pen, qui « risque de peser d'une manière qui n'est pas juste sur le vote »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
+          "url": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au",
+          "media": "LCP",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "categorie": "candidature",
+      "titre": "François Hollande décidera fin janvier ; il renoncera si Raphaël Glucksmann réussit un « rassemblement large » et peut atteindre le second tour",
+      "sources": [
+        {
+          "titre": "\"Il faut qu'il y ait un rassemblement large\": François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
+          "media": "LCP",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "candidats": [
         "marine-le-pen",
         "jean-luc-melenchon",
         "david-lisnard"
@@ -106,6 +320,22 @@
           "url": "https://sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
           "media": "Sud Radio",
           "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "ralliement",
+      "titre": "Le Nouveau Centre, présidé par Hervé Morin, apporte son soutien officiel à David Lisnard",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Le Nouveau Centre choisit David Lisnard",
+          "url": "https://www.les-centristes.fr/le-nouveau-centre-choisit-david-lisnard/",
+          "media": "Le Nouveau Centre (site du parti)",
+          "date": "2026-12-16"
         }
       ]
     },
@@ -175,6 +405,22 @@
           "titre": "Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
           "url": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
           "media": "LCP",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "candidats": [
+        "bruno-retailleau"
+      ],
+      "categorie": "programme",
+      "titre": "Au Grand Continent, Bruno Retailleau annonce un référendum constitutionnel le 3 octobre 2027 et écarte une révision par l'article 11, jugée « démagogique »",
+      "sources": [
+        {
+          "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+          "media": "Le Grand Continent",
           "date": "2026-12-14"
         }
       ]
@@ -383,6 +629,22 @@
     {
       "date": "2026-12-12",
       "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "ralliement",
+      "titre": "Réuni en congrès, le FLNKS entérine son soutien à Jean-Luc Mélenchon ; LFI prévoit l'indépendance de la Nouvelle-Calédonie au 1er janvier 2028",
+      "sources": [
+        {
+          "titre": "Les indépendantistes calédoniens du FLNKS actent leur soutien à Jean-Luc Mélenchon à la présidentielle",
+          "url": "https://www.franceinfo.fr/france/nouvelle-caledonie/les-independantistes-caledoniens-du-flnks-actent-leur-soutien-a-jean-luc-melenchon-a-la-presidentielle_8327652.html",
+          "media": "franceinfo",
+          "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "candidats": [
         "marine-le-pen",
         "jean-luc-melenchon",
         "david-lisnard",
@@ -490,6 +752,22 @@
           "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
           "media": "franceinfo",
           "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "programme",
+      "titre": "Au Grand Continent, Édouard Philippe propose des « votations » annuelles et refuse toute désobéissance au droit européen, sauf pour la défense",
+      "sources": [
+        {
+          "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-11"
         }
       ]
     },

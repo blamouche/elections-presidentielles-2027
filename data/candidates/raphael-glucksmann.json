@@ -8,7 +8,7 @@
   "couleur": "#E8556D",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Candidature annoncée le 23 août 2026 au journal de 20 heures de TF1 (« Oui, je suis candidat à l'élection présidentielle »), en s'engageant à participer à la primaire sociale-démocrate et à en respecter le résultat. Après l'abandon à l'été 2026 d'une primaire unitaire de toute la gauche, il remporte dès le premier tour, le 11 octobre 2026, la primaire organisée par le Parti socialiste, Place publique et la Gauche républicaine et socialiste : 66,17 % des suffrages exprimés (79 613 voix, pour 120 787 votants), selon les résultats proclamés par Patrick Mennucci, président de la commission d'organisation de la primaire, devant Olivier Faure (14,46 %), Ségolène Royal (7,62 %), Emmanuel Maurel (5,92 %) et Jérôme Guedj (5,83 %) ; le chiffre de 66,13 % parfois repris ne correspond pas au résultat proclamé. Il exclut tout accord avec La France insoumise. Il est crédité d'environ 9 à 14 % des intentions de vote au premier tour selon les sondages cités par la presse (environ 12 % dans un sondage Ifop pour LCI publié le 3 novembre 2026). Le 7 novembre 2026, dans La Tribune Dimanche, il a rejeté l'idée, prêtée à Emmanuel Macron, d'une large coalition allant de lui à David Lisnard, qui selon lui « décrédibilise la politique » (« Comment imaginer une seconde une fusion entre mon projet et celui de David Lisnard ? »). Au 14 novembre 2026, aucun retrait ni ralliement de candidat de gauche en sa faveur n'était rapporté (LCP) ; sa campagne prépare un meeting présenté comme « le vrai coup d'envoi de la campagne », le 6 décembre 2026 au Paris Event Center. Le 19 novembre 2026, sur franceinfo, il a appelé les militants et électeurs écologistes à le rejoindre après l'ouverture de Marine Tondelier vers Jean-Luc Mélenchon, qu'il a qualifié d'« europhobe », et a invité ses soutiens à son meeting du 6 décembre à La Villette. François Hollande a indiqué le même jour qu'il n'assisterait pas à ce meeting. Le 3 décembre 2026, le maire PS de Saint-Ouen Karim Bouamrane a retiré sa candidature en sa faveur et annoncé sa présence au meeting du 6 décembre.",
+    "texte": "Candidature annoncée le 23 août 2026 au journal de 20 heures de TF1 (« Oui, je suis candidat à l'élection présidentielle »), en s'engageant à participer à la primaire sociale-démocrate et à en respecter le résultat. Après l'abandon à l'été 2026 d'une primaire unitaire de toute la gauche, il remporte dès le premier tour, le 11 octobre 2026, la primaire organisée par le Parti socialiste, Place publique et la Gauche républicaine et socialiste : 66,17 % des suffrages exprimés (79 613 voix, pour 120 787 votants), selon les résultats proclamés par Patrick Mennucci, président de la commission d'organisation de la primaire, devant Olivier Faure (14,46 %), Ségolène Royal (7,62 %), Emmanuel Maurel (5,92 %) et Jérôme Guedj (5,83 %) ; le chiffre de 66,13 % parfois repris ne correspond pas au résultat proclamé. Il exclut tout accord avec La France insoumise. Il est crédité d'environ 9 à 14 % des intentions de vote au premier tour selon les sondages cités par la presse (environ 12 % dans un sondage Ifop pour LCI publié le 3 novembre 2026). Le 7 novembre 2026, dans La Tribune Dimanche, il a rejeté l'idée, prêtée à Emmanuel Macron, d'une large coalition allant de lui à David Lisnard, qui selon lui « décrédibilise la politique » (« Comment imaginer une seconde une fusion entre mon projet et celui de David Lisnard ? »). Au 14 novembre 2026, aucun retrait ni ralliement de candidat de gauche en sa faveur n'était rapporté (LCP) ; sa campagne prépare un meeting présenté comme « le vrai coup d'envoi de la campagne », le 6 décembre 2026 au Paris Event Center. Le 19 novembre 2026, sur franceinfo, il a appelé les militants et électeurs écologistes à le rejoindre après l'ouverture de Marine Tondelier vers Jean-Luc Mélenchon, qu'il a qualifié d'« europhobe », et a invité ses soutiens à son meeting du 6 décembre à La Villette. François Hollande a indiqué le même jour qu'il n'assisterait pas à ce meeting. Le 3 décembre 2026, le maire PS de Saint-Ouen Karim Bouamrane a retiré sa candidature en sa faveur et annoncé sa présence au meeting du 6 décembre. Le 18 décembre 2026, l'ancien Premier ministre Bernard Cazeneuve lui a apporté son soutien lors d'une conférence de presse commune ; Raphaël Glucksmann a dit vouloir rassembler aussi « des personnalités centristes » et espérer le ralliement de François Hollande, qui réserve sa décision à la fin janvier.",
     "date": "2026-08-23",
     "sources": [
       {
@@ -82,6 +82,18 @@
         "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
         "media": "LCP",
         "date": "2026-12-03"
+      },
+      {
+        "titre": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+        "media": "LCP",
+        "date": "2026-12-18"
+      },
+      {
+        "titre": "\"Il faut qu'il y ait un rassemblement large\": François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
+        "media": "LCP",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -416,7 +428,7 @@
   },
   "programme": {
     "statut": "Propositions partielles",
-    "resume": "Le programme complet n'est pas encore publié ; le projet est coordonné par Marguerite Cazeneuve. Le 9 novembre 2026, Raphaël Glucksmann a présenté le volet écologique et les « 100 premiers jours » : 200 milliards d'euros d'investissements publics sur le quinquennat, financés notamment par une contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 millions d'euros, et des mesures de pouvoir d'achat (leasing social, chèque énergie, pompes à chaleur). Il défend aussi une surtaxe des « méga-héritages » pour baisser la CSG sur les salaires, l'abrogation de la réforme des retraites de 2023 avec un âge de référence à 62 ans, un service civique obligatoire et une convention citoyenne sur l'immigration. Il affiche l'objectif de stabiliser la dette à l'horizon 2032. Un second volet (biodiversité, eau, agriculture, santé) est annoncé. Le week-end des 14 et 15 novembre 2026, sa campagne diffuse un tract de dix propositions « pour sortir de la crise », dont le SMIC à 1 700 € net, l'abrogation de Parcoursup et une aide d'urgence contre la hausse des prix des carburants et de l'énergie (montant non précisé). Le 17 novembre 2026, il s'est dit favorable à la régularisation de 250 000 à 300 000 travailleurs sans papiers (entretien aux journaux du groupe Ebra).",
+    "resume": "Le programme complet n'est pas encore publié ; le projet est coordonné par Marguerite Cazeneuve. Le 9 novembre 2026, Raphaël Glucksmann a présenté le volet écologique et les « 100 premiers jours » : 200 milliards d'euros d'investissements publics sur le quinquennat, financés notamment par une contribution exceptionnelle de 5 % sur les patrimoines de plus de 100 millions d'euros, et des mesures de pouvoir d'achat (leasing social, chèque énergie, pompes à chaleur). Il défend aussi une surtaxe des « méga-héritages » pour baisser la CSG sur les salaires, l'abrogation de la réforme des retraites de 2023 avec un âge de référence à 62 ans, un service civique obligatoire et une convention citoyenne sur l'immigration. Il affiche l'objectif de stabiliser la dette à l'horizon 2032. Un second volet (biodiversité, eau, agriculture, santé) est annoncé. Le week-end des 14 et 15 novembre 2026, sa campagne diffuse un tract de dix propositions « pour sortir de la crise », dont le SMIC à 1 700 € net, l'abrogation de Parcoursup et une aide d'urgence contre la hausse des prix des carburants et de l'énergie (montant non précisé). Le 17 novembre 2026, il s'est dit favorable à la régularisation de 250 000 à 300 000 travailleurs sans papiers (entretien aux journaux du groupe Ebra). Le 18 décembre 2026, au Grand Continent, il a détaillé son volet institutionnel : proportionnelle régionale avant toute dissolution, vote de confiance obligatoire, censure constructive, suppression du 49.3 et fin du droit de veto au Conseil européen.",
     "documents": [
       {
         "titre": "Présidentielle : Glucksmann promet 200 milliards d'euros pour la sortie des énergies fossiles",
@@ -1183,8 +1195,74 @@
             }
           ]
         }
+      },
+      {
+        "id": "proportionnelle-fin-49-3",
+        "theme": "institutions-democratie",
+        "type": "proposition",
+        "titre": "Proportionnelle avant la dissolution, censure constructive et fin du 49.3",
+        "description": "Faire adopter dès l'élection la proportionnelle aux législatives, à l'échelle régionale avec des circonscriptions infrarégionales, avant toute dissolution et par référendum de l'article 11 si les parlementaires ne s'accordent pas. Il y joint un vote de confiance obligatoire pour tout nouveau gouvernement, une motion de censure « constructive » (une majorité alternative doit être proposée) et la suppression du 49.3. Il maintient l'élection du président au suffrage universel direct.",
+        "chiffres": [
+          "Calendrier annoncé : réforme réglée « à la fin de l'été » 2027"
+        ],
+        "date": "2026-12-18",
+        "sources": [
+          {
+            "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+            "media": "Le Grand Continent",
+            "date": "2026-12-18"
+          }
+        ],
+        "factCheck": {
+          "verdict": "plutot-vrai",
+          "analyse": "La distinction juridique est exacte pour la proportionnelle : l'article 34 de la Constitution confie à la loi le régime électoral des assemblées, une loi ordinaire peut donc suffire pour changer le mode de scrutin. En revanche, le vote de confiance obligatoire, la censure constructive et la suppression du 49.3 touchent aux articles 49 et 50 et supposent une révision par l'article 89 : vote du même texte par l'Assemblée et le Sénat, puis référendum ou majorité des trois cinquièmes au Congrès. Cette partie dépend donc de l'accord du Sénat.",
+          "sources": [
+            {
+              "titre": "Texte intégral de la Constitution du 4 octobre 1958 en vigueur",
+              "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+              "media": "Conseil constitutionnel",
+              "date": "2026-12-19"
+            },
+            {
+              "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+              "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+              "media": "Le Grand Continent",
+              "date": "2026-12-18"
+            }
+          ]
+        }
+      },
+      {
+        "id": "conseil-constitutionnel-nominations",
+        "theme": "institutions-democratie",
+        "type": "proposition",
+        "titre": "Conseil constitutionnel : président élu par ses pairs et nominations approuvées",
+        "description": "Faire élire le président du Conseil constitutionnel par ses membres au lieu de le faire nommer par le président de la République, exiger une approbation parlementaire des nominations (majorité simple, voire trois cinquièmes de votes favorables) et ne nommer que des personnes ayant une expérience juridique.",
+        "chiffres": [],
+        "date": "2026-12-18",
+        "sources": [
+          {
+            "titre": "Comment Raphaël Glucksmann veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+            "media": "Le Grand Continent",
+            "date": "2026-12-18"
+          }
+        ],
+        "factCheck": {
+          "verdict": "vrai",
+          "analyse": "Le constat invoqué est exact : selon l'article 13 de la Constitution, une nomination n'est aujourd'hui bloquée que si les votes négatifs atteignent trois cinquièmes des suffrages exprimés dans les deux commissions compétentes, et l'article 56 confie au chef de l'État la nomination du président du Conseil. La réforme exige donc une révision constitutionnelle. Le verdict porte sur ce constat, non sur l'opportunité de la mesure.",
+          "sources": [
+            {
+              "titre": "Texte intégral de la Constitution du 4 octobre 1958 en vigueur",
+              "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+              "media": "Conseil constitutionnel",
+              "date": "2026-12-19"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-03"
+  "derniereMiseAJour": "2026-12-19"
 }

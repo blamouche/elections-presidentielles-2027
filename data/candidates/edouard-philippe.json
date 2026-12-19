@@ -1738,8 +1738,43 @@
             }
           ]
         }
+      },
+      {
+        "id": "votations-journee-democratie",
+        "theme": "institutions-democratie",
+        "type": "proposition",
+        "titre": "Créer des « votations » et une journée annuelle de la démocratie",
+        "description": "Ajouter à la Constitution un titre permettant d'organiser des votations, consultations sans valeur législative qui trancheraient des orientations, éventuellement chaque année lors d'une journée de la démocratie. Il envisage aussi des référendums sur des lois-cadres par l'article 11 et refuse d'utiliser cet article pour réviser la Constitution.",
+        "chiffres": [],
+        "date": "2026-12-11",
+        "sources": [
+          {
+            "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+            "media": "Le Grand Continent",
+            "date": "2026-12-11"
+          }
+        ],
+        "factCheck": {
+          "verdict": "plutot-vrai",
+          "analyse": "Le candidat présente lui-même les votations comme relevant d'une révision constitutionnelle ; celle-ci exige, selon l'article 89, l'accord des deux assemblées puis un référendum ou les trois cinquièmes du Congrès. L'article 11 limite le référendum aux projets de loi portant sur des domaines définis, ce qui correspond à la contrainte qu'il décrit. Une votation sans valeur législative n'obligerait pas juridiquement le Parlement.",
+          "sources": [
+            {
+              "titre": "Texte intégral de la Constitution du 4 octobre 1958 en vigueur",
+              "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+              "media": "Conseil constitutionnel",
+              "date": "2026-12-19"
+            },
+            {
+              "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+              "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+              "media": "Le Grand Continent",
+              "date": "2026-12-11"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-04"
+  "derniereMiseAJour": "2026-12-19"
 }

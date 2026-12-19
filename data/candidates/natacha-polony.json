@@ -8,7 +8,7 @@
   "couleur": "#7B3F61",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Déclarée le 14 octobre 2026 dans la Grande Matinale de France Inter (« Je ne peux pas continuer à regarder mon pays s'effondrer »), puis dans une vidéo sur les réseaux sociaux. Elle présente une « candidature de rassemblement » visant les « orphelins de la politique », portée par le mouvement « Nous sommes la France » lancé fin août-début septembre 2026, qui revendique 60 000 sympathisants (chiffre non vérifié). Elle se réclame de la « gauche républicaine » et du gaullisme social ; Jean-Pierre Chevènement lui a apporté son soutien fin octobre 2026. Le 1er novembre 2026, elle revendiquait 174 promesses de parrainage de maires sur les 500 requis (déclaratif). LCP la classe parmi les candidats déclarés issus de la société civile.",
+    "texte": "Déclarée le 14 octobre 2026 dans la Grande Matinale de France Inter (« Je ne peux pas continuer à regarder mon pays s'effondrer »), puis dans une vidéo sur les réseaux sociaux. Elle présente une « candidature de rassemblement » visant les « orphelins de la politique », portée par le mouvement « Nous sommes la France » lancé fin août-début septembre 2026, qui revendique 60 000 sympathisants (chiffre non vérifié). Elle se réclame de la « gauche républicaine » et du gaullisme social ; Jean-Pierre Chevènement lui a apporté son soutien fin octobre 2026. Le 1er novembre 2026, elle revendiquait 174 promesses de parrainage de maires sur les 500 requis (déclaratif). LCP la classe parmi les candidats déclarés issus de la société civile. Le 17 décembre 2026 sur franceinfo, elle a affirmé avoir réuni 320 des 500 parrainages nécessaires.",
     "date": "2026-10-14",
     "sources": [
       {
@@ -52,6 +52,12 @@
         "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
         "media": "LCP",
         "date": "2026-11-10"
+      },
+      {
+        "titre": "Natacha Polony défend un \"projet gaulliste\" et \"l'indépendance de la nation par la production\", déclare-t-elle dans une interview sur franceinfo",
+        "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
+        "media": "franceinfo",
+        "date": "2026-12-17"
       }
     ]
   },
@@ -710,8 +716,37 @@
             }
           ]
         }
+      },
+      {
+        "id": "remplacer-bac-certifications",
+        "theme": "education",
+        "type": "proposition",
+        "titre": "Remplacer le baccalauréat par des certifications",
+        "description": "Supprimer le baccalauréat et le remplacer par des certifications réparties sur toute la scolarité.",
+        "chiffres": [],
+        "date": "2026-12-18",
+        "sources": [
+          {
+            "titre": "Elle supprime le bac si elle est présidente",
+            "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-supprime-le-bac-si-elle-est-presidente_8335476.html",
+            "media": "franceinfo",
+            "date": "2026-12-18"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "La source consultée ne précise ni le contenu des certifications, ni leur calendrier, ni les conséquences sur l'accès à l'université, et ne cite aucune évaluation indépendante.",
+          "sources": [
+            {
+              "titre": "Elle supprime le bac si elle est présidente",
+              "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-supprime-le-bac-si-elle-est-presidente_8335476.html",
+              "media": "franceinfo",
+              "date": "2026-12-18"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-13"
+  "derniereMiseAJour": "2026-12-19"
 }

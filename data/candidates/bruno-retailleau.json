@@ -915,12 +915,13 @@
         "theme": "institutions-democratie",
         "type": "proposition",
         "titre": "Donner « le dernier mot » au peuple face aux censures du Conseil constitutionnel",
-        "description": "Projet de loi constitutionnelle complétant l'article 62 : dans l'année suivant une décision d'inconstitutionnalité (ou une réserve d'interprétation), le président de la République pourrait soumettre au référendum, ou au Congrès à la majorité des trois cinquièmes, l'autorisation de promulguer ou de rétablir la disposition censurée, sans contrôle juridictionnel ultérieur. Le candidat veut soumettre ce projet à référendum dès la rentrée 2027, avec une « charte de l'ordre républicain ».",
+        "description": "Projet de loi constitutionnelle complétant l'article 62 : dans l'année suivant une décision d'inconstitutionnalité (ou une réserve d'interprétation), le président de la République pourrait soumettre au référendum, ou au Congrès à la majorité des trois cinquièmes, l'autorisation de promulguer ou de rétablir la disposition censurée, sans contrôle juridictionnel ultérieur. Le candidat veut soumettre ce projet à référendum dès la rentrée 2027, avec une « charte de l'ordre républicain ». Le 14 décembre 2026, au Grand Continent, il précise le calendrier : révision déposée au Sénat dès le 25 mai, référendum le 3 octobre 2027, par l'article 89 et non par l'article 11. Le référendum législatif serait ouvert à toute matière législative, hors lois constitutionnelles.",
         "chiffres": [
           "Délai : un an après la décision de censure",
-          "Congrès : majorité des 3/5"
+          "Congrès : majorité des 3/5",
+          "Référendum constitutionnel annoncé : 3 octobre 2027"
         ],
-        "date": "2026-09",
+        "date": "2026-12-14",
         "sources": [
           {
             "titre": "Le peuple pourra-t-il censurer une censure du Conseil constitutionnel comme le veut Bruno Retailleau ?",
@@ -933,6 +934,12 @@
             "url": "https://kohenavocats.com/referendum-renverser-decision-conseil-constitutionnel-retailleau-ferrand-article-62/",
             "media": "Cabinet Kohen Avocats",
             "date": "2026-10-10"
+          },
+          {
+            "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+            "media": "Le Grand Continent",
+            "date": "2026-12-14"
           }
         ],
         "factCheck": {
@@ -959,15 +966,21 @@
         "theme": "europe-international",
         "type": "proposition",
         "titre": "Permettre de déroger au droit européen et international",
-        "description": "Inscrire dans la Constitution la possibilité pour la France de déroger, dans certains cas touchant aux « intérêts fondamentaux de la nation », à la primauté de normes européennes ou internationales, afin de « restaurer la souveraineté du peuple ».",
+        "description": "Inscrire dans la Constitution la possibilité pour la France de déroger, dans certains cas touchant aux « intérêts fondamentaux de la nation », à la primauté de normes européennes ou internationales, afin de « restaurer la souveraineté du peuple ». Le 14 décembre 2026, il écarte un « Frexit juridique » et une sortie de la CEDH : le droit européen resterait au-dessus de la loi mais sous la Constitution, et une loi organique pourrait écarter une disposition précise d'un traité.",
         "chiffres": [],
-        "date": "2026-09-10",
+        "date": "2026-12-14",
         "sources": [
           {
             "titre": "« Restaurer la souveraineté du peuple » : Bruno Retailleau veut défier le droit européen et international",
             "url": "https://lessurligneurs.eu/restaurer-la-souverainete-du-peuple-bruno-retailleau-veut-defier-le-droit-europeen-et-international/",
             "media": "Les Surligneurs",
             "date": "2026-09-10"
+          },
+          {
+            "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+            "media": "Le Grand Continent",
+            "date": "2026-12-14"
           }
         ],
         "factCheck": {
@@ -1378,5 +1391,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-18"
+  "derniereMiseAJour": "2026-12-19"
 }

@@ -1,19 +1,25 @@
 {
   "id": "edouard-philippe",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-19",
   "resume": "Édouard Philippe présente l'Europe comme « une condition de la puissance de la France » et propose une « subsidiarité stratégique » avec les États volontaires. Il défend un soutien plein à l'Ukraine, une base industrielle de défense européenne au sein de l'OTAN et la réciprocité commerciale face à la Chine.",
   "axes": {
     "europe": {
       "position": 1,
       "titre": "Europe condition de la puissance française",
-      "resume": "Dans une pièce de doctrine (juin 2026), il écarte l'alternative fédéralisme/souverainisme au profit d'une « subsidiarité stratégique », propose d'avancer avec les États volontaires, de consacrer environ 100 Md€ à la défense dans le cadre financier 2028-2034 et d'achever l'union des marchés de capitaux.",
-      "date": "2026-06-18",
+      "resume": "Dans une pièce de doctrine (juin 2026), il écarte l'alternative fédéralisme/souverainisme au profit d'une « subsidiarité stratégique », propose d'avancer avec les États volontaires, de consacrer environ 100 Md€ à la défense dans le cadre financier 2028-2034 et d'achever l'union des marchés de capitaux. Le 11 décembre 2026, il refuse toute désobéissance aux traités, avec une exception : la souveraineté de la défense française (temps de travail des militaires, exportations d'armement).",
+      "date": "2026-12-11",
       "sources": [
         {
           "titre": "Le moment gaullien (pièce de doctrine d'Édouard Philippe)",
           "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",
           "media": "Le Grand Continent",
           "date": "2026-06-18"
+        },
+        {
+          "titre": "Comment Édouard Philippe veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/11/edouard-philippe-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-11"
         }
       ]
     },

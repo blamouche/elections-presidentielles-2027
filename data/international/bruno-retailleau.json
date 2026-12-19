@@ -1,19 +1,25 @@
 {
   "id": "bruno-retailleau",
-  "derniereMiseAJour": "2026-11-18",
+  "derniereMiseAJour": "2026-12-19",
   "resume": "Bruno Retailleau, candidat des Républicains, défend une primauté du droit national sur certaines normes européennes et internationales. Il soutient l'Ukraine face à la Russie, à qui il a consacré son premier déplacement international de campagne en mai 2026, tout en jugeant l'adhésion de Kiev à l'UE et à l'OTAN impossible à court et moyen terme. Aucune position publique récente n'a été identifiée sur l'OTAN, Donald Trump ou la Chine.",
   "axes": {
     "europe": {
       "position": -1,
       "titre": "Pouvoir déroger au droit européen",
-      "resume": "Propose (septembre 2026) d'inscrire dans la Constitution la possibilité pour la France de déroger, lorsque les « intérêts fondamentaux de la nation » sont en jeu, à la primauté de normes européennes ou internationales, afin de « restaurer la souveraineté du peuple ». Il ne propose pas de sortie de l'UE.",
-      "date": "2026-09-10",
+      "resume": "Propose (septembre 2026) d'inscrire dans la Constitution la possibilité pour la France de déroger, lorsque les « intérêts fondamentaux de la nation » sont en jeu, à la primauté de normes européennes ou internationales, afin de « restaurer la souveraineté du peuple ». Il ne propose pas de sortie de l'UE. Le 14 décembre 2026, il écarte un « Frexit juridique » et une sortie de la CEDH, et veut placer le droit européen sous la Constitution mais au-dessus de la loi.",
+      "date": "2026-12-14",
       "sources": [
         {
           "titre": "« Restaurer la souveraineté du peuple » : Bruno Retailleau veut défier le droit européen et international",
           "url": "https://lessurligneurs.eu/restaurer-la-souverainete-du-peuple-bruno-retailleau-veut-defier-le-droit-europeen-et-international/",
           "media": "Les Surligneurs",
           "date": "2026-09-10"
+        },
+        {
+          "titre": "Comment Bruno Retailleau veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-14"
         }
       ]
     },
