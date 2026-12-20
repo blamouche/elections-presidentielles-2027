@@ -8,7 +8,7 @@
   "couleur": "#0D2C54",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Candidature annoncée le 7 juillet 2026 au journal de 20 heures de TF1 (« Ce soir, je suis candidate à l'élection présidentielle »), quelques heures après sa condamnation en appel dans l'affaire des assistants parlementaires européens du FN ; elle a annoncé le même soir un pourvoi en cassation, qui suspend l'exécution de la peine, et a indiqué que Jordan Bardella mènerait campagne à ses côtés et serait son Premier ministre en cas de victoire. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » et examinera le pourvoi le 4 mars 2027, après avoir refusé le 16 décembre 2026 de transmettre ses questions prioritaires de constitutionnalité. Son éligibilité fait l'objet d'un débat juridique ; c'est le Conseil constitutionnel qui arrêtera la liste des candidats (au plus tard le 26 mars 2027). Slogan de campagne : « Pour la France, la Renaissance ». Dans Valeurs actuelles (daté du 3 décembre 2026), elle affirme qu'« il n'y a aucune chance » qu'elle ne soit pas candidate, maintient son intention de nommer Jordan Bardella à Matignon et annonce un gouvernement « d'union nationale » ouvert à d'autres formations que le RN. Le 16 décembre 2026, après le rejet de ses QPC par la Cour de cassation, elle a dit être candidate même « avec un boulet au pied », n'excluant plus de faire campagne sous bracelet électronique.",
+    "texte": "Candidature annoncée le 7 juillet 2026 au journal de 20 heures de TF1 (« Ce soir, je suis candidate à l'élection présidentielle »), quelques heures après sa condamnation en appel dans l'affaire des assistants parlementaires européens du FN ; elle a annoncé le même soir un pourvoi en cassation, qui suspend l'exécution de la peine, et a indiqué que Jordan Bardella mènerait campagne à ses côtés et serait son Premier ministre en cas de victoire. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » et examinera le pourvoi le 4 mars 2027, après avoir refusé le 16 décembre 2026 de transmettre ses questions prioritaires de constitutionnalité. Son éligibilité fait l'objet d'un débat juridique ; c'est le Conseil constitutionnel qui arrêtera la liste des candidats (au plus tard le 26 mars 2027). Slogan de campagne : « Pour la France, la Renaissance ». Dans Valeurs actuelles (daté du 3 décembre 2026), elle affirme qu'« il n'y a aucune chance » qu'elle ne soit pas candidate, maintient son intention de nommer Jordan Bardella à Matignon et annonce un gouvernement « d'union nationale » ouvert à d'autres formations que le RN. Le 16 décembre 2026, après le rejet de ses QPC par la Cour de cassation, elle a dit être candidate même « avec un boulet au pied », n'excluant plus de faire campagne sous bracelet électronique. Le 18 décembre, elle a déclaré ne voir « aucune raison pour l'instant » de retirer son pourvoi ; ses avocats doivent demander à la Cour de cassation un avis sur les conséquences d'une éventuelle cassation.",
     "date": "2026-07-07",
     "sources": [
       {
@@ -64,6 +64,12 @@
         "url": "https://www.franceinfo.fr/elections/marine-le-pen-prete-a-faire-campagne-pour-la-presidentielle-avec-un-boulet-au-pied_8332515.html",
         "media": "franceinfo",
         "date": "2026-12-16"
+      },
+      {
+        "titre": "Marine Le Pen affirme qu'elle n'a \"aucune raison pour l'instant d'envisager de retirer son pourvoi\" en cassation",
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-affirme-qu-elle-n-a-aucune-raison-pour-l-instant-d-envisager-de-retirer-son-pourvoi-en-cassation_AD-202612180570.html",
+        "media": "BFMTV",
+        "date": "2026-12-18"
       }
     ]
   },
@@ -494,7 +500,7 @@
         "titre": "Affaire des assistants parlementaires européens du Front national",
         "statut": "condamnation-non-definitive",
         "role": "prévenue",
-        "resume": "Il est reproché au Front national (devenu RN) et à plusieurs de ses élus d'avoir rémunéré avec des fonds du Parlement européen des assistants parlementaires travaillant en réalité pour le parti, entre 2004 et 2016. Le 31 mars 2025, le tribunal correctionnel de Paris a condamné Marine Le Pen pour détournement de fonds publics à quatre ans d'emprisonnement dont deux ans ferme aménageables sous bracelet électronique, 100 000 euros d'amende et cinq ans d'inéligibilité avec exécution provisoire ; le parti a été condamné à 2 millions d'euros d'amende dont 1 million avec sursis. Le procès en appel s'est tenu devant la cour d'appel de Paris du 13 janvier au 12 février 2026 (Marine Le Pen, le RN et onze autres prévenus). Le parquet général a requis le 3 février 2026 quatre ans de prison dont un ferme et cinq ans d'inéligibilité sans exécution provisoire. Le 7 juillet 2026, la cour d'appel de Paris l'a déclarée coupable (emplois de Guillaume L'Huillier, Micheline Bruna, Thierry Légier et Catherine Griset notamment, préjudice total du Parlement européen évalué à 2,8 millions d'euros pour 2004-2016) et l'a condamnée à trois ans d'emprisonnement dont deux avec sursis (l'année ferme sous forme de détention à domicile sous surveillance électronique), 100 000 euros d'amende et 45 mois d'inéligibilité dont 30 avec sursis, soit 15 mois ferme considérés comme déjà exécutés depuis le 31 mars 2025 ; le RN a été condamné à 2 millions d'euros d'amende dont 1 million avec sursis et à la confiscation d'un million d'euros. Marine Le Pen a formé un pourvoi en cassation (13 pourvois enregistrés entre le 7 et le 17 juillet 2026), qui suspend l'exécution de l'arrêt. Le parquet général a renoncé le 15 juillet 2026 à former un pourvoi. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » ; les mémoires ont été déposés le 15 octobre 2026 et la Cour a désigné deux conseillers rapporteurs et deux avocats généraux. Le 16 décembre 2026, la Cour de cassation a refusé de transmettre au Conseil constitutionnel les onze QPC de la défense, qui contestaient notamment l'application du délit aux députés européens, les jugeant irrecevables ou dépourvues de caractère sérieux. L'audience sur les pourvois est donc prévue le 4 mars 2027, avec une décision environ un mois plus tard, avant le premier tour. Un rejet rendrait la condamnation définitive ; une cassation entraînerait un nouveau procès ; Marine Le Pen peut aussi se désister jusqu'à l'audience, ce qui rendrait applicable l'arrêt d'appel. Des juristes divergent sur l'effet du pourvoi sur son éligibilité : le magistrat honoraire Didier Guérin estime que l'exécution provisoire de première instance s'applique de nouveau, le procureur général près la Cour de cassation Rémy Heitz soutient le contraire ; le Conseil constitutionnel, qui arrête la liste des candidats, tranchera. Au 19 décembre 2026, la condamnation n'est pas définitive.",
+        "resume": "Il est reproché au Front national (devenu RN) et à plusieurs de ses élus d'avoir rémunéré avec des fonds du Parlement européen des assistants parlementaires travaillant en réalité pour le parti, entre 2004 et 2016. Le 31 mars 2025, le tribunal correctionnel de Paris a condamné Marine Le Pen pour détournement de fonds publics à quatre ans d'emprisonnement dont deux ans ferme aménageables sous bracelet électronique, 100 000 euros d'amende et cinq ans d'inéligibilité avec exécution provisoire ; le parti a été condamné à 2 millions d'euros d'amende dont 1 million avec sursis. Le procès en appel s'est tenu devant la cour d'appel de Paris du 13 janvier au 12 février 2026 (Marine Le Pen, le RN et onze autres prévenus). Le parquet général a requis le 3 février 2026 quatre ans de prison dont un ferme et cinq ans d'inéligibilité sans exécution provisoire. Le 7 juillet 2026, la cour d'appel de Paris l'a déclarée coupable (emplois de Guillaume L'Huillier, Micheline Bruna, Thierry Légier et Catherine Griset notamment, préjudice total du Parlement européen évalué à 2,8 millions d'euros pour 2004-2016) et l'a condamnée à trois ans d'emprisonnement dont deux avec sursis (l'année ferme sous forme de détention à domicile sous surveillance électronique), 100 000 euros d'amende et 45 mois d'inéligibilité dont 30 avec sursis, soit 15 mois ferme considérés comme déjà exécutés depuis le 31 mars 2025 ; le RN a été condamné à 2 millions d'euros d'amende dont 1 million avec sursis et à la confiscation d'un million d'euros. Marine Le Pen a formé un pourvoi en cassation (13 pourvois enregistrés entre le 7 et le 17 juillet 2026), qui suspend l'exécution de l'arrêt. Le parquet général a renoncé le 15 juillet 2026 à former un pourvoi. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » ; les mémoires ont été déposés le 15 octobre 2026 et la Cour a désigné deux conseillers rapporteurs et deux avocats généraux. Le 16 décembre 2026, la Cour de cassation a refusé de transmettre au Conseil constitutionnel les onze QPC de la défense, qui contestaient notamment l'application du délit aux députés européens, les jugeant irrecevables ou dépourvues de caractère sérieux. L'audience sur les pourvois est donc prévue le 4 mars 2027, avec une décision environ un mois plus tard, avant le premier tour. Un rejet rendrait la condamnation définitive ; une cassation entraînerait un nouveau procès ; Marine Le Pen peut aussi se désister jusqu'à l'audience, ce qui rendrait applicable l'arrêt d'appel. Des juristes divergent sur l'effet du pourvoi sur son éligibilité : le magistrat honoraire Didier Guérin estime que l'exécution provisoire de première instance s'applique de nouveau, le procureur général près la Cour de cassation Rémy Heitz soutient le contraire ; le Conseil constitutionnel, qui arrête la liste des candidats, tranchera. Le 18 décembre 2026, elle a dit n'avoir « aucune raison pour l'instant » de retirer son pourvoi. Au 20 décembre 2026, la condamnation n'est pas définitive.",
         "chronologie": [
           {
             "date": "2015-03-24",
@@ -815,6 +821,12 @@
             "url": "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/",
             "media": "Le Club des Juristes",
             "date": "2026-12-16"
+          },
+          {
+            "titre": "Marine Le Pen affirme qu'elle n'a \"aucune raison pour l'instant d'envisager de retirer son pourvoi\" en cassation",
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-affirme-qu-elle-n-a-aucune-raison-pour-l-instant-d-envisager-de-retirer-son-pourvoi-en-cassation_AD-202612180570.html",
+            "media": "BFMTV",
+            "date": "2026-12-18"
           }
         ]
       },
@@ -1941,8 +1953,37 @@
             }
           ]
         }
+      },
+      {
+        "id": "principe-precaution",
+        "theme": "environnement-energie",
+        "type": "proposition",
+        "titre": "Remplacer le principe de précaution par un « principe de réparation »",
+        "description": "Remplacer dans la Constitution le principe de précaution par un « principe de réparation » : réparer les dommages éventuels une fois survenus plutôt que bloquer des projets par anticipation. La révision passerait par un référendum au titre de l'article 11.",
+        "chiffres": [],
+        "date": "2026-12-02",
+        "sources": [
+          {
+            "titre": "\"Beaucoup d'efforts pour pas grand-chose\": que dit le principe de précaution et que changerait sa suppression défendue à droite?",
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/beaucoup-d-efforts-pour-pas-grand-chose-que-dit-le-principe-de-precaution-et-que-changerait-sa-suppression-defendue-a-droite_AN-202612200018.html",
+            "media": "BFMTV",
+            "date": "2026-12-20"
+          }
+        ],
+        "factCheck": {
+          "verdict": "invérifiable",
+          "analyse": "Le principe de précaution (article 5 de la Charte de l'environnement) est dans la Constitution depuis 2005. Selon l'avocat en droit de l'environnement Arnaud Gossement, interrogé par BFMTV, le Conseil constitutionnel n'a jamais censuré de loi sur ce fondement, et le principe resterait applicable par le Code de l'environnement et le droit européen même s'il sortait de la Constitution. L'effet concret est donc incertain. La voie choisie est contestée : le président du Conseil constitutionnel, Richard Ferrand, a écarté en octobre 2026 une révision par l'article 11 (« ça n'existe pas »), la procédure prévue étant celle de l'article 89.",
+          "sources": [
+            {
+              "titre": "\"Beaucoup d'efforts pour pas grand-chose\": que dit le principe de précaution et que changerait sa suppression défendue à droite?",
+              "url": "https://www.bfmtv.com/politique/elections/presidentielle/beaucoup-d-efforts-pour-pas-grand-chose-que-dit-le-principe-de-precaution-et-que-changerait-sa-suppression-defendue-a-droite_AN-202612200018.html",
+              "media": "BFMTV",
+              "date": "2026-12-20"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-19"
+  "derniereMiseAJour": "2026-12-20"
 }

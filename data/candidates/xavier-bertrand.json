@@ -8,7 +8,7 @@
   "couleur": "#0066CC",
   "statutCandidature": "potentiel",
   "candidature": {
-    "texte": "Xavier Bertrand a dit le 27 août 2026, à l'université d'été du Medef, qu'il serait candidat (« Je le serai »), tout en précisant que « le moment n'est pas venu » de se déclarer officiellement. Il a annoncé qu'il se présenterait « en candidat indépendant », sans passer par Les Républicains, dont le candidat est Bruno Retailleau, et refuse toute primaire de la droite et du centre. Il prévoit une déclaration officielle d'ici la fin de l'année 2026 ; au 10 novembre 2026, LCP le classe encore parmi les candidats potentiels, une annonce étant attendue « d'ici la fin de l'année ».",
+    "texte": "Xavier Bertrand a dit le 27 août 2026, à l'université d'été du Medef, qu'il serait candidat (« Je le serai »), tout en précisant que « le moment n'est pas venu » de se déclarer officiellement. Il a annoncé qu'il se présenterait « en candidat indépendant », sans passer par Les Républicains, dont le candidat est Bruno Retailleau, et refuse toute primaire de la droite et du centre. Il prévoit une déclaration officielle d'ici la fin de l'année 2026 ; au 10 novembre 2026, LCP le classe encore parmi les candidats potentiels, une annonce étant attendue « d'ici la fin de l'année ». Mi-décembre 2026, il a repoussé cette annonce à janvier 2027, selon RTL, qui l'explique par la montée de David Lisnard dans les sondages.",
     "date": "2026-08-27",
     "sources": [
       {
@@ -52,6 +52,12 @@
         "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
         "media": "LCP",
         "date": "2026-11-10"
+      },
+      {
+        "titre": "\"Décembre, c'est le mois de David Lisnard\" : pourquoi Xavier Bertrand repousse encore son entrée dans la présidentielle 2027",
+        "url": "https://www.rtl.fr/actu/politique/decembre-c-est-le-mois-de-david-lisnard-pourquoi-xavier-bertrand-repousse-encore-son-entree-dans-la-presidentielle-2027-7900707404",
+        "media": "RTL",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -943,5 +949,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-13"
+  "derniereMiseAJour": "2026-12-20"
 }

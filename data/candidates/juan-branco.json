@@ -50,7 +50,7 @@
         }
       ]
     },
-    "resume": "Juan Branco est un avocat, docteur en droit et essayiste franco-espagnol (naturalisé français en 2010), fils du producteur de cinéma Paulo Branco. Ancien conseiller juridique de WikiLeaks et de Julian Assange, il s'est fait connaître du grand public avec Crépuscule (2019), pamphlet contre Emmanuel Macron, et par son soutien au mouvement des Gilets jaunes. Passé par Les Verts, la campagne de François Hollande en 2012 puis La France insoumise (candidat aux législatives de 2017), il se présente en 2027 sur une ligne de rupture : RIC, référendums sur l'appartenance à l'UE, à l'euro et à l'OTAN, nationalisations. Mis en examen pour viol depuis novembre 2021, il conteste les faits ; le parquet de Paris a requis en août 2026 son renvoi devant une cour criminelle départementale, décision qui appartient aux juges d'instruction. Il est présumé innocent.",
+    "resume": "Juan Branco est un avocat, docteur en droit et essayiste franco-espagnol (naturalisé français en 2010), fils du producteur de cinéma Paulo Branco. Ancien conseiller juridique de WikiLeaks et de Julian Assange, il s'est fait connaître du grand public avec Crépuscule (2019), pamphlet contre Emmanuel Macron, et par son soutien au mouvement des Gilets jaunes. Passé par Les Verts, la campagne de François Hollande en 2012 puis La France insoumise (candidat aux législatives de 2017), il se présente en 2027 sur une ligne de rupture : RIC, référendums sur l'appartenance à l'UE, à l'euro et à l'OTAN, nationalisations. Mis en cause pour viols et agression sexuelle, ce qu'il conteste, il a obtenu un non-lieu annoncé le 11 décembre 2026 ; les plaignantes ont fait appel.",
     "formation": [
       {
         "texte": "École normale supérieure (admis en 2009, diplômé en 2013).",
@@ -187,6 +187,12 @@
         "url": "https://ruches.org",
         "media": "Les Ruches (site du mouvement)",
         "date": "2026"
+      },
+      {
+        "titre": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel",
+        "url": "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html",
+        "media": "franceinfo (AFP)",
+        "date": "2026-12-12"
       }
     ]
   },
@@ -287,13 +293,13 @@
     }
   ],
   "judiciaire": {
-    "note": "Mis en examen pour viol depuis novembre 2021 ; par un réquisitoire du 6 août 2026, le parquet de Paris a requis son renvoi devant une cour criminelle départementale pour ces faits et un non-lieu pour des faits dénoncés par deux autres plaignantes. Aucune ordonnance des juges d'instruction n'est connue au 13/11/2026 ; il conteste les faits et reste présumé innocent. Aucune condamnation pénale connue ; sanction disciplinaire d'avocat confirmée en appel (pourvoi en cassation formé).",
+    "note": "Non-lieu prononcé pour l'ensemble des accusations de viols et d'agression sexuelle (annoncé le 11 décembre 2026), en partie contre les réquisitions du parquet ; les trois plaignantes ont fait appel, la décision n'est donc pas définitive. Il conteste les faits et reste présumé innocent. Aucune condamnation pénale connue ; sanction disciplinaire d'avocat confirmée en appel (pourvoi en cassation formé).",
     "affaires": [
       {
         "titre": "Accusations de viol et d'agressions sexuelles (informations judiciaires ouvertes à partir de 2021)",
-        "statut": "mise-en-examen",
-        "role": "mis en examen",
-        "resume": "Une plaignante, alors étudiante de 20 ans, l'accuse de l'avoir violée au printemps 2021 à son domicile après lui avoir fait consommer un médicament opiacé ; il affirme que la relation était consentie. Il a été mis en examen pour viol en novembre 2021. Deux autres femmes l'accusent de viol (faits de 2017) et d'agression sexuelle ; en décembre 2024, Libération a publié les témoignages de quatre femmes dénonçant des faits commis entre 2017 et 2021. Par un réquisitoire définitif daté du 6 août 2026, révélé le 1er septembre 2026 (AFP), le parquet de Paris a requis son renvoi devant la cour criminelle départementale pour le viol de 2021 et un non-lieu pour les faits dénoncés par les deux autres plaignantes (charges jugées insuffisantes ou doute devant profiter au mis en examen). La décision de renvoi appartient aux juges d'instruction ; aucune ordonnance n'est connue au 13/11/2026. Juan Branco conteste les accusations, dénonce un « dossier vide » et bénéficie de la présomption d'innocence.",
+        "statut": "non-lieu",
+        "role": "mis en cause (non-lieu, appel des plaignantes)",
+        "resume": "Une plaignante, alors étudiante de 20 ans, l'accuse de l'avoir violée au printemps 2021 à son domicile après lui avoir fait consommer un médicament opiacé ; il affirme que la relation était consentie. Il a été mis en examen pour viol en novembre 2021. Deux autres femmes l'accusent de viol (faits de 2017) et d'agression sexuelle ; en décembre 2024, Libération a publié les témoignages de quatre femmes dénonçant des faits commis entre 2017 et 2021. Par un réquisitoire définitif daté du 6 août 2026, révélé le 1er septembre 2026 (AFP), le parquet de Paris a requis son renvoi devant la cour criminelle départementale pour le viol de 2021 et un non-lieu pour les faits dénoncés par les deux autres plaignantes (charges jugées insuffisantes ou doute devant profiter au mis en examen). Le juge d'instruction a rendu une ordonnance de non-lieu pour l'ensemble des faits, annoncée par ses avocats le 11 décembre 2026, contre l'avis du parquet pour les faits de 2021 : il relève des « contradictions » dans les déclarations de la plaignante et l'absence de violence, menace ou surprise. Les trois plaignantes ont fait appel ; la procédure n'est donc pas close. Juan Branco a toujours contesté les accusations et bénéficie de la présomption d'innocence.",
         "chronologie": [
           {
             "date": "2021-11",
@@ -372,9 +378,27 @@
                 "date": "2026-09-01"
               }
             ]
+          },
+          {
+            "date": "2026-12-11",
+            "evenement": "Ordonnance de non-lieu pour l'ensemble des faits, annoncée par ses avocats ; les trois plaignantes font appel.",
+            "sources": [
+              {
+                "titre": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel",
+                "url": "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html",
+                "media": "franceinfo (AFP)",
+                "date": "2026-12-12"
+              }
+            ]
           }
         ],
         "sources": [
+          {
+            "titre": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel",
+            "url": "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html",
+            "media": "franceinfo (AFP)",
+            "date": "2026-12-12"
+          },
           {
             "titre": "France: le parquet veut que l'avocat franco-espagnol Juan Branco soit jugé pour viol",
             "url": "https://www.justiceinfo.net/fr/164381-france-le-parquet-veut-que-lavocat-franco-espagnol-juan-branco-soit-juge-pour-viol.html",
@@ -411,7 +435,8 @@
             "media": "Wikipédia",
             "date": "2026-11-13"
           }
-        ]
+        ],
+        "misEnCause": true
       },
       {
         "titre": "Sanction disciplinaire du barreau de Paris pour violation du secret de l'enquête",
@@ -942,5 +967,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-13"
+  "derniereMiseAJour": "2026-12-20"
 }

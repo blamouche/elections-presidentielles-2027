@@ -770,8 +770,58 @@
             }
           ]
         }
+      },
+      {
+        "id": "doubler-budget-justice",
+        "theme": "securite-justice",
+        "type": "proposition",
+        "titre": "Doubler le budget de la Justice et construire 40 000 places de prison",
+        "description": "Doubler le budget du ministère de la Justice, pour un effort qu'il évalue à 8 milliards d'euros, et construire 40 000 places de prison supplémentaires, afin de recruter notamment des greffiers et de faire exécuter les peines (BFMTV, 18 décembre 2026).",
+        "chiffres": [
+          "8 Md€ (chiffre avancé sur BFMTV)",
+          "40 000 places de prison"
+        ],
+        "date": "2026-12-18",
+        "sources": [
+          {
+            "titre": "Présidentielle: \"Je propose un doublement du budget du ministère de la Justice\", déclare Nicolas Dupont-Aignan",
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-propose-un-doublement-du-budget-du-ministere-de-la-justice-declare-nicolas-dupont-aignan-candidat-debout-la-france-a-l-election-presidentielle_VN-202612180907.html",
+            "media": "BFMTV",
+            "date": "2026-12-18"
+          },
+          {
+            "titre": "Justice : Dupont-Aignan promet de doubler le budget et de créer 40 000 places de prison",
+            "url": "https://entrevue.fr/presidentielle-2027/justice-dupont-aignan-promet-de-doubler-le-budget-et-de-creer-40-000-places/",
+            "media": "Entrevue",
+            "date": "2026-12-19"
+          }
+        ],
+        "factCheck": {
+          "verdict": "invérifiable",
+          "analyse": "Le projet de budget 2027 fixait les crédits de la mission Justice à près de 11 milliards d'euros : les doubler demanderait donc de l'ordre de 11 milliards supplémentaires, et non 8. Selon Entrevue, son propre document budgétaire de novembre prévoit 2 milliards de plus en début de mandat et 6 milliards à la fin, soit moins qu'un doublement. Le périmètre et le calendrier restant à préciser, le chiffrage ne peut être confirmé. Pour les prisons, la densité carcérale atteignait 143,3 % au 1er octobre 2026 pour 63 452 places ; la commission des lois du Sénat juge la construction de places nécessaire mais insuffisante.",
+          "sources": [
+            {
+              "titre": "Places de prison, création de postes… la Justice voit son enveloppe portée à 11 milliards d'euros",
+              "url": "https://jss.fr/post/budget-2027-justice-voit-enveloppe-11-milliards-euros",
+              "media": "Journal spécial des sociétés",
+              "date": "2026-10"
+            },
+            {
+              "titre": "Justice : Dupont-Aignan promet de doubler le budget et de créer 40 000 places de prison",
+              "url": "https://entrevue.fr/presidentielle-2027/justice-dupont-aignan-promet-de-doubler-le-budget-et-de-creer-40-000-places/",
+              "media": "Entrevue",
+              "date": "2026-12-19"
+            },
+            {
+              "titre": "Projet de loi de finances pour 2027 : Administration pénitentiaire",
+              "url": "https://www.senat.fr/rap/a26-162-6/a26-162-6_mono.html",
+              "media": "Sénat (commission des lois)",
+              "date": "2026"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-19"
+  "derniereMiseAJour": "2026-12-20"
 }

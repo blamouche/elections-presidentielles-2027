@@ -1,6 +1,228 @@
 {
-  "derniereMiseAJour": "2026-12-19",
+  "derniereMiseAJour": "2026-12-20",
   "sondages": [
+    {
+      "id": "harris-2026-12-17-t1",
+      "institut": "Toluna Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "terrainDebut": "2026-12-15",
+      "terrainFin": "2026-12-17",
+      "publication": "2026-12-20",
+      "echantillon": 2059,
+      "methode": "Enquête en ligne ; 2 059 inscrits sur les listes électorales issus d'un échantillon représentatif de 2 388 personnes de 18 ans et plus",
+      "tour": 1,
+      "hypotheses": [
+        {
+          "label": "Hypothèse 1 (Attal et Philippe) : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Gabriel Attal, Bruno Retailleau, Éric Zemmour, Dominique de Villepin, Nathalie Arthaud, Fabien Roussel, Nicolas Dupont-Aignan, Teddy Riner",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 31
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 19
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 17
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 10
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 6
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 5
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 3
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 3
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 2 (Philippe, candidat unique du centre) : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Édouard Philippe, Éric Zemmour, Bruno Retailleau, Fabien Roussel, Dominique de Villepin, Nathalie Arthaud, Nicolas Dupont-Aignan, Teddy Riner",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 31
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 19
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 18
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 10
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 8
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 3
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            }
+          ]
+        },
+        {
+          "label": "Hypothèse 3 (Attal, candidat unique du centre) : Marine Le Pen, Jean-Luc Mélenchon, David Lisnard, Raphaël Glucksmann, Gabriel Attal, Bruno Retailleau, Éric Zemmour, Fabien Roussel, Dominique de Villepin, Nathalie Arthaud, Nicolas Dupont-Aignan, Teddy Riner",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 32
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 18
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 18
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 11
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 6
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 4
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 4
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 1
+            }
+          ]
+        }
+      ],
+      "note": "Scores relevés sur le tableau récapitulatif de l'institut publié par RTL ; première vague après le ralliement de Marine Tondelier à Jean-Luc Mélenchon.",
+      "sources": [
+        {
+          "titre": "SONDAGE RTL - Présidentielle 2027 : Mélenchon en légère progression et Lisnard solide, les candidats au coude-à-coude pour le second tour",
+          "url": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+          "media": "RTL",
+          "date": "2026-12-20"
+        }
+      ]
+    },
     {
       "id": "ifop-2026-12-16-t1",
       "tour": 1,
@@ -3078,103 +3300,6 @@
       ]
     },
     {
-      "id": "opinionway-rcf-2026-11-26",
-      "institut": "OpinionWay",
-      "commanditaire": "RCF, La Vie",
-      "terrainDebut": "2026-11-25",
-      "terrainFin": "2026-11-26",
-      "publication": "2026-12-02",
-      "echantillon": 912,
-      "methode": "Questionnaire auto-administré en ligne, méthode des quotas",
-      "tour": 1,
-      "hypotheses": [
-        {
-          "label": "Hypothèse unique : Arthaud (LO), Mélenchon (LFI), Roussel (PCF), Tondelier (LE), Glucksmann (PP), de Villepin (LFH), Attal (RE), Philippe (HOR), Riner (SE), Retailleau (LR), Lisnard (NE), Dupont-Aignan (DLF), Zemmour (REC), Le Pen (RN)",
-          "resultats": [
-            {
-              "candidat": "Marine Le Pen",
-              "id": "marine-le-pen",
-              "pct": 33
-            },
-            {
-              "candidat": "Jean-Luc Mélenchon",
-              "id": "jean-luc-melenchon",
-              "pct": 16
-            },
-            {
-              "candidat": "David Lisnard",
-              "id": "david-lisnard",
-              "pct": 11
-            },
-            {
-              "candidat": "Raphaël Glucksmann",
-              "id": "raphael-glucksmann",
-              "pct": 10
-            },
-            {
-              "candidat": "Édouard Philippe",
-              "id": "edouard-philippe",
-              "pct": 7
-            },
-            {
-              "candidat": "Gabriel Attal",
-              "id": "gabriel-attal",
-              "pct": 5
-            },
-            {
-              "candidat": "Bruno Retailleau",
-              "id": "bruno-retailleau",
-              "pct": 4
-            },
-            {
-              "candidat": "Dominique de Villepin",
-              "id": "dominique-de-villepin",
-              "pct": 3
-            },
-            {
-              "candidat": "Éric Zemmour",
-              "id": "eric-zemmour",
-              "pct": 3
-            },
-            {
-              "candidat": "Fabien Roussel",
-              "id": "fabien-roussel",
-              "pct": 2
-            },
-            {
-              "candidat": "Marine Tondelier",
-              "id": "marine-tondelier",
-              "pct": 2
-            },
-            {
-              "candidat": "Teddy Riner",
-              "id": "teddy-riner",
-              "pct": 2
-            },
-            {
-              "candidat": "Nathalie Arthaud",
-              "id": "nathalie-arthaud",
-              "pct": 1
-            },
-            {
-              "candidat": "Nicolas Dupont-Aignan",
-              "id": "nicolas-dupont-aignan",
-              "pct": 1
-            }
-          ]
-        }
-      ],
-      "sources": [
-        {
-          "titre": "Notice de la Commission des sondages : 10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
-          "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
-          "media": "Commission des sondages",
-          "date": "2026-12-02"
-        }
-      ],
-      "note": "912 inscrits extraits d'un échantillon de 1 020 personnes ; mêmes dates de terrain et même taille d'échantillon que le sondage OpinionWay pour CNews publié le 26 novembre, sans Karim Bouamrane."
-    },
-    {
       "id": "ifop-2026-11-30-t1",
       "institut": "Ifop-Fiducial",
       "commanditaire": "LCI, Le Figaro, Sud Radio",
@@ -3702,6 +3827,103 @@
           "date": "2026-12-01"
         }
       ]
+    },
+    {
+      "id": "opinionway-rcf-2026-11-26",
+      "institut": "OpinionWay",
+      "commanditaire": "RCF, La Vie",
+      "terrainDebut": "2026-11-25",
+      "terrainFin": "2026-11-26",
+      "publication": "2026-12-02",
+      "echantillon": 912,
+      "methode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "tour": 1,
+      "hypotheses": [
+        {
+          "label": "Hypothèse unique : Arthaud (LO), Mélenchon (LFI), Roussel (PCF), Tondelier (LE), Glucksmann (PP), de Villepin (LFH), Attal (RE), Philippe (HOR), Riner (SE), Retailleau (LR), Lisnard (NE), Dupont-Aignan (DLF), Zemmour (REC), Le Pen (RN)",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 33
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 16
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 11
+            },
+            {
+              "candidat": "Raphaël Glucksmann",
+              "id": "raphael-glucksmann",
+              "pct": 10
+            },
+            {
+              "candidat": "Édouard Philippe",
+              "id": "edouard-philippe",
+              "pct": 7
+            },
+            {
+              "candidat": "Gabriel Attal",
+              "id": "gabriel-attal",
+              "pct": 5
+            },
+            {
+              "candidat": "Bruno Retailleau",
+              "id": "bruno-retailleau",
+              "pct": 4
+            },
+            {
+              "candidat": "Dominique de Villepin",
+              "id": "dominique-de-villepin",
+              "pct": 3
+            },
+            {
+              "candidat": "Éric Zemmour",
+              "id": "eric-zemmour",
+              "pct": 3
+            },
+            {
+              "candidat": "Fabien Roussel",
+              "id": "fabien-roussel",
+              "pct": 2
+            },
+            {
+              "candidat": "Marine Tondelier",
+              "id": "marine-tondelier",
+              "pct": 2
+            },
+            {
+              "candidat": "Teddy Riner",
+              "id": "teddy-riner",
+              "pct": 2
+            },
+            {
+              "candidat": "Nathalie Arthaud",
+              "id": "nathalie-arthaud",
+              "pct": 1
+            },
+            {
+              "candidat": "Nicolas Dupont-Aignan",
+              "id": "nicolas-dupont-aignan",
+              "pct": 1
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "titre": "Notice de la Commission des sondages : 10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+          "url": "http://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+          "media": "Commission des sondages",
+          "date": "2026-12-02"
+        }
+      ],
+      "note": "912 inscrits extraits d'un échantillon de 1 020 personnes ; mêmes dates de terrain et même taille d'échantillon que le sondage OpinionWay pour CNews publié le 26 novembre, sans Karim Bouamrane."
     },
     {
       "id": "cluster17-2026-11-26",

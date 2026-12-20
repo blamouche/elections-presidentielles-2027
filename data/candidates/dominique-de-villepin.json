@@ -8,7 +8,7 @@
   "couleur": "#48BEF9",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Déclaré le 20 novembre 2026 lors d'une conférence de presse à la Maison de l'Amérique latine (Paris) : « Je suis candidat à l'élection présidentielle de 2027 », évoquant une « décision lourde, difficile » (AFP). Il a réuni le soir même quelques centaines de personnes à la mairie de Garges-lès-Gonesse (Val-d'Oise), ville de Benoît Jimenez, président de La France humaniste, le mouvement qu'il a lancé le 23 juin 2025. Son équipe revendique environ 300 promesses de parrainages sur les 500 requis ; selon l'AFP, il est crédité de 1 à 3 % des intentions de vote et un rapprochement avec François Ruffin n'a pas abouti à ce stade. Auparavant, il avait déclaré le 30 août 2026 sur BFMTV : « Je veux être candidat, je me bats pour être candidat », puis le 3 novembre 2026 sur France Inter : « Je ne suis pas encore candidat », excluant toute alliance avec Édouard Philippe ou Gabriel Attal.",
+    "texte": "Déclaré le 20 novembre 2026 lors d'une conférence de presse à la Maison de l'Amérique latine (Paris) : « Je suis candidat à l'élection présidentielle de 2027 », évoquant une « décision lourde, difficile » (AFP). Il a réuni le soir même quelques centaines de personnes à la mairie de Garges-lès-Gonesse (Val-d'Oise), ville de Benoît Jimenez, président de La France humaniste, le mouvement qu'il a lancé le 23 juin 2025. Son équipe revendique environ 300 promesses de parrainages sur les 500 requis ; selon l'AFP, il est crédité de 1 à 3 % des intentions de vote et un rapprochement avec François Ruffin n'a pas abouti à ce stade. Auparavant, il avait déclaré le 30 août 2026 sur BFMTV : « Je veux être candidat, je me bats pour être candidat », puis le 3 novembre 2026 sur France Inter : « Je ne suis pas encore candidat », excluant toute alliance avec Édouard Philippe ou Gabriel Attal. Les 18 et 19 décembre 2026, il a effectué en Martinique son premier déplacement ultramarin de candidat, en présence de l'ancienne ministre Brigitte Girardin.",
     "date": "2026-11-20",
     "sources": [
       {
@@ -64,6 +64,18 @@
         "url": "https://fr.wikipedia.org/wiki/Dominique_de_Villepin",
         "media": "Wikipédia",
         "date": "2026-11-13"
+      },
+      {
+        "titre": "Dominique de Villepin en Martinique : évolution institutionnelle, sargasses, préfet maritime...",
+        "url": "https://la1ere.franceinfo.fr/martinique/dominique-de-villepin-en-martinique-evolution-institutionnelle-sargasses-prefet-maritime-le-candidat-presente-ses-premieres-orientations-ultramarines-1768757.html",
+        "media": "Martinique La 1ère",
+        "date": "2026-12-18"
+      },
+      {
+        "titre": "Présidentielle 2027 : En Martinique, Dominique de Villepin esquisse son programme pour l'Outre-mer",
+        "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
+        "media": "Outremers360 (AFP)",
+        "date": "2026-12-19"
       }
     ]
   },
@@ -1035,8 +1047,46 @@
             }
           ]
         }
+      },
+      {
+        "id": "outre-mer-prefets-maritimes",
+        "theme": "territoires-services-publics",
+        "type": "proposition",
+        "titre": "Outre-mer : trois préfets maritimes, conseil des Outre-mer et lois de programmation sur quinze ans",
+        "description": "Rattacher directement le portefeuille des Outre-mer au président de la République, créer un secrétariat d'État et un conseil des Outre-mer, des évolutions statutaires « à la carte » et des lois de programmation sur quinze ans ; installer trois préfets maritimes (Fort-de-France, Saint-Denis de La Réunion, Papeete) et un institut de recherche environnementale sur les sargasses ; instaurer un « tarif résident » sur les billets d'avion. Il préfère une remise à plat de la fiscalité ultramarine à la suppression de l'octroi de mer.",
+        "chiffres": [
+          "3 préfets maritimes",
+          "Lois de programmation sur 15 ans"
+        ],
+        "date": "2026-12-18",
+        "sources": [
+          {
+            "titre": "Dominique de Villepin en Martinique : évolution institutionnelle, sargasses, préfet maritime...",
+            "url": "https://la1ere.franceinfo.fr/martinique/dominique-de-villepin-en-martinique-evolution-institutionnelle-sargasses-prefet-maritime-le-candidat-presente-ses-premieres-orientations-ultramarines-1768757.html",
+            "media": "Martinique La 1ère",
+            "date": "2026-12-18"
+          },
+          {
+            "titre": "Présidentielle 2027 : En Martinique, Dominique de Villepin esquisse son programme pour l'Outre-mer",
+            "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
+            "media": "Outremers360 (AFP)",
+            "date": "2026-12-19"
+          }
+        ],
+        "factCheck": {
+          "verdict": "plutot-vrai",
+          "analyse": "Le constat invoqué (« trois préfets maritimes dans l'Hexagone, aucun dans les Outre-mer ») est exact : outre-mer, la responsabilité est partagée entre le préfet, délégué du gouvernement pour l'action de l'État en mer, et un commandant de zone maritime. La Cour des comptes avait recommandé en 2019 une organisation proche, confiée aux commandants des forces armées en Martinique, à La Réunion et en Polynésie ; le ministère des Armées l'avait alors jugée peu adaptée à la diversité des territoires. Le coût de l'ensemble n'est pas chiffré et les autres mesures n'ont pas été vérifiées.",
+          "sources": [
+            {
+              "titre": "Question écrite n° 20971 – Le rôle de la marine nationale dans l'action de l'État en mer",
+              "url": "https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE20971.pdf",
+              "media": "Assemblée nationale",
+              "date": "2019"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-19"
+  "derniereMiseAJour": "2026-12-20"
 }

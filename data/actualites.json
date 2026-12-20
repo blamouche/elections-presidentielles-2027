@@ -1,7 +1,265 @@
 {
-  "miseAJour": "2026-12-19",
-  "periode": "2026-11-01/2026-12-19",
+  "miseAJour": "2026-12-20",
+  "periode": "2026-11-01/2026-12-20",
   "items": [
+    {
+      "date": "2026-12-20",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "raphael-glucksmann",
+        "edouard-philippe"
+      ],
+      "categorie": "sondage",
+      "titre": "Toluna Harris Interactive : Le Pen 31-32 %, Mélenchon 18-19 %, Lisnard 17-18 %, Glucksmann 10-11 %",
+      "sources": [
+        {
+          "titre": "SONDAGE RTL - Présidentielle 2027 : Mélenchon en légère progression et Lisnard solide, les candidats au coude-à-coude pour le second tour",
+          "url": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+          "media": "RTL",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "candidats": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "marine-le-pen"
+      ],
+      "categorie": "programme",
+      "titre": "Faire contribuer les retraités aisés : Mélenchon et Glucksmann y sont favorables, Le Pen défend les avantages fiscaux des retraités",
+      "sources": [
+        {
+          "titre": "Faut-il faire payer davantage les retraités les plus aisés? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+          "media": "LCP",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "candidats": [
+        "marine-le-pen",
+        "bruno-retailleau",
+        "david-lisnard",
+        "gabriel-attal"
+      ],
+      "categorie": "programme",
+      "titre": "Principe de précaution : Retailleau veut le supprimer de la Constitution, Le Pen et Lisnard le remplacer, Attal y adosser un « principe de rapidité »",
+      "sources": [
+        {
+          "titre": "\"Beaucoup d'efforts pour pas grand-chose\": que dit le principe de précaution et que changerait sa suppression défendue à droite?",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/beaucoup-d-efforts-pour-pas-grand-chose-que-dit-le-principe-de-precaution-et-que-changerait-sa-suppression-defendue-a-droite_AN-202612200018.html",
+          "media": "BFMTV",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "candidats": [
+        "david-lisnard",
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jordan-bardella",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "sondage",
+      "titre": "Baromètre Ipsos BVA-La Tribune Dimanche : 24 % seraient satisfaits d'une victoire de Lisnard (+4), 21 % de Glucksmann (+4), 33 % de Le Pen (-3)",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: le nombre de satisfaits en hausse en cas de victoire de David Lisnard ou Raphaël Glucksmann, selon un sondage",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-le-nombre-de-satisfaits-en-hausse-en-cas-de-victoire-de-david-lisnard-ou-raphael-glucksmann-selon-un-sondage_AD-202612200036.html",
+          "media": "BFMTV",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Sur X, David Lisnard dit à François Bayrou qu'« il faut partir maintenant » ; celui-ci l'accuse de vouloir donner le « pouvoir » à « l'argent »",
+      "sources": [
+        {
+          "titre": "Brocardé par David Lisnard, François Bayrou l'accuse de vouloir donner le \"pouvoir\" à \"l'argent\"",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/brocarde-par-david-lisnard-francois-bayrou-l-accuse-de-vouloir-donner-le-pouvoir-a-l-argent_AD-202612190357.html",
+          "media": "BFMTV",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "Dans le Nord avec Gérald Darmanin, Édouard Philippe met en garde contre la tentation de « tout casser », visant David Lisnard sans le nommer",
+      "sources": [
+        {
+          "titre": "Dans le Nord, Édouard Philippe met en garde contre la tentation de tout casser",
+          "url": "https://www.sudradio.fr/societe/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table-2",
+          "media": "Sud Radio (AFP)",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "candidats": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "En Vendée, Bruno Retailleau redemande « un seul candidat de la droite et du centre » et n'écarte pas une alliance avec David Lisnard",
+      "sources": [
+        {
+          "titre": "En Vendée, Bruno Retailleau y croit, malgré des intentions de vote au plus bas… Mais il n'écarte pas une alliance avec David Lisnard",
+          "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/en-vendee-bruno-retailleau-y-croit-malgre-des-intentions-de-vote-au-plus-bas-mais-il-n-ecarte-pas-une-alliance-avec-david-lisnard-3469133.html",
+          "media": "France 3 Pays de la Loire",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "programme",
+      "titre": "Face à Marc Levy sur LCP, Marine Le Pen défend une coopération entre pays européens pour produire des puces électroniques",
+      "sources": [
+        {
+          "titre": "Sur LCP, Marine Le Pen défend une filière européenne de puces pour la souveraineté technologique",
+          "url": "https://www.politiquematin.fr/marine-le-pen-lcp-puces-souverainete-technologique-19-decembre-2026",
+          "media": "PolitiqueMatin",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "judiciaire",
+      "titre": "Marine Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en cassation",
+      "sources": [
+        {
+          "titre": "Marine Le Pen affirme qu'elle n'a \"aucune raison pour l'instant d'envisager de retirer son pourvoi\" en cassation",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/marine-le-pen-affirme-qu-elle-n-a-aucune-raison-pour-l-instant-d-envisager-de-retirer-son-pourvoi-en-cassation_AD-202612180570.html",
+          "media": "BFMTV",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "À Colmar, Marine Le Pen réunit près de 2 000 personnes pour un banquet de Noël et dénonce des « fatwas imbéciles contre la fête », visant LFI",
+      "sources": [
+        {
+          "titre": "\"Un acte de résistance à LFI\" : à Colmar, Marine Le Pen organise un banquet de Noël aux airs de Canon français",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/un-acte-de-resistance-a-lfi-a-colmar-marine-le-pen-organise-un-banquet-de-noel-aux-airs-de-canon-francais_8336232.html",
+          "media": "franceinfo",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "gabriel-attal",
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Depuis Kyiv, Gabriel Attal affirme que Vladimir Poutine « veut la victoire de Marine Le Pen » et veut utiliser les avoirs russes gelés",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: Gabriel Attal affirme que Vladimir Poutine \"veut la victoire de Marine Le Pen\"",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-gabriel-attal-affirme-que-vladimir-poutine-veut-la-victoire-de-marine-le-pen_AV-202612180842.html",
+          "media": "BFMTV",
+          "date": "2026-12-18"
+        },
+        {
+          "titre": "Sur BFMTV depuis Kyiv, Gabriel Attal veut amplifier l'aide à l'Ukraine et revoir la défense française",
+          "url": "https://www.politiquematin.fr/gabriel-attal-bfmtv-ukraine-aide-livre-blanc-defense-18-decembre-2026",
+          "media": "PolitiqueMatin",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "dominique-de-villepin"
+      ],
+      "categorie": "programme",
+      "titre": "En Martinique, Dominique de Villepin propose trois préfets maritimes ultramarins et des lois de programmation sur quinze ans",
+      "sources": [
+        {
+          "titre": "Dominique de Villepin en Martinique : évolution institutionnelle, sargasses, préfet maritime...",
+          "url": "https://la1ere.franceinfo.fr/martinique/dominique-de-villepin-en-martinique-evolution-institutionnelle-sargasses-prefet-maritime-le-candidat-presente-ses-premieres-orientations-ultramarines-1768757.html",
+          "media": "Martinique La 1ère",
+          "date": "2026-12-18"
+        },
+        {
+          "titre": "Présidentielle 2027 : En Martinique, Dominique de Villepin esquisse son programme pour l'Outre-mer",
+          "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
+          "media": "Outremers360 (AFP)",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "nicolas-dupont-aignan"
+      ],
+      "categorie": "programme",
+      "titre": "Sur BFMTV, Nicolas Dupont-Aignan propose de doubler le budget de la Justice et de construire 40 000 places de prison",
+      "sources": [
+        {
+          "titre": "Présidentielle: \"Je propose un doublement du budget du ministère de la Justice\", déclare Nicolas Dupont-Aignan",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-presidentielle-je-propose-un-doublement-du-budget-du-ministere-de-la-justice-declare-nicolas-dupont-aignan-candidat-debout-la-france-a-l-election-presidentielle_VN-202612180907.html",
+          "media": "BFMTV",
+          "date": "2026-12-18"
+        },
+        {
+          "titre": "Justice : Dupont-Aignan promet de doubler le budget et de créer 40 000 places de prison",
+          "url": "https://entrevue.fr/presidentielle-2027/justice-dupont-aignan-promet-de-doubler-le-budget-et-de-creer-40-000-places/",
+          "media": "Entrevue",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "categorie": "candidature",
+      "titre": "À Besançon, François Hollande plaide pour une « candidature d'union » et renvoie sa décision à la fin janvier",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : en visite à Besançon, François Hollande plaide pour une \"candidature d'union\"",
+          "url": "https://www.ici.fr/bourgogne-franche-comte/doubs-25/besancon/presidentielle-2027-en-visite-a-besancon-francois-hollande-plaide-pour-une-candidature-d-union-3025988",
+          "media": "ICI Besançon",
+          "date": "2026-12-18"
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "candidats": [
@@ -87,6 +345,23 @@
           "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-supprime-le-bac-si-elle-est-presidente_8335476.html",
           "media": "franceinfo",
           "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "candidats": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "À Valence, Bruno Retailleau n'exclut pas de se retirer et se fixe pour limite « fin janvier - début février »",
+      "sources": [
+        {
+          "titre": "\"Je prendrai ma responsabilité\" : à Valence, Bruno Retailleau n'exclut pas de renoncer à la présidentielle",
+          "url": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/valence/je-prendrai-ma-responsabilite-a-valence-bruno-retailleau-n-exclut-pas-de-renoncer-a-la-presidentielle-6061341",
+          "media": "ICI Drôme Ardèche",
+          "date": "2026-12-17"
         }
       ]
     },
@@ -223,6 +498,39 @@
           "titre": "HuffPost – Intentions de vote à l'élection présidentielle 2027 – Décembre 2026 (résultats YouGov)",
           "url": "https://ygo-assets-websites-editorial-emea.yougov.net/documents/R%C3%A9sultats_YouGov_pour_le_HuffPost_Intentions_de_vote_D%C3%A9cembre_2026_16.12.2026_VF.pdf",
           "media": "YouGov",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "candidats": [
+        "xavier-bertrand",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "Xavier Bertrand repousse à janvier l'annonce de sa candidature",
+      "sources": [
+        {
+          "titre": "\"Décembre, c'est le mois de David Lisnard\" : pourquoi Xavier Bertrand repousse encore son entrée dans la présidentielle 2027",
+          "url": "https://www.rtl.fr/actu/politique/decembre-c-est-le-mois-de-david-lisnard-pourquoi-xavier-bertrand-repousse-encore-son-entree-dans-la-presidentielle-2027-7900707404",
+          "media": "RTL",
+          "date": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "autre",
+      "titre": "Après plus de deux semaines de silence, Teddy Riner relance sa campagne à Toulouse sur le thème de l'industrie",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Teddy Riner à la relance après avoir « travaillé ses lignes de programme »",
+          "url": "https://www.sudradio.fr/politique/presidentielle-2027-teddy-riner-a-la-relance-apres-avoir-travaille-ses-lignes-de-programme",
+          "media": "Sud Radio",
           "date": "2026-12-16"
         }
       ]
@@ -758,6 +1066,22 @@
     {
       "date": "2026-12-11",
       "candidats": [
+        "juan-branco"
+      ],
+      "categorie": "judiciaire",
+      "titre": "Juan Branco obtient un non-lieu dans le dossier de viols et d'agression sexuelle ; les trois plaignantes font appel",
+      "sources": [
+        {
+          "titre": "L'avocat Juan Branco, accusé de viols et d'agression sexuelle, obtient un non-lieu, les plaignantes font appel",
+          "url": "https://www.franceinfo.fr/societe/justice/l-avocat-juan-branco-accuse-de-viols-et-d-agression-sexuelle-obtient-un-non-lieu-les-plaignantes-font-appel_8326671.html",
+          "media": "franceinfo (AFP)",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "candidats": [
         "edouard-philippe"
       ],
       "categorie": "programme",
@@ -945,6 +1269,20 @@
           "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-adherents-des-ecologistes-votent-jusqu-a-dimanche-sur-l-accord-de-coalition-avec-lfi_8322930.html",
           "media": "franceinfo",
           "date": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Un décret fixe une date limite pour les procurations : le vendredi à minuit avant chaque tour, à partir du 1er avril 2027",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : il existe désormais une date limite pour déposer une demande de procuration",
+          "url": "https://www.ici.fr/infos/politique/presidentielle-2027-il-existe-desormais-une-date-limite-pour-deposer-une-demande-de-procuration-9094929",
+          "media": "ICI",
+          "date": "2026-12-17"
         }
       ]
     },

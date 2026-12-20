@@ -8,7 +8,7 @@
   "couleur": "#4A90A4",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Déclaré le 9 novembre 2026 dans une vidéo publiée sur ses réseaux sociaux et un entretien au Parisien (« je suis candidat à l'élection présidentielle »), sous le slogan « La France qu'on veut ». Il se dit « ni de droite, ni de gauche », sans parti, et s'appuie sur un noyau d'une vingtaine de personnalités (société civile, haute fonction publique, anciens ministres, dont l'ex-ministre de la Santé François Braun selon l'AFP). L'association de financement de sa campagne est présidée par l'entrepreneur Philippe Véran. Il doit encore réunir 500 parrainages d'élus avant le 12 mars 2027. Emmanuel Macron a salué sa candidature sur France 5. LCP le classe parmi les candidats déclarés issus de la société civile (liste du 10/11/2026). Le 2 décembre 2026, après plusieurs départs dans son équipe, il a démenti sur X vouloir se retirer : « j'irai jusqu'au bout de cette campagne ».",
+    "texte": "Déclaré le 9 novembre 2026 dans une vidéo publiée sur ses réseaux sociaux et un entretien au Parisien (« je suis candidat à l'élection présidentielle »), sous le slogan « La France qu'on veut ». Il se dit « ni de droite, ni de gauche », sans parti, et s'appuie sur un noyau d'une vingtaine de personnalités (société civile, haute fonction publique, anciens ministres, dont l'ex-ministre de la Santé François Braun selon l'AFP). L'association de financement de sa campagne est présidée par l'entrepreneur Philippe Véran. Il doit encore réunir 500 parrainages d'élus avant le 12 mars 2027. Emmanuel Macron a salué sa candidature sur France 5. LCP le classe parmi les candidats déclarés issus de la société civile (liste du 10/11/2026). Le 2 décembre 2026, après plusieurs départs dans son équipe, il a démenti sur X vouloir se retirer : « j'irai jusqu'au bout de cette campagne ». Le 16 décembre à Toulouse, il a repris sa campagne après plus de deux semaines de silence, disant avoir « travaillé [ses] lignes de programme ».",
     "date": "2026-11-09",
     "sources": [
       {
@@ -46,6 +46,12 @@
         "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-emmanuel-macron-ne-ferme-pas-la-porte-a-une-nouvelle-candidature-en-2032-sans-savoir-s-il-sera-la-bonne-personne-au-bon-moment_8310522.html",
         "media": "franceinfo",
         "date": "2026-12-02"
+      },
+      {
+        "titre": "Présidentielle 2027 : Teddy Riner à la relance après avoir « travaillé ses lignes de programme »",
+        "url": "https://www.sudradio.fr/politique/presidentielle-2027-teddy-riner-a-la-relance-apres-avoir-travaille-ses-lignes-de-programme",
+        "media": "Sud Radio",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -362,7 +368,7 @@
   },
   "programme": {
     "statut": "Pas encore de programme",
-    "resume": "Teddy Riner n'a pas encore publié de programme détaillé (annoncé « prochainement » ; son entourage le dit « prêt et solide »). Les entrées ci-dessous reprennent ses prises de position publiques, essentiellement celles de son entretien au Parisien du 9 novembre 2026 et quelques déclarations de 2024-2025. Il met en avant le redressement des finances publiques, la revalorisation du salaire net, une réforme des retraites tenant compte de la démographie et le rétablissement de l'autorité de l'État, et se pose en rempart contre « les extrêmes ». Aucune de ces orientations n'est chiffrée à ce stade.",
+    "resume": "Teddy Riner n'a pas encore publié de programme détaillé (annoncé « prochainement » ; son entourage le dit « prêt et solide »). Les entrées ci-dessous reprennent ses prises de position publiques, essentiellement celles de son entretien au Parisien du 9 novembre 2026 et quelques déclarations de 2024-2025. Il met en avant le redressement des finances publiques, la revalorisation du salaire net, une réforme des retraites tenant compte de la démographie et le rétablissement de l'autorité de l'État, et se pose en rempart contre « les extrêmes ». Aucune de ces orientations n'est chiffrée à ce stade. Dans un communiqué du 15 décembre 2026 (« La France qu'on veut »), il met en avant la jeunesse, la santé, l'environnement, la simplification administrative et la maîtrise de la dette, sans mesure concrète à ce stade selon Sud Radio.",
     "documents": [
       {
         "titre": "Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
@@ -375,6 +381,12 @@
         "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
         "media": "LCP",
         "date": "2026-11-09"
+      },
+      {
+        "titre": "Présidentielle 2027 : Teddy Riner à la relance après avoir « travaillé ses lignes de programme »",
+        "url": "https://www.sudradio.fr/politique/presidentielle-2027-teddy-riner-a-la-relance-apres-avoir-travaille-ses-lignes-de-programme",
+        "media": "Sud Radio",
+        "date": "2026-12-16"
       }
     ],
     "propositions": [
@@ -672,5 +684,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-03"
+  "derniereMiseAJour": "2026-12-20"
 }

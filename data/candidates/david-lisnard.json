@@ -1081,8 +1081,37 @@
             }
           ]
         }
+      },
+      {
+        "id": "principe-precaution",
+        "theme": "environnement-energie",
+        "type": "proposition",
+        "titre": "Substituer un « principe de responsabilité » au principe de précaution",
+        "description": "Remplacer le principe de précaution par un « principe de responsabilité », censé favoriser l'action et l'innovation « en présence de risque maîtrisé ».",
+        "chiffres": [],
+        "date": "2026-12-02",
+        "sources": [
+          {
+            "titre": "\"Beaucoup d'efforts pour pas grand-chose\": que dit le principe de précaution et que changerait sa suppression défendue à droite?",
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/beaucoup-d-efforts-pour-pas-grand-chose-que-dit-le-principe-de-precaution-et-que-changerait-sa-suppression-defendue-a-droite_AN-202612200018.html",
+            "media": "BFMTV",
+            "date": "2026-12-20"
+          }
+        ],
+        "factCheck": {
+          "verdict": "invérifiable",
+          "analyse": "Le principe de précaution (article 5 de la Charte de l'environnement) est dans la Constitution depuis 2005. Selon l'avocat en droit de l'environnement Arnaud Gossement, interrogé par BFMTV, le Conseil constitutionnel n'a jamais censuré de loi sur ce fondement, et le principe resterait applicable par le Code de l'environnement et le droit européen même s'il sortait de la Constitution. Selon BFMTV, le candidat n'a pas précisé davantage le contenu de ce nouveau principe.",
+          "sources": [
+            {
+              "titre": "\"Beaucoup d'efforts pour pas grand-chose\": que dit le principe de précaution et que changerait sa suppression défendue à droite?",
+              "url": "https://www.bfmtv.com/politique/elections/presidentielle/beaucoup-d-efforts-pour-pas-grand-chose-que-dit-le-principe-de-precaution-et-que-changerait-sa-suppression-defendue-a-droite_AN-202612200018.html",
+              "media": "BFMTV",
+              "date": "2026-12-20"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-19"
+  "derniereMiseAJour": "2026-12-20"
 }
