@@ -1,7 +1,73 @@
 {
-  "miseAJour": "2026-12-20",
-  "periode": "2026-11-01/2026-12-20",
+  "miseAJour": "2026-12-21",
+  "periode": "2026-11-01/2026-12-21",
   "items": [
+    {
+      "date": "2026-12-20",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Laurent Nuñez annonce une décision sur les dates du scrutin « dans les jours qui viennent » ; une majorité de partis veut les 11 et 25 avril",
+      "sources": [
+        {
+          "titre": "La décision sur les dates de l'élection présidentielle \"sera prise dans les jours qui viennent\", selon Laurent Nuñez",
+          "url": "https://www.franceinfo.fr/elections/la-decision-de-changer-les-dates-de-la-presidentielle-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_8337624.html",
+          "media": "franceinfo",
+          "date": "2026-12-20"
+        },
+        {
+          "titre": "Dates de la présidentielle : \"La décision sera prise dans les jours qui viennent\", selon Laurent Nuñez",
+          "url": "https://www.ici.fr/infos/politique/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez-1637931?at_locale=32",
+          "media": "ICI",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "Projet d'attentat déjoué visant notamment le siège de LFI : deux jeunes mis en examen ; Mélenchon dénonce « une tentative de meurtre contre les insoumis »",
+      "sources": [
+        {
+          "titre": "Ce que l'on sait du projet d'attentat de deux jeunes soupçonnés d'appartenir \"à la mouvance du nihilisme violent\" et qui voulaient s'en prendre à des politiques et des médias",
+          "url": "https://www.franceinfo.fr/faits-divers/terrorisme/ce-que-l-on-sait-du-projet-d-attentat-de-deux-jeunes-soupconnes-d-appartenir-a-la-mouvance-du-nihilisme-violent-et-qui-voulaient-s-en-prendre-a-des-politiques-et-des-medias_8337537.html",
+          "media": "franceinfo",
+          "date": "2026-12-20"
+        },
+        {
+          "titre": "Deux adolescents écroués pour un projet d'attentat visant le siège parisien de La France insoumise",
+          "url": "https://www.letemps.ch/monde/france/deux-adolescents-ecroues-pour-un-projet-d-attentat-visant-le-siege-parisien-de-la-france-insoumise",
+          "media": "Le Temps (AFP)",
+          "date": "2026-12-20"
+        },
+        {
+          "titre": "Projet d'attaque terroriste déjoué : \"Les larmes de crocodile de M. Mélenchon ne vont émouvoir personne\", affirme le député RN Julien Odoul",
+          "url": "https://franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-les-larmes-de-crocodile-de-m-melenchon-ne-vont-emouvoir-personne-affirme-le-depute-rn-julien-odoul_8338293.html",
+          "media": "franceinfo",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "candidats": [
+        "fabien-roussel",
+        "david-lisnard",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "candidature",
+      "titre": "Sur BFMTV, Fabien Roussel espère une « percée » dans les sondages à la manière de David Lisnard pour « bousculer la gauche »",
+      "sources": [
+        {
+          "titre": "Présidentielle: Fabien Roussel espère \"bousculer la gauche\" et faire une \"percée\" dans les sondages en s'inspirant de celle de David Lisnard",
+          "url": "https://fr.news.yahoo.com/pr%C3%A9sidentielle-fabien-roussel-esp%C3%A8re-bousculer-115637419.html",
+          "media": "BFMTV (via Yahoo Actualités)",
+          "date": "2026-12-20"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "candidats": [
