@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-19",
+  "miseAJour": "2026-12-22",
   "declarees": [
     {
       "nom": "Mira Markovic",
@@ -155,7 +155,7 @@
       ]
     },
     {
-      "nom": "Thierry Breton, Élisabeth Borne, Matthieu Pigasse",
+      "nom": "Thierry Breton, Élisabeth Borne",
       "parti": "Divers",
       "detail": "Ne ferment pas la porte selon LCP (mise à jour du 14 novembre 2026), sans démarche de candidature.",
       "sources": [
@@ -188,6 +188,19 @@
     }
   ],
   "retirees": [
+    {
+      "nom": "Matthieu Pigasse",
+      "parti": "Sans parti",
+      "detail": "Banquier d'affaires et patron de presse ; il avait entretenu l'idée d'une candidature. Il y renonce le 20 décembre 2026 sur Sud Radio et appelle à une « coalition » de la gauche autour de Jean-Luc Mélenchon.",
+      "sources": [
+        {
+          "titre": "Matthieu Pigasse fait une croix sur l'Élysée et appelle à une coalition autour de Jean-Luc Mélenchon",
+          "url": "https://www.huffingtonpost.fr/politique/article/matthieu-pigasse-fait-une-croix-sur-l-elysee-et-appelle-a-une-coalition-autour-de-jean-luc-melenchon_376269.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-20"
+        }
+      ]
+    },
     {
       "nom": "Bernard Cazeneuve",
       "parti": "La Convention",

@@ -1,7 +1,237 @@
 {
-  "miseAJour": "2026-12-21",
-  "periode": "2026-11-01/2026-12-21",
+  "miseAJour": "2026-12-22",
+  "periode": "2026-11-01/2026-12-22",
   "items": [
+    {
+      "date": "2026-12-22",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Dates du scrutin : le porte-parole du gouvernement annonce un choix « dans les prochains jours » et juge qu'il n'y a « pas de bonne date »",
+      "sources": [
+        {
+          "titre": "La décision sur les dates de l'élection présidentielle sera rendue \"dans les prochains jours\", martèle le porte-parole du gouvernement",
+          "url": "https://www.franceinfo.fr/elections/la-decision-sur-les-dates-de-l-election-presidentielle-sera-rendue-dans-les-prochains-jours-martele-le-porte-parole-du-gouvernement_8339735.html",
+          "media": "franceinfo",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "raphael-glucksmann",
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "Amine Kessaci quitte Les Écologistes en désaccord avec l'accord avec LFI et accueille Raphaël Glucksmann à Marseille",
+      "sources": [
+        {
+          "titre": "Amine Kessaci annonce sur BFMTV quitter Les Écologistes",
+          "url": "https://www.politiquematin.fr/amine-kessaci-bfmtv-quitte-ecologistes-raphael-glucksmann-22-decembre-2026",
+          "media": "Politique Matin",
+          "date": "2026-12-22"
+        },
+        {
+          "titre": "DIRECT. Présidentielle : le militant Amine Kessaci annonce sur BFMTV quitter Les Écologistes",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+          "media": "BFMTV",
+          "date": "2026-12-22"
+        },
+        {
+          "titre": "Amine Kessaci quitte ses fonctions au sein des Écologistes et se rapproche de Raphaël Glucksmann",
+          "url": "https://www.huffingtonpost.fr/politique/article/amine-kessaci-quitte-ses-fonctions-au-sein-des-ecologistes-et-se-rapproche-de-raphael-glucksmann_377027.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "bruno-retailleau"
+      ],
+      "categorie": "programme",
+      "titre": "Bruno Retailleau redit vouloir « diviser par deux » le nombre d'étudiants étrangers",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle : le militant Amine Kessaci annonce sur BFMTV quitter Les Écologistes",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+          "media": "BFMTV",
+          "date": "2026-12-22"
+        },
+        {
+          "titre": "Réduire l'immigration étudiante",
+          "url": "https://www.avecretailleau.fr/projet/mesure/n-accueillir-que-les-etudiants-dont-la-france-a-besoin",
+          "media": "Site de campagne de Bruno Retailleau",
+          "date": "2026-11-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "candidats": [
+        "bruno-le-maire",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "Bruno Le Maire renonce à la présidentielle ; il salue l'émergence de David Lisnard mais critique son programme",
+      "sources": [
+        {
+          "titre": "« Aucun projet doctrinaire ne fonctionnera » : l'encouragement sous conditions de Bruno Le Maire à David Lisnard",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/aucun-projet-doctrinaire-ne-fonctionnera-l-encouragement-sous-conditions-de-bruno-le-maire-a-david-lisnard-20261221",
+          "media": "Le Figaro",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "Bruno Le Maire renonce à la présidentielle et défend les positions de David Lisnard",
+          "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html",
+          "media": "franceinfo",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "candidats": [
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Projet d'attentat déjoué : LFI accuse Laurent Nuñez de « minimiser » les menaces ; Marine Le Pen affirme que des personnalités du RN étaient aussi visées",
+      "sources": [
+        {
+          "titre": "La France insoumise accuse Laurent Nuñez de \"minimiser\" les menaces qui la concernent après le projet d'attentat déjoué",
+          "url": "https://www.bfmtv.com/politique/la-france-insoumise/la-france-insoumise-accuse-laurent-nunez-de-minimiser-les-menaces-qui-la-concernent-apres-le-projet-d-attentat-dejoue_AV-202612210511.html",
+          "media": "BFMTV",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "Le projet d'attentat visant notamment LFI \"envisageable à relativement court terme\", selon le procureur antiterroriste",
+          "url": "https://www.ici.fr/ile-de-france/paris-75/paris/deux-adolescents-mis-en-examen-soupconnes-d-avoir-elabore-une-attaque-terroriste-visant-des-partis-politiques-dont-lfi-4751941",
+          "media": "ICI",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "sondage",
+      "titre": "Toluna Harris Interactive, second tour : Le Pen et Lisnard à égalité (50-50), Le Pen battrait Mélenchon (66-34)",
+      "sources": [
+        {
+          "titre": "Intentions de vote à l'élection présidentielle 2027 – Vague 12",
+          "url": "https://tolunacorporate.com/fr/intentions-de-vote-a-lelection-presidentielle-2027-vague-12/",
+          "media": "Toluna Harris Interactive",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "Présidentielle 2027 : L'écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
+          "url": "https://www.20minutes.fr/politique/4271410-20261221-presidentielle-2027-ecart-entre-lisnard-melenchon-deuxieme-place-qualificative-toujours-tres-serre",
+          "media": "20 Minutes",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "candidature",
+      "titre": "À Colmar, Édouard Philippe, entre 6 et 8 % dans les sondages, assure que l'élection n'est pas « pliée »",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle : le militant Amine Kessaci annonce sur BFMTV quitter Les Écologistes",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+          "media": "BFMTV",
+          "date": "2026-12-22"
+        },
+        {
+          "titre": "Présidentielle 2027 : L'écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
+          "url": "https://www.20minutes.fr/politique/4271410-20261221-presidentielle-2027-ecart-entre-lisnard-melenchon-deuxieme-place-qualificative-toujours-tres-serre",
+          "media": "20 Minutes",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "Au Grand Continent, Jean-Luc Mélenchon juge « sans objet » le débat sur l'article 11 ou 89 pour convoquer une Assemblée constituante",
+      "sources": [
+        {
+          "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard",
+        "jean-luc-melenchon",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "eric-zemmour",
+        "dominique-de-villepin"
+      ],
+      "categorie": "programme",
+      "titre": "Héritage : Lisnard et Zemmour veulent supprimer les droits en ligne directe, Mélenchon plafonner à 12 millions d'euros",
+      "sources": [
+        {
+          "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+          "media": "LCP",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "autre",
+      "titre": "Budget 2027 : 83 députés, dont Gabriel Attal, saisissent le Conseil constitutionnel, comme la droite sénatoriale et la gauche",
+      "sources": [
+        {
+          "titre": "Budget: et maintenant, la balle revient au Conseil constitutionnel",
+          "url": "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217",
+          "media": "LCP",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "autre",
+      "titre": "Teddy Riner reprend sa campagne avec un nouveau directeur de campagne et une nouvelle directrice de la communication",
+      "sources": [
+        {
+          "titre": "« Ma détermination est intacte » : Teddy Riner reprend sa campagne avec une nouvelle équipe",
+          "url": "https://entrevue.fr/politique/presidentielle-2027/ma-determination-est-intacte-teddy-riner-reprend-sa-campagne/",
+          "media": "Entrevue (d'après Ouest-France)",
+          "date": "2026-12-22"
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "candidats": [],
@@ -126,6 +356,44 @@
       ]
     },
     {
+      "date": "2026-12-20",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "ralliement",
+      "titre": "Matthieu Pigasse renonce à se présenter et appelle à une « coalition » de la gauche autour de Jean-Luc Mélenchon",
+      "sources": [
+        {
+          "titre": "Matthieu Pigasse fait une croix sur l'Élysée et appelle à une coalition autour de Jean-Luc Mélenchon",
+          "url": "https://www.huffingtonpost.fr/politique/article/matthieu-pigasse-fait-une-croix-sur-l-elysee-et-appelle-a-une-coalition-autour-de-jean-luc-melenchon_376269.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "candidats": [
+        "natacha-polony"
+      ],
+      "categorie": "programme",
+      "titre": "Natacha Polony revendique 324 parrainages et défend 250 € nets de plus par mois jusqu'à 4 500 € bruts",
+      "sources": [
+        {
+          "titre": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
+          "media": "BFMTV",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "250 euros nets de plus : le financement proposé par Polony",
+          "url": "https://www.economiematin.fr/natacha-polony-250-euros-nets-hausse-salaires-financement-csg",
+          "media": "Économie Matin",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "candidats": [
         "david-lisnard",
@@ -207,6 +475,28 @@
           "url": "https://www.politiquematin.fr/marine-le-pen-lcp-puces-souverainete-technologique-19-decembre-2026",
           "media": "PolitiqueMatin",
           "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "Jean-Luc Mélenchon annonce saisir l'Arcom contre BFMTV, qu'il accuse de diffuser les meetings de LFI la nuit",
+      "sources": [
+        {
+          "titre": "Mélenchon saisit l'Arcom contre BFMTV, mais les règles du temps de parole ont changé",
+          "url": "https://www.politiquematin.fr/melenchon-bfmtv-arcom-temps-parole-nuit",
+          "media": "Politique Matin",
+          "date": "2026-12-22"
+        },
+        {
+          "titre": "\"Les amendes ne sont pas réservées à CNews\" : Jean-Luc Mélenchon accuse BFMTV de diffuser des extraits de meeting de LFI la nuit et saisit l'Arcom",
+          "url": "https://www.ozap.com/actu/les-amendes-ne-sont-pas-reservees-a-cnews-jean-luc-melenchon-accuse-bfmtv-de-diffuser-des-extraits-de-meeting-de-lfi-la-nuit-pour-contourner-les-regles-des-temps-de-parole-et-saisit-larcom/658565",
+          "media": "Puremédias",
+          "date": "2026-12-21"
         }
       ]
     },
@@ -410,6 +700,22 @@
           "titre": "Elle supprime le bac si elle est présidente",
           "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/elle-supprime-le-bac-si-elle-est-presidente_8335476.html",
           "media": "franceinfo",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Dans Valeurs actuelles, David Lisnard envisage de raccourcir les vacances d'été et de ramener celles de la Toussaint à une semaine",
+      "sources": [
+        {
+          "titre": "Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative",
+          "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+          "media": "Nouvelle Énergie (entretien à Valeurs actuelles)",
           "date": "2026-12-18"
         }
       ]

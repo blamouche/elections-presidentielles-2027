@@ -6,10 +6,10 @@
   "partiAbrev": "DVC",
   "famillePolitique": "centre",
   "couleur": "#D4A017",
-  "statutCandidature": "potentiel",
+  "statutCandidature": "retire",
   "candidature": {
-    "texte": "Bruno Le Maire n'est pas déclaré candidat à la date de mise à jour. Le 22 juin 2026, il avait annoncé qu'il dirait « en octobre » s'il se présentait ; le 1er juillet, sur Sud Radio, il jugeait que ce n'était « pas le moment » de répondre. Fin août 2026, il a publié un manifeste d'une soixantaine de pages structuré autour de l'autorité, de la prospérité et de la souveraineté, présenté comme le texte « d'un homme libre ». LCP (10/11/2026) le classait parmi les candidats potentiels. Le 12 novembre 2026, il a présenté un projet de 50 propositions lors d'un discours diffusé sur YouTube, en précisant qu'il ne s'agissait pas d'une annonce de candidature ; le matin même sur France 2, il avait déclaré : « L'homme qui vous parle ce matin n'est pas candidat à l'élection présidentielle, on verra demain », disant se réserver « toutes les possibilités ».",
-    "date": "2026-06-22",
+    "texte": "Bruno Le Maire a renoncé à se présenter le 21 décembre 2026, sans s'être jamais déclaré candidat. Le 22 juin 2026, il avait annoncé qu'il dirait « en octobre » s'il se présentait ; le 1er juillet, sur Sud Radio, il jugeait que ce n'était « pas le moment » de répondre. Fin août 2026, il a publié un manifeste d'une soixantaine de pages structuré autour de l'autorité, de la prospérité et de la souveraineté, présenté comme le texte « d'un homme libre ». LCP (10/11/2026) le classait parmi les candidats potentiels. Le 12 novembre 2026, il a présenté un projet de 50 propositions lors d'un discours diffusé sur YouTube, en précisant qu'il ne s'agissait pas d'une annonce de candidature ; le matin même sur France 2, il avait déclaré : « L'homme qui vous parle ce matin n'est pas candidat à l'élection présidentielle, on verra demain », disant se réserver « toutes les possibilités ». Le 21 décembre 2026, dans Le Figaro, il a écarté sa candidature : « Je ne suis pas candidat. Je ne veux pas ajouter de la confusion à la confusion ». Il salue la percée de David Lisnard, dont il partage le diagnostic sur la nécessité de « changer de modèle », sans se rallier formellement : le lendemain sur LCI, il a critiqué ses mesures sur l'éducation et la Sécurité sociale, l'absence de l'Europe dans son projet et demandé qu'il n'y ait « aucune ambiguïté par rapport à l'extrême droite ».",
+    "date": "2026-12-21",
     "sources": [
       {
         "titre": "Présidentielle 2027 : Bruno Le Maire dira « en octobre » s'il est candidat",
@@ -52,6 +52,18 @@
         "url": "https://fr.qz.com/bruno-le-maire-presente-projet-autre-france-candidature-111326",
         "media": "Quartz (d'après l'AFP)",
         "date": "2026-11-13"
+      },
+      {
+        "titre": "« Aucun projet doctrinaire ne fonctionnera » : l'encouragement sous conditions de Bruno Le Maire à David Lisnard",
+        "url": "https://www.lefigaro.fr/elections/presidentielles/aucun-projet-doctrinaire-ne-fonctionnera-l-encouragement-sous-conditions-de-bruno-le-maire-a-david-lisnard-20261221",
+        "media": "Le Figaro",
+        "date": "2026-12-21"
+      },
+      {
+        "titre": "Bruno Le Maire renonce à la présidentielle et défend les positions de David Lisnard",
+        "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html",
+        "media": "franceinfo",
+        "date": "2026-12-22"
       }
     ]
   },
@@ -68,7 +80,7 @@
         }
       ]
     },
-    "resume": "Normalien, agrégé de lettres modernes et énarque, Bruno Le Maire est diplomate de formation et écrivain. Directeur de cabinet du Premier ministre Dominique de Villepin (2006-2007), député de l'Eure, il a été ministre de l'Agriculture sous Nicolas Sarkozy puis, après avoir rallié Emmanuel Macron en 2017, ministre de l'Économie et des Finances de mai 2017 à septembre 2024. Nommé ministre d'État, ministre des Armées le 5 octobre 2025, il quitte ses fonctions dès le lendemain avec la chute du gouvernement Lecornu I. Candidat à la primaire de la droite en 2016 (5e, environ 2,4 %), il prépare en 2026 un projet présidentiel sans s'être déclaré.",
+    "resume": "Normalien, agrégé de lettres modernes et énarque, Bruno Le Maire est diplomate de formation et écrivain. Directeur de cabinet du Premier ministre Dominique de Villepin (2006-2007), député de l'Eure, il a été ministre de l'Agriculture sous Nicolas Sarkozy puis, après avoir rallié Emmanuel Macron en 2017, ministre de l'Économie et des Finances de mai 2017 à septembre 2024. Nommé ministre d'État, ministre des Armées le 5 octobre 2025, il quitte ses fonctions dès le lendemain avec la chute du gouvernement Lecornu I. Candidat à la primaire de la droite en 2016 (5e, environ 2,4 %), il présente en 2026 un projet de 50 propositions, puis renonce à se présenter le 21 décembre 2026.",
     "formation": [
       {
         "texte": "École normale supérieure (1989), agrégation de lettres modernes (1992, reçu premier), Institut d'études politiques de Paris (1993), École nationale d'administration (promotion Valmy, 1996-1998).",
@@ -123,6 +135,12 @@
         "url": "https://fr.wikipedia.org/wiki/Bruno_Le_Maire",
         "media": "Wikipédia",
         "date": "2026-11-13"
+      },
+      {
+        "titre": "Bruno Le Maire renonce à la présidentielle et défend les positions de David Lisnard",
+        "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html",
+        "media": "franceinfo",
+        "date": "2026-12-22"
       }
     ]
   },
@@ -758,5 +776,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-18"
+  "derniereMiseAJour": "2026-12-22"
 }

@@ -1,5 +1,5 @@
 {
-  "derniereMiseAJour": "2026-12-20",
+  "derniereMiseAJour": "2026-12-22",
   "sondages": [
     {
       "id": "harris-2026-12-17-t1",
@@ -220,6 +220,76 @@
           "url": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
           "media": "RTL",
           "date": "2026-12-20"
+        },
+        {
+          "titre": "Intentions de vote à l'élection présidentielle 2027 – Vague 12",
+          "url": "https://tolunacorporate.com/fr/intentions-de-vote-a-lelection-presidentielle-2027-vague-12/",
+          "media": "Toluna Harris Interactive",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "institut": "Toluna Harris Interactive",
+      "commanditaire": "M6, RTL, L'Express",
+      "terrainDebut": "2026-12-15",
+      "terrainFin": "2026-12-17",
+      "publication": "2026-12-20",
+      "echantillon": 2059,
+      "methode": "Enquête en ligne ; 2 059 inscrits sur les listes électorales issus d'un échantillon représentatif de 2 388 personnes de 18 ans et plus",
+      "id": "harris-2026-12-17-t2",
+      "tour": 2,
+      "hypotheses": [
+        {
+          "label": "Le Pen / Mélenchon",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 66
+            },
+            {
+              "candidat": "Jean-Luc Mélenchon",
+              "id": "jean-luc-melenchon",
+              "pct": 34
+            }
+          ]
+        },
+        {
+          "label": "Le Pen / Lisnard",
+          "resultats": [
+            {
+              "candidat": "Marine Le Pen",
+              "id": "marine-le-pen",
+              "pct": 50
+            },
+            {
+              "candidat": "David Lisnard",
+              "id": "david-lisnard",
+              "pct": 50
+            }
+          ]
+        }
+      ],
+      "note": "Vague 12 du baromètre ; deux duels publiés.",
+      "sources": [
+        {
+          "titre": "Intentions de vote à l'élection présidentielle 2027 – Vague 12",
+          "url": "https://tolunacorporate.com/fr/intentions-de-vote-a-lelection-presidentielle-2027-vague-12/",
+          "media": "Toluna Harris Interactive",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "Notice de la Commission des sondages : Toluna Harris Interactive, intentions de vote, 20 décembre 2026",
+          "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
+          "media": "Commission des sondages",
+          "date": "2026-12-20"
+        },
+        {
+          "titre": "Présidentielle 2027 : L'écart entre Lisnard et Mélenchon pour la deuxième place qualificative toujours très serré",
+          "url": "https://www.20minutes.fr/politique/4271410-20261221-presidentielle-2027-ecart-entre-lisnard-melenchon-deuxieme-place-qualificative-toujours-tres-serre",
+          "media": "20 Minutes",
+          "date": "2026-12-21"
         }
       ]
     },

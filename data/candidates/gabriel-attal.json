@@ -1474,8 +1474,45 @@
             }
           ]
         }
+      },
+      {
+        "id": "donation-petits-enfants-100000",
+        "theme": "economie-fiscalite",
+        "type": "proposition",
+        "titre": "Donation de 100 000 € sans impôt de chaque grand-parent à chaque petit-enfant",
+        "description": "Permettre à chaque grand-parent de donner jusqu'à 100 000 € sans impôt à chacun de ses petits-enfants. Le candidat s'engage à n'augmenter aucun impôt pendant son mandat, y compris sur l'héritage.",
+        "chiffres": [
+          "100 000 € par grand-parent et par petit-enfant"
+        ],
+        "date": "2026-12-21",
+        "sources": [
+          {
+            "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle",
+            "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+            "media": "LCP",
+            "date": "2026-12-21"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Les droits de succession et de donation ont rapporté 21,1 Md€ en 2025, dont 16,1 Md€ pour les successions (FIPECO). Selon l'Insee cité par LCP, 85 % des héritages sont déjà exonérés, notamment grâce à l'abattement de 100 000 € par parent et par enfant. Aucun chiffrage indépendant de la mesure n'a été trouvé à la date de mise à jour.",
+          "sources": [
+            {
+              "titre": "Les impôts sur le patrimoine des ménages",
+              "url": "https://www.fipeco.fr/fiche/Les-imp%C3%B4ts-sur-le-patrimoine-des-m%C3%A9nages",
+              "media": "FIPECO",
+              "date": "2026"
+            },
+            {
+              "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle",
+              "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+              "media": "LCP",
+              "date": "2026-12-21"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-20"
+  "derniereMiseAJour": "2026-12-22"
 }

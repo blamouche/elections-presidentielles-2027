@@ -8,7 +8,7 @@
   "couleur": "#7B3F61",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Déclarée le 14 octobre 2026 dans la Grande Matinale de France Inter (« Je ne peux pas continuer à regarder mon pays s'effondrer »), puis dans une vidéo sur les réseaux sociaux. Elle présente une « candidature de rassemblement » visant les « orphelins de la politique », portée par le mouvement « Nous sommes la France » lancé fin août-début septembre 2026, qui revendique 60 000 sympathisants (chiffre non vérifié). Elle se réclame de la « gauche républicaine » et du gaullisme social ; Jean-Pierre Chevènement lui a apporté son soutien fin octobre 2026. Le 1er novembre 2026, elle revendiquait 174 promesses de parrainage de maires sur les 500 requis (déclaratif). LCP la classe parmi les candidats déclarés issus de la société civile. Le 17 décembre 2026 sur franceinfo, elle a affirmé avoir réuni 320 des 500 parrainages nécessaires.",
+    "texte": "Déclarée le 14 octobre 2026 dans la Grande Matinale de France Inter (« Je ne peux pas continuer à regarder mon pays s'effondrer »), puis dans une vidéo sur les réseaux sociaux. Elle présente une « candidature de rassemblement » visant les « orphelins de la politique », portée par le mouvement « Nous sommes la France » lancé fin août-début septembre 2026, qui revendique 60 000 sympathisants (chiffre non vérifié). Elle se réclame de la « gauche républicaine » et du gaullisme social ; Jean-Pierre Chevènement lui a apporté son soutien fin octobre 2026. Le 1er novembre 2026, elle revendiquait 174 promesses de parrainage de maires sur les 500 requis (déclaratif). LCP la classe parmi les candidats déclarés issus de la société civile. Le 17 décembre 2026 sur franceinfo, elle a affirmé avoir réuni 320 des 500 parrainages nécessaires. Le 20 décembre sur BFMTV, elle en revendiquait 324, ainsi que 12 000 militants actifs (chiffres déclaratifs).",
     "date": "2026-10-14",
     "sources": [
       {
@@ -58,6 +58,12 @@
         "url": "https://www.franceinfo.fr/politique/natacha-polony/natacha-polony-defend-un-projet-gaulliste-et-l-independance-de-la-nation-par-la-production-declare-t-elle-dans-une-interview-sur-franceinfo_8334180.html",
         "media": "franceinfo",
         "date": "2026-12-17"
+      },
+      {
+        "titre": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
+        "media": "BFMTV",
+        "date": "2026-12-21"
       }
     ]
   },
@@ -745,8 +751,46 @@
             }
           ]
         }
+      },
+      {
+        "id": "salaire-net-250-euros-csg",
+        "theme": "pouvoir-achat-social",
+        "type": "proposition",
+        "titre": "250 € nets de plus par mois jusqu'à 4 500 € bruts, financés par la CSG",
+        "description": "Augmenter de 250 € par mois le salaire net des salariés gagnant moins de 4 500 € bruts, en basculant une partie des cotisations salariales et patronales vers une CSG à assiette élargie : « moins taxer le travail et mieux taxer la richesse ». Elle dit vouloir faire contribuer davantage le capital et les retraités les plus aisés.",
+        "chiffres": [
+          "+250 € nets par mois",
+          "Plafond : 4 500 € bruts par mois"
+        ],
+        "date": "2026-12-20",
+        "sources": [
+          {
+            "titre": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
+            "media": "BFMTV",
+            "date": "2026-12-21"
+          },
+          {
+            "titre": "250 euros nets de plus : le financement proposé par Polony",
+            "url": "https://www.economiematin.fr/natacha-polony-250-euros-nets-hausse-salaires-financement-csg",
+            "media": "Économie Matin",
+            "date": "2026-12-12"
+          }
+        ],
+        "factCheck": {
+          "verdict": "invérifiable",
+          "analyse": "Ni le coût total ni le barème de la CSG élargie ne sont publiés ; la candidate annonce un chiffrage en janvier 2027. Selon Économie Matin, il manque le nombre de bénéficiaires et le traitement des temps partiels et des salaires variables. Le journal relève aussi qu'une baisse des cotisations salariales augmente directement le salaire net, alors qu'une baisse des cotisations patronales agit d'abord sur le coût du travail : le gain de 250 € dépend donc de la combinaison retenue. La CSG porte déjà en partie sur les revenus du patrimoine et des placements.",
+          "sources": [
+            {
+              "titre": "250 euros nets de plus : le financement proposé par Polony",
+              "url": "https://www.economiematin.fr/natacha-polony-250-euros-nets-hausse-salaires-financement-csg",
+              "media": "Économie Matin",
+              "date": "2026-12-12"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-19"
+  "derniereMiseAJour": "2026-12-22"
 }

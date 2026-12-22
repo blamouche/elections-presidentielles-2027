@@ -1429,8 +1429,96 @@
             }
           ]
         }
+      },
+      {
+        "id": "donations-150000-moins-30-ans",
+        "theme": "economie-fiscalite",
+        "type": "proposition",
+        "titre": "Exonérer les transmissions jusqu'à 150 000 € pour les moins de 30 ans",
+        "description": "Faire dépendre l'exonération de l'âge du bénéficiaire : jusqu'à 150 000 € par donateur pour les moins de 30 ans et 100 000 € pour les moins de 40 ans, pour les dons d'argent comme pour les donations et successions immobilières.",
+        "chiffres": [
+          "150 000 € par donateur avant 30 ans",
+          "100 000 € par donateur avant 40 ans"
+        ],
+        "date": "2026-12-21",
+        "sources": [
+          {
+            "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle",
+            "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+            "media": "LCP",
+            "date": "2026-12-21"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Les droits de succession et de donation ont rapporté 21,1 Md€ en 2025, dont 16,1 Md€ pour les successions (FIPECO). Selon l'Insee cité par LCP, 85 % des héritages sont déjà exonérés, notamment grâce à l'abattement de 100 000 € par parent et par enfant. Aucun chiffrage indépendant de la mesure n'a été trouvé à la date de mise à jour.",
+          "sources": [
+            {
+              "titre": "Les impôts sur le patrimoine des ménages",
+              "url": "https://www.fipeco.fr/fiche/Les-imp%C3%B4ts-sur-le-patrimoine-des-m%C3%A9nages",
+              "media": "FIPECO",
+              "date": "2026"
+            },
+            {
+              "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle",
+              "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+              "media": "LCP",
+              "date": "2026-12-21"
+            }
+          ]
+        }
+      },
+      {
+        "id": "etudiants-etrangers-moitie",
+        "theme": "immigration",
+        "type": "proposition",
+        "titre": "Diviser par deux le nombre d'étudiants étrangers",
+        "description": "Diviser le flux par deux, mettre fin au visa étudiant « quasi automatique », exiger davantage de ressources et une caution bancaire, relever les droits d'inscription, supprimer l'accès aux aides sociales et au logement Crous, et éteindre le titre de séjour au premier redoublement. Le programme affirme que ces étudiants coûtent « 2,5 milliards d'euros par an au contribuable ». Mesure réaffirmée le 22 décembre 2026 : « On n'est pas le centre de formation de toute la planète ».",
+        "chiffres": [
+          "443 500 étudiants étrangers en 2024-2025, selon le programme",
+          "Coût annoncé : 2,5 Md€ par an"
+        ],
+        "date": "2026-12-22",
+        "sources": [
+          {
+            "titre": "Réduire l'immigration étudiante",
+            "url": "https://www.avecretailleau.fr/projet/mesure/n-accueillir-que-les-etudiants-dont-la-france-a-besoin",
+            "media": "Site de campagne de Bruno Retailleau",
+            "date": "2026-11-12"
+          },
+          {
+            "titre": "DIRECT. Présidentielle : le militant Amine Kessaci annonce sur BFMTV quitter Les Écologistes",
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+            "media": "BFMTV",
+            "date": "2026-12-22"
+          }
+        ],
+        "factCheck": {
+          "verdict": "trompeur",
+          "analyse": "Le verdict porte sur le coût annoncé, présenté sans mentionner les recettes. La Cour des comptes (mars 2025) estime les dépenses publiques à 2,13 Md€ par an et les recettes à 1,13 Md€, soit un coût net d'environ 1 Md€, sans avoir pu évaluer l'assurance maladie ; elle invite à le rapprocher des gains liés à l'insertion professionnelle et à la recherche. Campus France, organisme public chargé d'attirer ces étudiants, aboutissait en 2022 à un solde positif de 1,35 Md€ en comptant l'ensemble de leurs dépenses en France. Le candidat prévoit lui-même de renégocier la directive européenne applicable.",
+          "sources": [
+            {
+              "titre": "Une évaluation de l'attractivité de l'enseignement supérieur français pour les étudiants internationaux (synthèse)",
+              "url": "https://www.ccomptes.fr/sites/default/files/2025-03/20250310-synthese-Attractivite-de-la-France-pour-les-etudiants-etrangers.pdf",
+              "media": "Cour des comptes",
+              "date": "2025-03-10"
+            },
+            {
+              "titre": "International students contribute up to 5 billion euros to the French economy",
+              "url": "https://www.campusfrance.org/en/international-students-contribute-up-to-5-billion-euros-to-the-french-economy",
+              "media": "Campus France",
+              "date": "2022-11"
+            },
+            {
+              "titre": "Réduire l'immigration étudiante",
+              "url": "https://www.avecretailleau.fr/projet/mesure/n-accueillir-que-les-etudiants-dont-la-france-a-besoin",
+              "media": "Site de campagne de Bruno Retailleau",
+              "date": "2026-11-12"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-20"
+  "derniereMiseAJour": "2026-12-22"
 }

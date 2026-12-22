@@ -1982,8 +1982,46 @@
             }
           ]
         }
+      },
+      {
+        "id": "succession-residence-principale-850000",
+        "theme": "economie-fiscalite",
+        "type": "proposition",
+        "titre": "Exclure la résidence principale des successions jusqu'à 850 000 €",
+        "description": "Alléger la fiscalité des donations et des successions en excluant de l'assiette la résidence principale à hauteur de 850 000 €. En 2022, elle proposait un seuil de 300 000 €.",
+        "chiffres": [
+          "Résidence principale exclue jusqu'à 850 000 €",
+          "Seuil proposé en 2022 : 300 000 €"
+        ],
+        "date": "2026-12-21",
+        "sources": [
+          {
+            "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle",
+            "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+            "media": "LCP",
+            "date": "2026-12-21"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Les droits de succession et de donation ont rapporté 21,1 Md€ en 2025, dont 16,1 Md€ pour les successions (FIPECO). Selon l'Insee cité par LCP, 85 % des héritages sont déjà exonérés, notamment grâce à l'abattement de 100 000 € par parent et par enfant. Aucun chiffrage indépendant de la mesure n'a été trouvé à la date de mise à jour.",
+          "sources": [
+            {
+              "titre": "Les impôts sur le patrimoine des ménages",
+              "url": "https://www.fipeco.fr/fiche/Les-imp%C3%B4ts-sur-le-patrimoine-des-m%C3%A9nages",
+              "media": "FIPECO",
+              "date": "2026"
+            },
+            {
+              "titre": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu'en pensent les candidats à la présidentielle",
+              "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+              "media": "LCP",
+              "date": "2026-12-21"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-20"
+  "derniereMiseAJour": "2026-12-22"
 }
