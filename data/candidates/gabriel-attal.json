@@ -1511,8 +1511,32 @@
             }
           ]
         }
+      },
+      {
+        "id": "adaptation-ecoles-hopitaux-5-ans",
+        "theme": "environnement-energie",
+        "type": "proposition",
+        "titre": "Adapter écoles et hôpitaux à la chaleur en cinq ans",
+        "description": "Climatiser en priorité les établissements scolaires, les hôpitaux et les établissements médico-sociaux, et engager en cinq ans l'adaptation de l'ensemble des établissements scolaires et des hôpitaux.",
+        "chiffres": [
+          "Horizon : cinq ans"
+        ],
+        "date": "2026-12-22",
+        "sources": [
+          {
+            "titre": "Faut-il climatiser massivement la France? Ce qu'en pensent les candidats à la présidentielle",
+            "url": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+            "media": "LCP",
+            "date": "2026-12-22"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Position résumée par LCP ; aucun coût détaillé ni vérification indépendante n'a été trouvé au 23 décembre 2026.",
+          "sources": []
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-22"
+  "derniereMiseAJour": "2026-12-23"
 }

@@ -1,6 +1,6 @@
 {
   "id": "eric-zemmour",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-23",
   "resume": "Éric Zemmour défend une « Europe des nations et de la civilisation » sans sortie de l'UE, avec primauté du droit national, suppression de la Commission et refus de tout élargissement, ainsi qu'un protectionnisme marqué face à la Chine. Il revendique son soutien de longue date à Donald Trump et un soutien appuyé à Israël. Sur l'Ukraine et la Russie, il privilégie la négociation et refuse l'entrée de l'Ukraine dans l'OTAN ; ses déclarations détaillées sur ces sujets datent surtout de 2022-2025.",
   "axes": {
     "europe": {
@@ -92,8 +92,8 @@
     "ukraine": {
       "position": -1,
       "titre": "Négociation, ni OTAN ni troupes européennes",
-      "resume": "En mars 2025, il juge l'adhésion de l'Ukraine à l'OTAN « impossible » et doute que des soldats européens puissent y maintenir la paix ; il plaide pour une solution garantissant l'intégrité territoriale de l'Ukraine sans entrée dans l'OTAN. Le programme 2024 de Reconquête refuse tout nouvel élargissement de l'UE et demande de rétablir les droits de douane sur les produits agricoles ukrainiens.",
-      "date": "2025-03-11",
+      "resume": "En mars 2025, il juge l'adhésion de l'Ukraine à l'OTAN « impossible » et doute que des soldats européens puissent y maintenir la paix ; il plaide pour une solution garantissant l'intégrité territoriale de l'Ukraine sans entrée dans l'OTAN. Le programme 2024 de Reconquête refuse tout nouvel élargissement de l'UE et demande de rétablir les droits de douane sur les produits agricoles ukrainiens. En décembre 2026, LCP résume sa position : « l'Ukraine, ce n'est pas la guerre de la France », tout en maintenant les livraisons d'armes françaises, qui servent selon lui l'industrie nationale.",
+      "date": "2026-12-23",
       "sources": [
         {
           "titre": "Éric Zemmour: 'Ukraine wants to join the EU in order to become a NATO member'",
@@ -112,6 +112,12 @@
           "url": "https://www.publicsenat.fr/actualites/politique/sommet-de-versailles-sur-l-ukraine-tout-ce-faste-pour-une-simple-operation-de",
           "media": "Public Sénat",
           "date": "2022-03-14"
+        },
+        {
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "media": "LCP",
+          "date": "2026-12-23"
         }
       ]
     },

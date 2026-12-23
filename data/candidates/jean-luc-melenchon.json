@@ -1659,8 +1659,101 @@
             }
           ]
         }
+      },
+      {
+        "id": "gouverneur-banque-de-france",
+        "theme": "institutions-democratie",
+        "type": "proposition",
+        "titre": "Demander le départ du gouverneur de la Banque de France",
+        "description": "« Si je suis élu, nous lui demanderons de s'en aller, car il a commis une faute », déclare-t-il au Grand Continent à propos d'Emmanuel Moulin, à qui il reproche d'avoir commenté la campagne électorale en dehors de son devoir de réserve. Il vise aussi les préfets qui « sortent de leur rôle pour poursuivre en justice des députés » et veut interdire aux hauts fonctionnaires les allers-retours avec le privé.",
+        "chiffres": [
+          "Mandat du gouverneur : six ans, jusqu'en 2032"
+        ],
+        "date": "2026-12-21",
+        "sources": [
+          {
+            "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+            "media": "Le Grand Continent",
+            "date": "2026-12-21"
+          },
+          {
+            "titre": "S'il est élu, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France « de s'en aller »",
+            "url": "https://www.huffingtonpost.fr/politique/article/s-il-est-elu-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller_377235.html",
+            "media": "Le HuffPost",
+            "date": "2026-12-22"
+          }
+        ],
+        "factCheck": {
+          "verdict": "invérifiable",
+          "analyse": "Demander un départ est possible, mais l'imposer ne dépend pas du seul chef de l'État. L'article 14.2 des statuts du Système européen de banques centrales n'autorise à relever un gouverneur que s'il ne remplit plus les conditions de ses fonctions ou a commis une faute grave. Selon Entrevue, qui cite l'article L. 142-8 du code monétaire et financier, il faut en outre une demande motivée du conseil général de la Banque de France. Aucune instance n'a qualifié de faute grave les propos d'Emmanuel Moulin. Le code lui-même n'a pas pu être consulté.",
+          "sources": [
+            {
+              "titre": "Projet de loi modifiant le statut de la Banque de France en vue de sa participation au Système européen de banques centrales (rapport)",
+              "url": "https://www.senat.fr/rap/l97-388/l97-3883.html",
+              "media": "Sénat",
+              "date": "1998"
+            },
+            {
+              "titre": "Présidentielle : Mélenchon réclamera le départ du gouverneur de la Banque de France s'il est élu",
+              "url": "https://entrevue.fr/presidentielle-2027/presidentielle-melenchon-reclamera-le-depart-du-gouverneur-de-la-banque/",
+              "media": "Entrevue",
+              "date": "2026-12-22"
+            }
+          ]
+        }
+      },
+      {
+        "id": "police-reeduquee",
+        "theme": "securite-justice",
+        "type": "proposition",
+        "titre": "Réorganiser la police « de la cave au grenier »",
+        "description": "Dans son entretien au Grand Continent, il estime que la police « doit être profondément rééduquée et réorganisée de la cave au grenier » pour mettre fin à des « abus impunis », et critique la loi reconnaissant une présomption de légitime défense aux forces de l'ordre, qu'il appelle « loi permis de tuer ». Il admet que « la loi est impuissante sans la force qui la protège ».",
+        "chiffres": [],
+        "date": "2026-12-21",
+        "sources": [
+          {
+            "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+            "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+            "media": "Le Grand Continent",
+            "date": "2026-12-21"
+          },
+          {
+            "titre": "État de droit: Jean-Luc Mélenchon estime que la police 'doit être profondément rééduquée'",
+            "url": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
+            "media": "LCP",
+            "date": "2026-12-22"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Orientation générale, sans mesure, calendrier ni coût dans les sources consultées. L'expression « permis de tuer » est une formule du candidat et non le contenu de la loi ; aucune vérification indépendante n'a été trouvée.",
+          "sources": []
+        }
+      },
+      {
+        "id": "rafraichissement-batiments",
+        "theme": "environnement-energie",
+        "type": "proposition",
+        "titre": "Rafraîchir écoles, hôpitaux et Ehpad sans climatisation généralisée",
+        "description": "Opposé à un plan massif de climatisation, qui reviendrait selon lui à « augmenter les dégâts », il mise sur l'isolation des logements. Son programme prévoit de « planifier l'installation de solutions de rafraîchissement » dans les écoles, les hôpitaux, les Ehpad et les espaces publics : climatisation, réseaux de froid, végétalisation, ombrières.",
+        "chiffres": [],
+        "date": "2026-12-22",
+        "sources": [
+          {
+            "titre": "Faut-il climatiser massivement la France? Ce qu'en pensent les candidats à la présidentielle",
+            "url": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+            "media": "LCP",
+            "date": "2026-12-22"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Position résumée par LCP ; aucun coût détaillé ni vérification indépendante n'a été trouvé au 23 décembre 2026.",
+          "sources": []
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-19"
+  "derniereMiseAJour": "2026-12-23"
 }

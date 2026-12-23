@@ -8,7 +8,7 @@
   "couleur": "#E8556D",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Candidature annoncée le 23 août 2026 au journal de 20 heures de TF1 (« Oui, je suis candidat à l'élection présidentielle »), en s'engageant à participer à la primaire sociale-démocrate et à en respecter le résultat. Après l'abandon à l'été 2026 d'une primaire unitaire de toute la gauche, il remporte dès le premier tour, le 11 octobre 2026, la primaire organisée par le Parti socialiste, Place publique et la Gauche républicaine et socialiste : 66,17 % des suffrages exprimés (79 613 voix, pour 120 787 votants), selon les résultats proclamés par Patrick Mennucci, président de la commission d'organisation de la primaire, devant Olivier Faure (14,46 %), Ségolène Royal (7,62 %), Emmanuel Maurel (5,92 %) et Jérôme Guedj (5,83 %) ; le chiffre de 66,13 % parfois repris ne correspond pas au résultat proclamé. Il exclut tout accord avec La France insoumise. Il est crédité d'environ 9 à 14 % des intentions de vote au premier tour selon les sondages cités par la presse (environ 12 % dans un sondage Ifop pour LCI publié le 3 novembre 2026). Le 7 novembre 2026, dans La Tribune Dimanche, il a rejeté l'idée, prêtée à Emmanuel Macron, d'une large coalition allant de lui à David Lisnard, qui selon lui « décrédibilise la politique » (« Comment imaginer une seconde une fusion entre mon projet et celui de David Lisnard ? »). Au 14 novembre 2026, aucun retrait ni ralliement de candidat de gauche en sa faveur n'était rapporté (LCP) ; sa campagne prépare un meeting présenté comme « le vrai coup d'envoi de la campagne », le 6 décembre 2026 au Paris Event Center. Le 19 novembre 2026, sur franceinfo, il a appelé les militants et électeurs écologistes à le rejoindre après l'ouverture de Marine Tondelier vers Jean-Luc Mélenchon, qu'il a qualifié d'« europhobe », et a invité ses soutiens à son meeting du 6 décembre à La Villette. François Hollande a indiqué le même jour qu'il n'assisterait pas à ce meeting. Le 3 décembre 2026, le maire PS de Saint-Ouen Karim Bouamrane a retiré sa candidature en sa faveur et annoncé sa présence au meeting du 6 décembre. Le 18 décembre 2026, l'ancien Premier ministre Bernard Cazeneuve lui a apporté son soutien lors d'une conférence de presse commune ; Raphaël Glucksmann a dit vouloir rassembler aussi « des personnalités centristes » et espérer le ralliement de François Hollande, qui réserve sa décision à la fin janvier. Le 22 décembre, il est attendu à Marseille par Amine Kessaci, qui vient de quitter Les Écologistes en désaccord avec l'accord conclu avec LFI, sans avoir formalisé de ralliement.",
+    "texte": "Candidature annoncée le 23 août 2026 au journal de 20 heures de TF1 (« Oui, je suis candidat à l'élection présidentielle »), en s'engageant à participer à la primaire sociale-démocrate et à en respecter le résultat. Après l'abandon à l'été 2026 d'une primaire unitaire de toute la gauche, il remporte dès le premier tour, le 11 octobre 2026, la primaire organisée par le Parti socialiste, Place publique et la Gauche républicaine et socialiste : 66,17 % des suffrages exprimés (79 613 voix, pour 120 787 votants), selon les résultats proclamés par Patrick Mennucci, président de la commission d'organisation de la primaire, devant Olivier Faure (14,46 %), Ségolène Royal (7,62 %), Emmanuel Maurel (5,92 %) et Jérôme Guedj (5,83 %) ; le chiffre de 66,13 % parfois repris ne correspond pas au résultat proclamé. Il exclut tout accord avec La France insoumise. Il est crédité d'environ 9 à 14 % des intentions de vote au premier tour selon les sondages cités par la presse (environ 12 % dans un sondage Ifop pour LCI publié le 3 novembre 2026). Le 7 novembre 2026, dans La Tribune Dimanche, il a rejeté l'idée, prêtée à Emmanuel Macron, d'une large coalition allant de lui à David Lisnard, qui selon lui « décrédibilise la politique » (« Comment imaginer une seconde une fusion entre mon projet et celui de David Lisnard ? »). Au 14 novembre 2026, aucun retrait ni ralliement de candidat de gauche en sa faveur n'était rapporté (LCP) ; sa campagne prépare un meeting présenté comme « le vrai coup d'envoi de la campagne », le 6 décembre 2026 au Paris Event Center. Le 19 novembre 2026, sur franceinfo, il a appelé les militants et électeurs écologistes à le rejoindre après l'ouverture de Marine Tondelier vers Jean-Luc Mélenchon, qu'il a qualifié d'« europhobe », et a invité ses soutiens à son meeting du 6 décembre à La Villette. François Hollande a indiqué le même jour qu'il n'assisterait pas à ce meeting. Le 3 décembre 2026, le maire PS de Saint-Ouen Karim Bouamrane a retiré sa candidature en sa faveur et annoncé sa présence au meeting du 6 décembre. Le 18 décembre 2026, l'ancien Premier ministre Bernard Cazeneuve lui a apporté son soutien lors d'une conférence de presse commune ; Raphaël Glucksmann a dit vouloir rassembler aussi « des personnalités centristes » et espérer le ralliement de François Hollande, qui réserve sa décision à la fin janvier. Le 22 décembre à Marseille, Amine Kessaci, qui venait de quitter Les Écologistes en désaccord avec l'accord conclu avec LFI, a annoncé rejoindre sa campagne.",
     "date": "2026-08-23",
     "sources": [
       {
@@ -99,6 +99,12 @@
         "titre": "Amine Kessaci annonce sur BFMTV quitter Les Écologistes",
         "url": "https://www.politiquematin.fr/amine-kessaci-bfmtv-quitte-ecologistes-raphael-glucksmann-22-decembre-2026",
         "media": "Politique Matin",
+        "date": "2026-12-22"
+      },
+      {
+        "titre": "À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+        "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+        "media": "LCP",
         "date": "2026-12-22"
       }
     ]
@@ -1267,8 +1273,64 @@
             }
           ]
         }
+      },
+      {
+        "id": "refuges-climatiques-ecoles",
+        "theme": "environnement-energie",
+        "type": "proposition",
+        "titre": "Rénover 4 000 écoles par an et créer des refuges climatiques",
+        "description": "Climatiser « d'abord pour les populations les plus vulnérables », en donnant la priorité à l'isolation et à la végétalisation. Le programme prévoit la location de climatiseurs d'urgence, la gratuité des piscines pendant les canicules, des refuges climatiques, des « toitures fraîches » et la rénovation des établissements scolaires.",
+        "chiffres": [
+          "4 000 écoles primaires rénovées par an",
+          "Plus de 2 800 collèges et lycées rénovés"
+        ],
+        "date": "2026-12-22",
+        "sources": [
+          {
+            "titre": "Faut-il climatiser massivement la France? Ce qu'en pensent les candidats à la présidentielle",
+            "url": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+            "media": "LCP",
+            "date": "2026-12-22"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Position résumée par LCP ; aucun coût détaillé ni vérification indépendante n'a été trouvé au 23 décembre 2026.",
+          "sources": []
+        }
+      },
+      {
+        "id": "decl-florange-renoncement",
+        "theme": "emploi-travail",
+        "type": "declaration-chiffree",
+        "titre": "Florange, « symbole d'un renoncement qui dure depuis trente ans »",
+        "description": "En visite à Florange le 17 décembre 2026, il voit dans le site sidérurgique « le symbole d'un renoncement qui dure depuis trente ans », propos compris comme visant François Hollande sans le nommer. Celui-ci a répondu dans La Tribune Dimanche que le site « n'a connu aucun plan social » pendant son quinquennat.",
+        "chiffres": [
+          "Environ 630 salariés concernés par la fermeture de la filière liquide"
+        ],
+        "date": "2026-12-17",
+        "sources": [
+          {
+            "titre": "Florange s'est-il vraiment moins bien porté sous le mandat de François Hollande, comme l'affirme Raphaël Glucksmann ?",
+            "url": "https://www.20minutes.fr/politique/4271398-20261222-florange-vraiment-moins-bien-porte-sous-mandat-francois-hollande-comme-affirme-raphael-glucksmann",
+            "media": "20 Minutes",
+            "date": "2026-12-22"
+          }
+        ],
+        "factCheck": {
+          "verdict": "plutot-vrai",
+          "analyse": "La formule relève en partie de l'opinion. Sur les faits, 20 Minutes rappelle que François Hollande n'a pas obtenu la réouverture des hauts-fourneaux évoquée en 2012 : ils ont définitivement cessé leur activité en avril 2013. François Hollande a en revanche raison sur l'absence de plan social : les quelque 630 salariés concernés ont été reclassés ou sont partis à la retraite, sur des postes jugés « non pérennes » par la CGT.",
+          "sources": [
+            {
+              "titre": "Florange s'est-il vraiment moins bien porté sous le mandat de François Hollande, comme l'affirme Raphaël Glucksmann ?",
+              "url": "https://www.20minutes.fr/politique/4271398-20261222-florange-vraiment-moins-bien-porte-sous-mandat-francois-hollande-comme-affirme-raphael-glucksmann",
+              "media": "20 Minutes",
+              "date": "2026-12-22"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-22"
+  "derniereMiseAJour": "2026-12-23"
 }

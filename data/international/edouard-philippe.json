@@ -1,6 +1,6 @@
 {
   "id": "edouard-philippe",
-  "derniereMiseAJour": "2026-12-19",
+  "derniereMiseAJour": "2026-12-23",
   "resume": "Édouard Philippe présente l'Europe comme « une condition de la puissance de la France » et propose une « subsidiarité stratégique » avec les États volontaires. Il défend un soutien plein à l'Ukraine, une base industrielle de défense européenne au sein de l'OTAN et la réciprocité commerciale face à la Chine.",
   "axes": {
     "europe": {
@@ -73,9 +73,9 @@
     },
     "ukraine": {
       "position": 1,
-      "titre": "« Soutien plein » à l'Ukraine",
-      "resume": "Il qualifie l'Ukraine de « test européen de notre génération politique » et écrit que « ne pas soutenir Kiev, c'est choisir une Europe faible » (juin 2026) ; son programme de défense mentionne « un soutien plein à l'Ukraine ». Faute de détail sur une hausse de l'aide, des garanties ou l'adhésion, nous retenons +1.",
-      "date": "2026-11-13",
+      "titre": "« Soutien plein » et vocation à rejoindre l'OTAN",
+      "resume": "Il qualifie l'Ukraine de « test européen de notre génération politique » et écrit que « ne pas soutenir Kiev, c'est choisir une Europe faible » (juin 2026) ; son programme de défense mentionne « un soutien plein à l'Ukraine ». En décembre 2026, LCP indique qu'il juge que l'Ukraine a vocation à rejoindre l'OTAN et veut l'arrimer solidement à l'Union européenne. Faute de détail sur une hausse de l'aide ou d'engagement explicite sur l'adhésion à l'UE, nous retenons +1.",
+      "date": "2026-12-23",
       "sources": [
         {
           "titre": "Le moment gaullien (pièce de doctrine d'Édouard Philippe)",
@@ -88,6 +88,12 @@
           "url": "https://www.edouardphilippe.fr/programme/defense",
           "media": "Site de campagne d'Édouard Philippe",
           "date": "2026-11-13"
+        },
+        {
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "media": "LCP",
+          "date": "2026-12-23"
         }
       ]
     },

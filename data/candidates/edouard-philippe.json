@@ -502,7 +502,7 @@
         "titre": "Cité numérique du Havre (soupçons de détournement de fonds publics et favoritisme)",
         "statut": "enquete",
         "role": "témoin assisté",
-        "resume": "Information judiciaire portant notamment sur une convention d'objectifs pluriannuelle signée en juillet 2020 entre la communauté urbaine du Havre et l'association LH French Tech, alors présidée bénévolement par Stéphanie de Bazelaire, adjointe au maire, pour animer la Cité numérique (financement public d'environ 2,15 M€ prévu), et sur d'éventuels contournements des règles de la commande publique. Après un signalement au PNF d'une ancienne directrice générale adjointe de la communauté urbaine (septembre 2023 selon France 3 Normandie, décembre 2023 selon Le Club des juristes), le PNF a ouvert une enquête préliminaire (perquisitions à l'hôtel de ville en avril 2024). La plaignante a déposé plainte avec constitution de partie civile en juin 2025 ; une information judiciaire a été ouverte en mai 2026 sur réquisitions du PNF (qualifications évoquées : détournement de fonds publics, favoritisme, harcèlement moral ; prise illégale d'intérêts et concussion également citées par France 3 Normandie). L'association Anticor s'est constituée partie civile le 20 octobre 2026. Entendu le 29 octobre 2026 par deux juges d'instruction financiers à Paris, Édouard Philippe a été placé sous le statut de témoin assisté, moins incriminant qu'une mise en examen, qui peut évoluer si des éléments nouveaux apparaissent. Son avocat, Me Emmanuel Marsigny, estime qu'il n'y a « rien à lui reprocher ». Il conteste toute irrégularité et est présumé innocent. L'instruction se poursuit ; aucune évolution n'a été rendue publique entre le 30 octobre et le 13 novembre 2026.",
+        "resume": "Information judiciaire portant notamment sur une convention d'objectifs pluriannuelle signée en juillet 2020 entre la communauté urbaine du Havre et l'association LH French Tech, alors présidée bénévolement par Stéphanie de Bazelaire, adjointe au maire, pour animer la Cité numérique (financement public d'environ 2,15 M€ prévu), et sur d'éventuels contournements des règles de la commande publique. Après un signalement au PNF d'une ancienne directrice générale adjointe de la communauté urbaine (septembre 2023 selon France 3 Normandie, décembre 2023 selon Le Club des juristes), le PNF a ouvert une enquête préliminaire (perquisitions à l'hôtel de ville en avril 2024). La plaignante a déposé plainte avec constitution de partie civile en juin 2025 ; une information judiciaire a été ouverte en mai 2026 sur réquisitions du PNF (qualifications évoquées : détournement de fonds publics, favoritisme, harcèlement moral ; prise illégale d'intérêts et concussion également citées par France 3 Normandie). L'association Anticor s'est constituée partie civile le 20 octobre 2026. Entendu le 29 octobre 2026 par deux juges d'instruction financiers à Paris, Édouard Philippe a été placé sous le statut de témoin assisté, moins incriminant qu'une mise en examen, qui peut évoluer si des éléments nouveaux apparaissent. Son avocat, Me Emmanuel Marsigny, estime qu'il n'y a « rien à lui reprocher ». Il conteste toute irrégularité et est présumé innocent. L'instruction se poursuit ; aucun changement de statut n'a été trouvé au 23 décembre 2026.",
         "chronologie": [
           {
             "date": "2023-09",
@@ -593,6 +593,18 @@
                 "date": "2026-10-30"
               }
             ]
+          },
+          {
+            "date": "2026-12-22",
+            "evenement": "Mediapart et Le Poulpe publient des courriels internes au cabinet EY qui, selon ces médias, accréditent l'idée d'un « habillage juridique douteux » de l'attribution de la gestion de la Cité numérique. Article réservé aux abonnés, consulté en partie. Le statut de témoin assisté d'Édouard Philippe est inchangé.",
+            "sources": [
+              {
+                "titre": "« Une commande politique » : des mails fragilisent le premier cercle d'Édouard Philippe dans l'affaire du Havre",
+                "url": "https://www.lepoulpe.info/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-du-havre",
+                "media": "Le Poulpe / Mediapart",
+                "date": "2026-12-22"
+              }
+            ]
           }
         ],
         "sources": [
@@ -631,6 +643,12 @@
             "url": "https://www.leclubdesjuristes.com/en-bref/placement-dedouard-philippe-sous-le-statut-de-temoin-assiste-dans-une-enquete-pour-detournement-de-fonds-publics-18148/",
             "media": "Le Club des juristes",
             "date": "2026-10-30"
+          },
+          {
+            "titre": "« Une commande politique » : des mails fragilisent le premier cercle d'Édouard Philippe dans l'affaire du Havre",
+            "url": "https://www.lepoulpe.info/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-du-havre",
+            "media": "Le Poulpe / Mediapart",
+            "date": "2026-12-22"
           }
         ]
       },
@@ -1814,8 +1832,30 @@
             }
           ]
         }
+      },
+      {
+        "id": "climatiser-lieux-fragiles",
+        "theme": "environnement-energie",
+        "type": "proposition",
+        "titre": "Climatiser les lieux accueillant des personnes fragiles",
+        "description": "Climatiser massivement les lieux qui accueillent des personnes fragiles, développer les réseaux de froid pour les logements sociaux et les Ehpad, planter des arbres et lever les contraintes d'urbanisme qui freinent ces aménagements.",
+        "chiffres": [],
+        "date": "2026-12-22",
+        "sources": [
+          {
+            "titre": "Faut-il climatiser massivement la France? Ce qu'en pensent les candidats à la présidentielle",
+            "url": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+            "media": "LCP",
+            "date": "2026-12-22"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Position résumée par LCP ; aucun coût détaillé ni vérification indépendante n'a été trouvé au 23 décembre 2026.",
+          "sources": []
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-22"
+  "derniereMiseAJour": "2026-12-23"
 }

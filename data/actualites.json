@@ -1,7 +1,320 @@
 {
-  "miseAJour": "2026-12-22",
-  "periode": "2026-11-01/2026-12-22",
+  "miseAJour": "2026-12-23",
+  "periode": "2026-11-01/2026-12-23",
   "items": [
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Budgets 2027 : le RN saisit à son tour le Conseil constitutionnel, notamment contre la fiscalité des ruptures conventionnelles",
+      "sources": [
+        {
+          "titre": "Budgets 2027 : le RN saisit le Conseil constitutionnel",
+          "url": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel",
+          "media": "20 Minutes",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "david-lisnard",
+        "bruno-le-maire"
+      ],
+      "categorie": "autre",
+      "titre": "David Lisnard repousse les réserves de Bruno Le Maire : « Leur bilan est précisément l'une des raisons d'être » de son projet",
+      "sources": [
+        {
+          "titre": "David Lisnard n'a pas pris de pincettes pour rembarrer Bruno Le Maire et ses bons points",
+          "url": "https://www.huffingtonpost.fr/politique/article/david-lisnard-n-a-pas-pris-de-pincettes-pour-rembarrer-bruno-le-maire-et-ses-bons-points_377490.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "eric-zemmour"
+      ],
+      "categorie": "programme",
+      "titre": "Reconquête évoque « un million de clandestins » en France : TF1 Info juge le chiffre « largement surestimé »",
+      "sources": [
+        {
+          "titre": "VÉRIF - La France compte-t-elle \"un million\" de \"clandestins\" sur son sol, comme l'affirme Sarah Knafo ?",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-la-france-compte-t-elle-un-million-de-clandestins-sur-son-sol-comme-l-affirme-sarah-knafo-2484156.html",
+          "media": "TF1 Info",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "dominique-de-villepin",
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "bruno-retailleau",
+        "david-lisnard",
+        "eric-zemmour"
+      ],
+      "categorie": "international",
+      "titre": "Ukraine : Le Pen veut arrêter l'aide, Philippe voit Kiev dans l'OTAN, l'accord LFI-Écologistes promet de « continuer de soutenir l'Ukraine »",
+      "sources": [
+        {
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "media": "LCP",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "candidature",
+      "titre": "Après Kessaci et Cazeneuve, l'équipe de Raphaël Glucksmann veut réduire à la rentrée l'écart avec les favoris",
+      "sources": [
+        {
+          "titre": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve ?",
+          "url": "https://www.franceinfo.fr/elections/la-dynamique-est-de-notre-cote-la-campagne-de-raphael-glucksmann-peut-elle-decoller-apres-les-ralliements-d-amine-kessaci-et-bernard-cazeneuve_8340086.html",
+          "media": "franceinfo",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "edouard-philippe",
+        "david-lisnard",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "categorie": "candidature",
+      "titre": "Gilles Boyer veut relancer la campagne d'Édouard Philippe en janvier et demande des débats entre candidats de droite et du centre",
+      "sources": [
+        {
+          "titre": "Gilles Boyer sur franceinfo : relancer Édouard Philippe en janvier",
+          "url": "https://www.politiquematin.fr/gilles-boyer-franceinfo-edouard-philippe-campagne-janvier-debat-23-decembre-2026",
+          "media": "Politique Matin",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "candidature",
+      "titre": "Agnès Pannier-Runacher, soutien de Gabriel Attal, attend en janvier « un mois de clarification » pour le bloc central",
+      "sources": [
+        {
+          "titre": "Avant la présidentielle, \"le mois de janvier sera un mois de clarification\" pour le bloc central, selon Agnès Pannier-Runacher",
+          "url": "https://www.franceinfo.fr/elections/avant-la-presidentielle-le-mois-de-janvier-sera-un-mois-de-clarification-pour-le-bloc-central-selon-agnes-pannier-runacher_8341157.html",
+          "media": "franceinfo",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "judiciaire",
+      "titre": "Cité numérique du Havre : Mediapart et Le Poulpe publient des courriels d'un cabinet de conseil ; Édouard Philippe reste témoin assisté",
+      "sources": [
+        {
+          "titre": "« Une commande politique » : des mails fragilisent le premier cercle d'Édouard Philippe dans l'affaire du Havre",
+          "url": "https://www.lepoulpe.info/une-commande-politique-des-mails-fragilisent-le-premier-cercle-d-edouard-philippe-dans-l-affaire-du-havre",
+          "media": "Le Poulpe / Mediapart",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "Jean-Luc Mélenchon demandera, s'il est élu, au gouverneur de la Banque de France « de s'en aller »",
+      "sources": [
+        {
+          "titre": "S'il est élu, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France « de s'en aller »",
+          "url": "https://www.huffingtonpost.fr/politique/article/s-il-est-elu-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller_377235.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-22"
+        },
+        {
+          "titre": "Comment Jean-Luc Mélenchon veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "Jean-Luc Mélenchon estime que la police « doit être profondément rééduquée et réorganisée »",
+      "sources": [
+        {
+          "titre": "État de droit: Jean-Luc Mélenchon estime que la police 'doit être profondément rééduquée'",
+          "url": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
+          "media": "LCP",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "Le directeur de Reporters sans frontières estime que Jean-Luc Mélenchon « a manifestement déclaré la guerre aux médias »",
+      "sources": [
+        {
+          "titre": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+          "url": "https://www.franceinfo.fr/politique/melenchon/le-directeur-general-de-reporters-sans-frontieres-estime-que-jean-luc-melenchon-a-declare-la-guerre-aux-medias_8340686.html",
+          "media": "franceinfo",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Raphaël Glucksmann juge qu'une qualification de Jean-Luc Mélenchon « serait un marchepied pour l'extrême droite »",
+      "sources": [
+        {
+          "titre": "Présidentielle: pour Raphaël Glucksmann, Amine Kessaci incarne \"le visage de l'écologie populaire\"",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/direct-raphael-glucksmann-attendu-a-marseille-edouard-philippe-et-bruno-retailleau-en-alsace_LN-202612220068.html",
+          "media": "BFMTV",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "david-lisnard",
+        "jean-luc-melenchon",
+        "marine-le-pen",
+        "bruno-retailleau",
+        "gabriel-attal",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "dominique-de-villepin",
+        "eric-zemmour"
+      ],
+      "categorie": "programme",
+      "titre": "Climatisation : Lisnard et Le Pen pour un équipement massif, Mélenchon contre, Attal et Philippe ciblent les lieux fragiles",
+      "sources": [
+        {
+          "titre": "Faut-il climatiser massivement la France? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+          "media": "LCP",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "fabien-roussel"
+      ],
+      "categorie": "programme",
+      "titre": "Le PCF chiffre à 10 à 12 milliards d'euros par an la nationalisation d'environ 14 entreprises",
+      "sources": [
+        {
+          "titre": "Guillaume Roubaud-Quashie : les nationalisations du PCF chiffrées",
+          "url": "https://www.politiquematin.fr/guillaume-roubaud-quashie-bfmtv-nationalisations-pcf-22-decembre-2026",
+          "media": "Politique Matin",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "categorie": "autre",
+      "titre": "Florange : pas de plan social sous François Hollande, mais les hauts-fourneaux ont bien fermé, rappelle 20 Minutes",
+      "sources": [
+        {
+          "titre": "Florange s'est-il vraiment moins bien porté sous le mandat de François Hollande, comme l'affirme Raphaël Glucksmann ?",
+          "url": "https://www.20minutes.fr/politique/4271398-20261222-florange-vraiment-moins-bien-porte-sous-mandat-francois-hollande-comme-affirme-raphael-glucksmann",
+          "media": "20 Minutes",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "autre",
+      "titre": "Une vidéo générée par IA prête à Raphaël Glucksmann un faux gouvernement avec Lecornu et Darmanin",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Avec Lecornu et Darmanin… Un faux gouvernement grossier de Glucksmann circule sur X",
+          "url": "https://www.20minutes.fr/politique/4271642-20261222-presidentielle-2027-lecornu-darmanin-faux-gouvernement-grossier-glucksmann-circule-x",
+          "media": "20 Minutes",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Non, 500 parrainages ne rapportent pas un million d'euros : l'avance est de 200 000 euros, le reste rembourse des dépenses",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Un million d'euros pour les candidats qui obtiennent tous leurs parrainages ? Hanouna mélange tout",
+          "url": "https://www.20minutes.fr/politique/4271604-20261222-presidentielle-2027-million-euros-candidats-obtiennent-tous-parrainages-hanouna-melange-tout",
+          "media": "20 Minutes",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Laurent Nuñez demande aux préfets qu'« aucun déplacement, aucune réunion politique » ne soient empêchés",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : \"Aucun déplacement\" ni \"aucune réunion politique\" ne doivent être empêchés, demande le ministre de l'Intérieur aux préfets",
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html",
+          "media": "franceinfo",
+          "date": "2026-12-22"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "candidats": [],
@@ -23,9 +336,21 @@
         "marine-tondelier",
         "jean-luc-melenchon"
       ],
-      "categorie": "autre",
-      "titre": "Amine Kessaci quitte Les Écologistes en désaccord avec l'accord avec LFI et accueille Raphaël Glucksmann à Marseille",
+      "categorie": "ralliement",
+      "titre": "À Marseille, Amine Kessaci quitte Les Écologistes en désaccord avec l'accord avec LFI et rallie Raphaël Glucksmann",
       "sources": [
+        {
+          "titre": "À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+          "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+          "media": "LCP",
+          "date": "2026-12-22"
+        },
+        {
+          "titre": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
+          "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/amine-kessaci-annonce-son-soutien-a-raphael-glucksmann_8340566.html",
+          "media": "franceinfo",
+          "date": "2026-12-22"
+        },
         {
           "titre": "Amine Kessaci annonce sur BFMTV quitter Les Écologistes",
           "url": "https://www.politiquematin.fr/amine-kessaci-bfmtv-quitte-ecologistes-raphael-glucksmann-22-decembre-2026",
@@ -1086,6 +1411,28 @@
           "url": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
           "media": "LCP",
           "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "candidats": [
+        "jordan-bardella"
+      ],
+      "categorie": "judiciaire",
+      "titre": "Le député LFI Raphaël Arnault annonce une plainte en diffamation contre Jordan Bardella et Marion Maréchal",
+      "sources": [
+        {
+          "titre": "Raphaël Arnault porte plainte pour diffamation contre Jordan Bardella et Marion Maréchal",
+          "url": "https://www.ici.fr/provence-alpes-cote-d-azur/vaucluse-84/avignon/raphael-arnault-porte-plainte-pour-diffamation-contre-jordan-bardella-et-marion-marechal-4525097",
+          "media": "ICI",
+          "date": "2026-12-15"
+        },
+        {
+          "titre": "Mort de Quentin Deranque : Raphaël Arnault porte plainte contre Jordan Bardella et Marion Maréchal pour diffamation",
+          "url": "https://actu.orange.fr/politique/mort-de-quentin-deranque-raphael-arnault-porte-plainte-jordan-bardella-et-marion-marechal-pour-diffamation-l-express-via-6medias-CNT000002uhge0.html",
+          "media": "L'Express via Orange",
+          "date": "2026-12-15"
         }
       ]
     },

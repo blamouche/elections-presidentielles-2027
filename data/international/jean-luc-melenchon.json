@@ -1,6 +1,6 @@
 {
   "id": "jean-luc-melenchon",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-23",
   "resume": "Jean-Luc Mélenchon veut que la France « prenne la tête du camp de la paix » : sortie de l'OTAN par étapes, confrontation assumée avec les règles européennes sans sortie de l'UE, et recherche d'une issue négociée en Ukraine. Son programme 2027 (« L'Avenir en commun », 6 novembre 2026) ajoute la protection du Groenland et le rejet de l'objectif de 5 % du PIB pour la défense demandé par les États-Unis. Ses propos du 7 novembre 2026 sur la consultation des habitants du Donbass ont été contestés par le gouvernement français et par la diplomatie ukrainienne.",
   "axes": {
     "europe": {
@@ -91,9 +91,9 @@
     },
     "ukraine": {
       "position": -1,
-      "titre": "Cessez-le-feu négocié, votes contre les textes de soutien",
-      "resume": "Le programme 2027 vise un cadre diplomatique pour un cessez-le-feu, le retrait des troupes russes et des négociations fondées sur des garanties de sécurité collectives. LFI a voté contre l'accord de sécurité France-Ukraine le 12 mars 2024 et contre la résolution de soutien du 12 mars 2025, en s'opposant notamment à l'adhésion de l'Ukraine à l'UE. Le 7 novembre 2026, il a demandé que les populations concernées soient consultées avant toute paix comportant des concessions territoriales.",
-      "date": "2026-11-07",
+      "titre": "Cessez-le-feu négocié, soutien promis dans l'accord avec les écologistes",
+      "resume": "Le programme 2027 vise un cadre diplomatique pour un cessez-le-feu, le retrait des troupes russes et des négociations fondées sur des garanties de sécurité collectives. LFI a voté contre l'accord de sécurité France-Ukraine le 12 mars 2024 et contre la résolution de soutien du 12 mars 2025, en s'opposant notamment à l'adhésion de l'Ukraine à l'UE. Le 7 novembre 2026, il a demandé que les populations concernées soient consultées avant toute paix comportant des concessions territoriales. L'accord conclu avec Les Écologistes en décembre 2026 précise que « tant que cette guerre d'agression ne s'arrêtera pas, la France continuera de soutenir l'Ukraine » et défend l'intangibilité de ses frontières reconnues. Le cran −1 est maintenu : cet engagement ne détaille pas d'aide militaire et contraste avec les votes passés de LFI.",
+      "date": "2026-12-23",
       "sources": [
         {
           "titre": "Présidentielle 2027: ce qui change dans le nouveau programme de Jean-Luc Mélenchon",
@@ -124,6 +124,12 @@
           "url": "https://fr.euronews.com/2026/11/09/statut-du-donbass-la-diplomatie-ukrainienne-recadre-jean-luc-melenchon",
           "media": "Euronews",
           "date": "2026-11-09"
+        },
+        {
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "media": "LCP",
+          "date": "2026-12-23"
         }
       ]
     },

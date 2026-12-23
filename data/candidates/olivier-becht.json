@@ -8,7 +8,7 @@
   "couleur": "#E07B39",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Olivier Becht, député du Haut-Rhin et ancien ministre délégué au Commerce extérieur, a annoncé sa candidature le 24 septembre 2026 dans Paris Match. Se disant « à l'extrême centre » et sans attache partisane, il présente un « Projet France » de « rupture » et de « refondation complète » de notre modèle, issu selon lui de déplacements dans 101 départements en deux ans. Le 11 octobre 2026, il affirmait « J'irai jusqu'au bout », se disant « plutôt confiant » sur les parrainages sans certitude, et financer sa campagne principalement par des dons privés. LCP (10/11/2026) le cite parmi les candidatures dont la suite reste en suspens. Il doit réunir 500 parrainages avant le 12 mars 2027.",
+    "texte": "Olivier Becht, député du Haut-Rhin et ancien ministre délégué au Commerce extérieur, a annoncé sa candidature le 24 septembre 2026 dans Paris Match. Se disant « à l'extrême centre » et sans attache partisane, il présente un « Projet France » de « rupture » et de « refondation complète » de notre modèle, issu selon lui de déplacements dans 101 départements en deux ans. Le 11 octobre 2026, il affirmait « J'irai jusqu'au bout », se disant « plutôt confiant » sur les parrainages sans certitude, et financer sa campagne principalement par des dons privés. LCP (10/11/2026) le cite parmi les candidatures dont la suite reste en suspens. Il doit réunir 500 parrainages avant le 12 mars 2027. Depuis le 12 novembre 2026, il mène un tour de France de 101 départements en 101 jours et revendique, mi-décembre, environ 200 promesses de parrainage.",
     "date": "2026-09-24",
     "sources": [
       {
@@ -34,6 +34,12 @@
         "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
         "media": "LCP",
         "date": "2026-11-10"
+      },
+      {
+        "titre": "Olivier Becht : sa campagne présidentielle en minibus",
+        "url": "https://touch-actu.fr/actualites/portraits-politiques-173241-olivier-becht-candidat-a-la-presidentielle-une-campagne-en-minibus-et-200-parrainages-a-transformer",
+        "media": "Touch Actu",
+        "date": "2026-12-16"
       }
     ]
   },
@@ -484,5 +490,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-13"
+  "derniereMiseAJour": "2026-12-23"
 }

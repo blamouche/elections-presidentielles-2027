@@ -1051,8 +1051,40 @@
             }
           ]
         }
+      },
+      {
+        "id": "nationaliser-14-entreprises",
+        "theme": "economie-fiscalite",
+        "type": "proposition",
+        "titre": "Nationaliser environ 14 grandes entreprises",
+        "description": "Faire entrer dans le secteur public de grands groupes financiers et énergétiques ainsi que les autoroutes ; les échanges ont porté sur BNP Paribas, Société Générale, Axa et TotalEnergies. L'indemnisation des actionnaires serait étalée grâce à des obligations d'État, selon le porte-parole du PCF Guillaume Roubaud-Quashie.",
+        "chiffres": [
+          "Environ 14 entreprises",
+          "Coût annoncé : 10 à 12 Md€ par an"
+        ],
+        "date": "2026-12-22",
+        "sources": [
+          {
+            "titre": "Guillaume Roubaud-Quashie : les nationalisations du PCF chiffrées",
+            "url": "https://www.politiquematin.fr/guillaume-roubaud-quashie-bfmtv-nationalisations-pcf-22-decembre-2026",
+            "media": "Politique Matin",
+            "date": "2026-12-22"
+          }
+        ],
+        "factCheck": {
+          "verdict": "invérifiable",
+          "analyse": "Le coût de 10 à 12 milliards d'euros par an est une estimation du parti. Selon Politique Matin, ni la valeur des participations, ni l'échéancier, ni la rémunération des obligations n'ont été précisés. Les 211 milliards d'euros d'aides publiques aux entreprises cités à l'appui (Sénat, 2025, pour l'année 2023) comprennent des allègements de cotisations et des dépenses fiscales : ce n'est pas une enveloppe disponible pour des nationalisations.",
+          "sources": [
+            {
+              "titre": "Guillaume Roubaud-Quashie : les nationalisations du PCF chiffrées",
+              "url": "https://www.politiquematin.fr/guillaume-roubaud-quashie-bfmtv-nationalisations-pcf-22-decembre-2026",
+              "media": "Politique Matin",
+              "date": "2026-12-22"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-18"
+  "derniereMiseAJour": "2026-12-23"
 }

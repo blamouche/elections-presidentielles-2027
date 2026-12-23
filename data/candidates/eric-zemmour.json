@@ -1735,8 +1735,40 @@
             }
           ]
         }
+      },
+      {
+        "id": "zemmour-decl-clandestins",
+        "theme": "immigration",
+        "type": "declaration-chiffree",
+        "titre": "« Entre un million et 800 000 clandestins » en France",
+        "description": "Fin novembre 2026 sur CNews, Éric Zemmour avance qu'« on a à peu près entre un million et 800.000 clandestins », en précisant que le nombre exact n'est pas établi. En décembre, Sarah Knafo reprend le chiffre haut : « un million de personnes à expulser sur cinq ans ».",
+        "chiffres": [
+          "800 000 à 1 million de personnes en situation irrégulière, selon lui",
+          "447 560 bénéficiaires de l'aide médicale d'État au 31 mars 2026"
+        ],
+        "date": "2026-11",
+        "sources": [
+          {
+            "titre": "VÉRIF - La France compte-t-elle \"un million\" de \"clandestins\" sur son sol, comme l'affirme Sarah Knafo ?",
+            "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-la-france-compte-t-elle-un-million-de-clandestins-sur-son-sol-comme-l-affirme-sarah-knafo-2484156.html",
+            "media": "TF1 Info",
+            "date": "2026-12-23"
+          }
+        ],
+        "factCheck": {
+          "verdict": "plutot-faux",
+          "analyse": "Aucun recensement n'existe et le nombre exact est inconnu, ce que le candidat reconnaît. TF1 Info juge toutefois le million « largement surestimé ». L'indicateur le plus utilisé, l'aide médicale d'État, compte 447 560 bénéficiaires au 31 mars 2026, dont environ 100 000 mineurs. En tenant compte du non-recours (51 % des éligibles y ont recours selon l'Irdes, 2019), TF1 Info obtient environ 680 000 personnes, un ordre de grandeur proche des estimations des ministres Gérald Darmanin et Laurent Nuñez.",
+          "sources": [
+            {
+              "titre": "VÉRIF - La France compte-t-elle \"un million\" de \"clandestins\" sur son sol, comme l'affirme Sarah Knafo ?",
+              "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-la-france-compte-t-elle-un-million-de-clandestins-sur-son-sol-comme-l-affirme-sarah-knafo-2484156.html",
+              "media": "TF1 Info",
+              "date": "2026-12-23"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-25"
+  "derniereMiseAJour": "2026-12-23"
 }

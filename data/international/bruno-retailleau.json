@@ -1,6 +1,6 @@
 {
   "id": "bruno-retailleau",
-  "derniereMiseAJour": "2026-12-19",
+  "derniereMiseAJour": "2026-12-23",
   "resume": "Bruno Retailleau, candidat des Républicains, défend une primauté du droit national sur certaines normes européennes et internationales. Il soutient l'Ukraine face à la Russie, à qui il a consacré son premier déplacement international de campagne en mai 2026, tout en jugeant l'adhésion de Kiev à l'UE et à l'OTAN impossible à court et moyen terme. Aucune position publique récente n'a été identifiée sur l'OTAN, Donald Trump ou la Chine.",
   "axes": {
     "europe": {
@@ -66,8 +66,8 @@
     "ukraine": {
       "position": 1,
       "titre": "Soutien militaire, réserves sur l'adhésion",
-      "resume": "Le 13 mars 2024, il a présenté le vote du Sénat sur l'accord de sécurité franco-ukrainien (adopté par 293 voix contre 22) comme « un vote de soutien à l'Ukraine », en appelant à lui donner « dès aujourd'hui les moyens de se défendre » (« ce qui compte, ce sont les munitions »), tout en jugeant son adhésion à l'UE et à l'OTAN impossible « à court et moyen terme ». Il a consacré à l'Ukraine son premier déplacement international de campagne (Kiev, mai 2026).",
-      "date": "2026-05-20",
+      "resume": "Le 13 mars 2024, il a présenté le vote du Sénat sur l'accord de sécurité franco-ukrainien (adopté par 293 voix contre 22) comme « un vote de soutien à l'Ukraine », en appelant à lui donner « dès aujourd'hui les moyens de se défendre » (« ce qui compte, ce sont les munitions »), tout en jugeant son adhésion à l'UE et à l'OTAN impossible « à court et moyen terme ». Il a consacré à l'Ukraine son premier déplacement international de campagne (Kiev, mai 2026). Début novembre 2026, il a dit vouloir maintenir l'aide à son niveau actuel ; selon lui, les négociations ne pourront s'ouvrir que lorsque Vladimir Poutine « aura été convaincu que militairement il ne peut pas gagner ».",
+      "date": "2026-12-23",
       "sources": [
         {
           "titre": "Le Sénat approuve massivement l'accord de sécurité franco-ukrainien : revivez les débats",
@@ -86,6 +86,12 @@
           "url": "https://thepublic.info/en/news/bruno-retailleau-arrived-in-kyiv-ahead-of-the-french-elections",
           "media": "The Public",
           "date": "2026-05-20"
+        },
+        {
+          "titre": "La France doit-elle continuer à aider l'Ukraine? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+          "media": "LCP",
+          "date": "2026-12-23"
         }
       ]
     },

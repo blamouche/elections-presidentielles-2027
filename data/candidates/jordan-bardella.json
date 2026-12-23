@@ -359,7 +359,7 @@
     }
   ],
   "judiciaire": {
-    "note": "Aucune condamnation pénale connue à ce jour. Visé par une plainte d'Anticor (emploi d'assistant parlementaire européen en 2015) et cité dans une enquête du Parquet européen sur des formations aux médias, sans mise en examen connue : il bénéficie de la présomption d'innocence et conteste les faits. Il est par ailleurs plaignant dans plusieurs procédures en diffamation.",
+    "note": "Aucune condamnation pénale connue à ce jour. Visé par une plainte d'Anticor (emploi d'assistant parlementaire européen en 2015) et cité dans une enquête du Parquet européen sur des formations aux médias, et par une plainte en diffamation du député Raphaël Arnault, sans mise en examen connue dans ces dossiers : il bénéficie de la présomption d'innocence et conteste les faits. Il est par ailleurs plaignant dans plusieurs procédures en diffamation.",
     "affaires": [
       {
         "titre": "Plainte pour emploi présumé fictif d'assistant parlementaire européen (2015)",
@@ -691,6 +691,59 @@
             "url": "https://www.franceinfo.fr/politique/jordan-bardella/ecrits-antisemites-attribues-a-jordan-bardella-le-parquet-de-paris-ouvre-une-enquete-pour-faux-et-usage-de-faux-apres-une-plainte-du-president-du-rn_8310981.html",
             "media": "franceinfo",
             "date": "2026-12-02"
+          }
+        ]
+      },
+      {
+        "titre": "Plainte en diffamation du député Raphaël Arnault (LFI)",
+        "statut": "autre",
+        "role": "visé par une plainte (non mis en examen)",
+        "misEnCause": true,
+        "resume": "Le 11 décembre 2026, le député LFI Raphaël Arnault a déposé une plainte avec constitution de partie civile pour diffamation contre Jordan Bardella, qui l'avait qualifié le 7 décembre sur France 2 de « chef d'une milice qui organise des assassinats politiques », à propos de la mort du militant nationaliste Quentin Deranque. Une plainte distincte vise Marion Maréchal. Selon ICI, Raphaël Arnault ne fait l'objet d'aucune poursuite dans cette affaire. Aucune suite judiciaire connue ; Jordan Bardella est présumé innocent.",
+        "chronologie": [
+          {
+            "date": "2026-12-07",
+            "evenement": "Propos de Jordan Bardella au journal de 20 heures de France 2.",
+            "sources": [
+              {
+                "titre": "Raphaël Arnault porte plainte pour diffamation contre Jordan Bardella et Marion Maréchal",
+                "url": "https://www.ici.fr/provence-alpes-cote-d-azur/vaucluse-84/avignon/raphael-arnault-porte-plainte-pour-diffamation-contre-jordan-bardella-et-marion-marechal-4525097",
+                "media": "ICI",
+                "date": "2026-12-15"
+              }
+            ]
+          },
+          {
+            "date": "2026-12-11",
+            "evenement": "Dépôt de la plainte avec constitution de partie civile au tribunal judiciaire de Paris.",
+            "sources": [
+              {
+                "titre": "Raphaël Arnault porte plainte pour diffamation contre Jordan Bardella et Marion Maréchal",
+                "url": "https://www.ici.fr/provence-alpes-cote-d-azur/vaucluse-84/avignon/raphael-arnault-porte-plainte-pour-diffamation-contre-jordan-bardella-et-marion-marechal-4525097",
+                "media": "ICI",
+                "date": "2026-12-15"
+              },
+              {
+                "titre": "Mort de Quentin Deranque : Raphaël Arnault porte plainte contre Jordan Bardella et Marion Maréchal pour diffamation",
+                "url": "https://actu.orange.fr/politique/mort-de-quentin-deranque-raphael-arnault-porte-plainte-jordan-bardella-et-marion-marechal-pour-diffamation-l-express-via-6medias-CNT000002uhge0.html",
+                "media": "L'Express via Orange",
+                "date": "2026-12-15"
+              }
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "titre": "Raphaël Arnault porte plainte pour diffamation contre Jordan Bardella et Marion Maréchal",
+            "url": "https://www.ici.fr/provence-alpes-cote-d-azur/vaucluse-84/avignon/raphael-arnault-porte-plainte-pour-diffamation-contre-jordan-bardella-et-marion-marechal-4525097",
+            "media": "ICI",
+            "date": "2026-12-15"
+          },
+          {
+            "titre": "Mort de Quentin Deranque : Raphaël Arnault porte plainte contre Jordan Bardella et Marion Maréchal pour diffamation",
+            "url": "https://actu.orange.fr/politique/mort-de-quentin-deranque-raphael-arnault-porte-plainte-jordan-bardella-et-marion-marechal-pour-diffamation-l-express-via-6medias-CNT000002uhge0.html",
+            "media": "L'Express via Orange",
+            "date": "2026-12-15"
           }
         ]
       }
@@ -1441,5 +1494,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-03"
+  "derniereMiseAJour": "2026-12-23"
 }
