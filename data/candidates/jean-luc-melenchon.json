@@ -8,7 +8,7 @@
   "couleur": "#C9452E",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Candidature annoncée le dimanche 3 mai 2026 au journal de TF1 (« Oui, je suis candidat »), après approbation le même jour par l'intergroupe des élus insoumis (députés, eurodéputés, maires ; environ une centaine d'élus), sans autre candidature ni opposition exprimée selon le coordinateur Manuel Bompard. Il s'agit de sa quatrième candidature après 2012, 2017 et 2022. LFI refuse de participer à une primaire de la gauche. Comme en 2022, LFI s'est fixé l'objectif de recueillir 150 000 parrainages citoyens. Premier grand meeting prévu le 7 juin 2026 à Saint-Denis ; contre-budget pour 2027 présenté le 14 octobre 2026 ; programme « L'Avenir en commun » (édition 2027) publié le 6 novembre 2026, meeting au Bourget le 7 novembre 2026. Le 5 novembre 2026, neuf des dix-sept députés du groupe GDR (communistes et ultramarins), dont son président Stéphane Peu, ont annoncé soutenir sa candidature plutôt que celle de Fabien Roussel, candidat désigné du PCF ; il s'est dit « très ému de me retrouver au coude-à-coude avec le groupe communiste à nos côtés ». Un meeting est annoncé au Havre le 5 décembre 2026. Le 18 novembre 2026, Marine Tondelier (Les Écologistes) s'est dite prête à travailler à une coalition autour de sa candidature ; le coordinateur de LFI Manuel Bompard y a vu « une bonne nouvelle qui renforce la possibilité d'une victoire populaire ». Le 19 novembre 2026, auprès de RTL et de l'AFP, il a jugé que cette alliance « devrait pouvoir se faire » (« Ça devrait pouvoir aboutir positivement »), en posant comme principe que « personne ne se dissout dans personne ». Le 19 novembre 2026, dans une note de blog rapportée par LCP le 20 novembre, la députée Clémentine Autain (L'Après, ex-LFI) a appelé les militants de L'Après à soutenir sa candidature, tout en demandant aux insoumis « une part de compromis » ; L'Après doit trancher lors de son Parlement des 12 et 13 décembre, suivi d'un vote des militants clos le 15 décembre. Il a depuis reçu le soutien du FLNKS (12 décembre 2026), des Écologistes, dont les adhérents ont approuvé l'accord à 67 % (13 décembre), et de L'Après (67,2 % des votants, 17 décembre).",
+    "texte": "Candidature annoncée le dimanche 3 mai 2026 au journal de TF1 (« Oui, je suis candidat »), après approbation le même jour par l'intergroupe des élus insoumis (députés, eurodéputés, maires ; environ une centaine d'élus), sans autre candidature ni opposition exprimée selon le coordinateur Manuel Bompard. Il s'agit de sa quatrième candidature après 2012, 2017 et 2022. LFI refuse de participer à une primaire de la gauche. Comme en 2022, LFI s'est fixé l'objectif de recueillir 150 000 parrainages citoyens. Premier grand meeting prévu le 7 juin 2026 à Saint-Denis ; contre-budget pour 2027 présenté le 14 octobre 2026 ; programme « L'Avenir en commun » (édition 2027) publié le 6 novembre 2026, meeting au Bourget le 7 novembre 2026. Le 5 novembre 2026, neuf des dix-sept députés du groupe GDR (communistes et ultramarins), dont son président Stéphane Peu, ont annoncé soutenir sa candidature plutôt que celle de Fabien Roussel, candidat désigné du PCF ; il s'est dit « très ému de me retrouver au coude-à-coude avec le groupe communiste à nos côtés ». Un meeting est annoncé au Havre le 5 décembre 2026. Le 18 novembre 2026, Marine Tondelier (Les Écologistes) s'est dite prête à travailler à une coalition autour de sa candidature ; le coordinateur de LFI Manuel Bompard y a vu « une bonne nouvelle qui renforce la possibilité d'une victoire populaire ». Le 19 novembre 2026, auprès de RTL et de l'AFP, il a jugé que cette alliance « devrait pouvoir se faire » (« Ça devrait pouvoir aboutir positivement »), en posant comme principe que « personne ne se dissout dans personne ». Le 19 novembre 2026, dans une note de blog rapportée par LCP le 20 novembre, la députée Clémentine Autain (L'Après, ex-LFI) a appelé les militants de L'Après à soutenir sa candidature, tout en demandant aux insoumis « une part de compromis » ; L'Après doit trancher lors de son Parlement des 12 et 13 décembre, suivi d'un vote des militants clos le 15 décembre. Il a depuis reçu le soutien du FLNKS (12 décembre 2026), des Écologistes, dont les adhérents ont approuvé l'accord à 67 % (13 décembre), et de L'Après (67,2 % des votants, 17 décembre). Le 23 décembre 2026, il a dénoncé comme « insupportable » l'avancement du scrutin aux 11 et 25 avril ; LFI évalue le surcoût pour sa campagne entre 1,4 et 2 millions d'euros.",
     "date": "2026-05-03",
     "sources": [
       {
@@ -106,6 +106,18 @@
         "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
         "media": "Public Sénat",
         "date": "2026-12-13"
+      },
+      {
+        "titre": "Présidentielle 2027 : Comment les candidats réagissent-ils au changement de date ?",
+        "url": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date",
+        "media": "20 Minutes",
+        "date": "2026-12-23"
+      },
+      {
+        "titre": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html",
+        "media": "franceinfo",
+        "date": "2026-12-24"
       }
     ]
   },
@@ -1755,5 +1767,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-23"
+  "derniereMiseAJour": "2026-12-25"
 }

@@ -1539,8 +1539,49 @@
           "analyse": "Position résumée par LCP ; aucun coût détaillé ni vérification indépendante n'a été trouvé au 23 décembre 2026.",
           "sources": []
         }
+      },
+      {
+        "id": "racines-judeo-chretiennes-constitution",
+        "theme": "institutions-democratie",
+        "type": "proposition",
+        "titre": "Inscrire la portée de la laïcité et les racines judéo-chrétiennes dans la Constitution",
+        "description": "Préciser dans la Constitution que nul ne peut invoquer son origine ou sa religion pour s'exonérer de la règle commune, permettre d'étendre par la loi la neutralité du service public à ses usagers, et y reconnaître les racines judéo-chrétiennes de la France, notamment pour sécuriser les événements festifs traditionnels. Mesure de son projet, remise en avant dans Le Figaro le 23 décembre 2026.",
+        "chiffres": [],
+        "date": "2026-12-23",
+        "sources": [
+          {
+            "titre": "Bruno Retailleau au Figaro : « La nouvelle année ouvrira une nouvelle séquence »",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/bruno-retailleau-au-figaro-la-nouvelle-annee-ouvrira-une-nouvelle-sequence-20261223",
+            "media": "Le Figaro",
+            "date": "2026-12-23"
+          },
+          {
+            "titre": "Inscrire la laïcité et nos racines judéo-chrétiennes dans la Constitution",
+            "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution",
+            "media": "Site de campagne de Bruno Retailleau",
+            "date": "2026-09-11"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "La mesure suppose une révision constitutionnelle : l'article 89 exige un vote identique des deux assemblées, puis un référendum ou les trois cinquièmes du Congrès. L'article premier définit aujourd'hui la France comme une République laïque, sans référence religieuse. La portée juridique de la mention dépendrait de sa rédaction, qui n'est pas publiée ; aucune évaluation indépendante n'a été trouvée.",
+          "sources": [
+            {
+              "titre": "Texte intégral de la Constitution du 4 octobre 1958 en vigueur",
+              "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+              "media": "Conseil constitutionnel",
+              "date": "2026-12-19"
+            },
+            {
+              "titre": "Inscrire la laïcité et nos racines judéo-chrétiennes dans la Constitution",
+              "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution",
+              "media": "Site de campagne de Bruno Retailleau",
+              "date": "2026-09-11"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-23"
+  "derniereMiseAJour": "2026-12-25"
 }

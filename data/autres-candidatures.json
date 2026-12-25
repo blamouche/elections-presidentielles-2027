@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-22",
+  "miseAJour": "2026-12-25",
   "declarees": [
     {
       "nom": "Mira Markovic",
@@ -111,7 +111,7 @@
     {
       "nom": "Augustin Billetdoux, Joël Chevé (La France adulte), Christian Collovati, Sylvain Durif, Jean-François Legendre (À nous maintenant), Manolo Mlekuz (Trajectoire), Erwan Rohou (Mouvement écologiste indépendant)",
       "parti": "Divers",
-      "detail": "Candidatures déclarées, très peu couvertes par la presse, toujours recensées par franceinfo (17 novembre 2026) et LCP (14 novembre 2026) ; l'obtention des 500 parrainages (clôture le 12 mars 2027) n'est pas assurée.",
+      "detail": "Candidatures déclarées, très peu couvertes par la presse, toujours recensées par franceinfo (17 novembre 2026) et LCP (14 novembre 2026) ; l'obtention des 500 parrainages (clôture le 5 mars 2027) n'est pas assurée.",
       "sources": [
         {
           "titre": "PORTRAITS. Qui sont les candidats (déjà) déclarés à l'élection présidentielle de 2027 ?",
@@ -124,6 +124,12 @@
           "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
           "media": "LCP",
           "date": "2026-11-14"
+        },
+        {
+          "titre": "Le premier tour de la présidentielle avancé au 10 avril, le second tour au 24 avril pour les Outre-mer",
+          "url": "https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-10-avril-le-second-tour-au-24-avril-pour-les-outre-mer-1770119.html",
+          "media": "Outre-mer La 1ère",
+          "date": "2026-12-23"
         }
       ]
     }

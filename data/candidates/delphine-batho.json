@@ -8,7 +8,7 @@
   "couleur": "#8CC63F",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Delphine Batho, présidente de Génération écologie, a annoncé sa candidature le 25 novembre 2025 dans un entretien à L'Obs, pour conjurer la « rikikisation » de l'écologie et en opposition au ralliement des Écologistes à une primaire de la gauche. Sa candidature a été officialisée par une résolution d'investiture adoptée par la 15e convention nationale de Génération écologie, publiée le 6 juin 2026. LCP (10/11/2026) la cite parmi les candidatures dont la suite reste en suspens, sans retrait annoncé ; sa campagne a présenté le 4 novembre 2026 une nouvelle affiche et un nouveau site. Elle doit réunir 500 parrainages avant le 12 mars 2027.",
+    "texte": "Delphine Batho, présidente de Génération écologie, a annoncé sa candidature le 25 novembre 2025 dans un entretien à L'Obs, pour conjurer la « rikikisation » de l'écologie et en opposition au ralliement des Écologistes à une primaire de la gauche. Sa candidature a été officialisée par une résolution d'investiture adoptée par la 15e convention nationale de Génération écologie, publiée le 6 juin 2026. LCP (10/11/2026) la cite parmi les candidatures dont la suite reste en suspens, sans retrait annoncé ; sa campagne a présenté le 4 novembre 2026 une nouvelle affiche et un nouveau site. Elle doit réunir 500 parrainages avant le 5 mars 2027. Le 24 décembre 2026 sur Sud Radio, elle a assuré que la collecte des parrainages « avance pas mal », sans donner de chiffre, et s'est dite « la seule candidate » écologiste depuis le ralliement de Marine Tondelier à Jean-Luc Mélenchon.",
     "date": "2025-11-25",
     "sources": [
       {
@@ -40,6 +40,18 @@
         "url": "https://delphinebatho.fr",
         "media": "Site de campagne de Delphine Batho",
         "date": "2026-11-13"
+      },
+      {
+        "titre": "Le premier tour de la présidentielle avancé au 10 avril, le second tour au 24 avril pour les Outre-mer",
+        "url": "https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-10-avril-le-second-tour-au-24-avril-pour-les-outre-mer-1770119.html",
+        "media": "Outre-mer La 1ère",
+        "date": "2026-12-23"
+      },
+      {
+        "titre": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
+        "media": "BFMTV",
+        "date": "2026-12-24"
       }
     ]
   },
@@ -223,28 +235,40 @@
         "theme": "agriculture",
         "type": "proposition",
         "titre": "Sortir des pesticides en cinq ans",
-        "description": "Retirer immédiatement les autorisations des pesticides les plus dangereux (cancérigènes, mutagènes, reprotoxiques, perturbateurs endocriniens) ; au terme du quinquennat, conditionner les aides publiques agricoles à l'agriculture biologique et à l'agroécologie régénérative.",
+        "description": "Retirer immédiatement les autorisations des pesticides les plus dangereux (cancérigènes, mutagènes, reprotoxiques, perturbateurs endocriniens) ; au terme du quinquennat, conditionner les aides publiques agricoles à l'agriculture biologique et à l'agroécologie régénérative. Le 24 décembre 2026, elle a indiqué que « l'interdiction des pesticides cancérogènes » serait sa première mesure.",
         "chiffres": [
           "Échéance : 5 ans"
         ],
-        "date": "2026-11-13",
+        "date": "2026-12-24",
         "sources": [
           {
             "titre": "La pleine santé – priorités",
             "url": "https://delphinebatho.fr/priorites/la-pleine-sante/",
             "media": "Site de campagne de Delphine Batho",
             "date": "2026-11-13"
+          },
+          {
+            "titre": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
+            "media": "BFMTV",
+            "date": "2026-12-24"
           }
         ],
         "factCheck": {
           "verdict": "non-verifie",
-          "analyse": "La proposition n'est pas chiffrée (coût de la transition pour les exploitations, compensation des pertes de rendement) et une partie des règles d'autorisation et des aides agricoles relève du cadre européen, ce que le texte ne détaille pas. Aucune vérification par un fact-checkeur ou un organisme indépendant n'a été trouvée.",
+          "analyse": "La proposition n'est pas chiffrée (coût de la transition pour les exploitations, compensation des pertes de rendement) et une partie des règles d'autorisation et des aides agricoles relève du cadre européen, ce que le texte ne détaille pas. Aucune vérification par un fact-checkeur ou un organisme indépendant n'a été trouvée. Le règlement européen 1107/2009 exclut déjà en principe l'approbation des substances classées cancérogènes avérées ou présumées (catégories 1A et 1B), sauf dérogations encadrées : l'effet de la mesure dépendrait donc de la définition retenue.",
           "sources": [
             {
               "titre": "La pleine santé – priorités",
               "url": "https://delphinebatho.fr/priorites/la-pleine-sante/",
               "media": "Site de campagne de Delphine Batho",
               "date": "2026-11-13"
+            },
+            {
+              "titre": "Règlement (CE) n° 1107/2009 concernant la mise sur le marché des produits phytopharmaceutiques",
+              "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=celex:32009R1107",
+              "media": "EUR-Lex",
+              "date": "2009-10-21"
             }
           ]
         }
@@ -428,8 +452,37 @@
             }
           ]
         }
+      },
+      {
+        "id": "decroissance-differenciee",
+        "theme": "economie-fiscalite",
+        "type": "proposition",
+        "titre": "Une « décroissance différenciée »",
+        "description": "Fonder le budget de l'État sur des objectifs d'« état de santé de la France » et non plus sur la croissance du PIB. Elle y voit « un moyen de lutter contre la vie chère ».",
+        "chiffres": [],
+        "date": "2026-12-24",
+        "sources": [
+          {
+            "titre": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
+            "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
+            "media": "BFMTV",
+            "date": "2026-12-24"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Ni les indicateurs retenus ni l'effet sur les recettes publiques, qui dépendent en grande partie de l'activité économique, ne sont précisés. Aucune vérification indépendante n'a été trouvée.",
+          "sources": [
+            {
+              "titre": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
+              "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
+              "media": "BFMTV",
+              "date": "2026-12-24"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-13"
+  "derniereMiseAJour": "2026-12-25"
 }

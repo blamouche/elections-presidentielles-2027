@@ -8,7 +8,7 @@
   "couleur": "#4A90A4",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Déclaré le 9 novembre 2026 dans une vidéo publiée sur ses réseaux sociaux et un entretien au Parisien (« je suis candidat à l'élection présidentielle »), sous le slogan « La France qu'on veut ». Il se dit « ni de droite, ni de gauche », sans parti, et s'appuie sur un noyau d'une vingtaine de personnalités (société civile, haute fonction publique, anciens ministres, dont l'ex-ministre de la Santé François Braun selon l'AFP). L'association de financement de sa campagne est présidée par l'entrepreneur Philippe Véran. Il doit encore réunir 500 parrainages d'élus avant le 12 mars 2027. Emmanuel Macron a salué sa candidature sur France 5. LCP le classe parmi les candidats déclarés issus de la société civile (liste du 10/11/2026). Le 2 décembre 2026, après plusieurs départs dans son équipe, il a démenti sur X vouloir se retirer : « j'irai jusqu'au bout de cette campagne ». Le 16 décembre à Toulouse, il a repris sa campagne après plus de deux semaines de silence, disant avoir « travaillé [ses] lignes de programme ». Le 21 décembre, Ouest-France a révélé qu'il reprenait sa campagne avec un nouveau directeur de campagne et une nouvelle directrice de la communication ; un déplacement en Guadeloupe est prévu en janvier.",
+    "texte": "Déclaré le 9 novembre 2026 dans une vidéo publiée sur ses réseaux sociaux et un entretien au Parisien (« je suis candidat à l'élection présidentielle »), sous le slogan « La France qu'on veut ». Il se dit « ni de droite, ni de gauche », sans parti, et s'appuie sur un noyau d'une vingtaine de personnalités (société civile, haute fonction publique, anciens ministres, dont l'ex-ministre de la Santé François Braun selon l'AFP). L'association de financement de sa campagne est présidée par l'entrepreneur Philippe Véran. Il doit encore réunir 500 parrainages d'élus avant le 5 mars 2027. Emmanuel Macron a salué sa candidature sur France 5. LCP le classe parmi les candidats déclarés issus de la société civile (liste du 10/11/2026). Le 2 décembre 2026, après plusieurs départs dans son équipe, il a démenti sur X vouloir se retirer : « j'irai jusqu'au bout de cette campagne ». Le 16 décembre à Toulouse, il a repris sa campagne après plus de deux semaines de silence, disant avoir « travaillé [ses] lignes de programme ». Le 21 décembre, Ouest-France a révélé qu'il reprenait sa campagne avec un nouveau directeur de campagne et une nouvelle directrice de la communication ; un déplacement en Guadeloupe est prévu en janvier. Le 24 décembre, il a annoncé son premier meeting de campagne pour le 26 décembre au Gosier, en Guadeloupe, où son déplacement est prévu jusqu'au 31 décembre.",
     "date": "2026-11-09",
     "sources": [
       {
@@ -58,6 +58,18 @@
         "url": "https://entrevue.fr/politique/presidentielle-2027/ma-determination-est-intacte-teddy-riner-reprend-sa-campagne/",
         "media": "Entrevue (d'après Ouest-France)",
         "date": "2026-12-22"
+      },
+      {
+        "titre": "Le premier tour de la présidentielle avancé au 10 avril, le second tour au 24 avril pour les Outre-mer",
+        "url": "https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-10-avril-le-second-tour-au-24-avril-pour-les-outre-mer-1770119.html",
+        "media": "Outre-mer La 1ère",
+        "date": "2026-12-23"
+      },
+      {
+        "titre": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
+        "url": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html",
+        "media": "franceinfo",
+        "date": "2026-12-24"
       }
     ]
   },
@@ -690,5 +702,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-22"
+  "derniereMiseAJour": "2026-12-25"
 }

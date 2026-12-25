@@ -8,7 +8,7 @@
   "couleur": "#BB0000",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Désignée candidate de Lutte ouvrière pour 2027 par le 55e congrès du parti, réuni les 6 et 7 décembre 2025 en région parisienne (« Nathalie Arthaud se portera candidate au nom de Lutte ouvrière ») ; Wikipédia date l'annonce publique au 8 décembre 2025. Brochure de campagne présentée à la fête annuelle de LO en mai 2026, lancement de la campagne en région à Nantes le 19 septembre 2026. C'est sa quatrième candidature présidentielle. Comme tous les candidats, elle doit réunir 500 parrainages avant le 12 mars 2027.",
+    "texte": "Désignée candidate de Lutte ouvrière pour 2027 par le 55e congrès du parti, réuni les 6 et 7 décembre 2025 en région parisienne (« Nathalie Arthaud se portera candidate au nom de Lutte ouvrière ») ; Wikipédia date l'annonce publique au 8 décembre 2025. Brochure de campagne présentée à la fête annuelle de LO en mai 2026, lancement de la campagne en région à Nantes le 19 septembre 2026. C'est sa quatrième candidature présidentielle. Comme tous les candidats, elle doit réunir 500 parrainages avant le 5 mars 2027.",
     "date": "2025-12-07",
     "sources": [
       {
@@ -40,6 +40,12 @@
         "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
         "media": "LCP",
         "date": "2026-11-10"
+      },
+      {
+        "titre": "Le premier tour de la présidentielle avancé au 10 avril, le second tour au 24 avril pour les Outre-mer",
+        "url": "https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-10-avril-le-second-tour-au-24-avril-pour-les-outre-mer-1770119.html",
+        "media": "Outre-mer La 1ère",
+        "date": "2026-12-23"
       }
     ]
   },
@@ -632,5 +638,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-16"
+  "derniereMiseAJour": "2026-12-25"
 }

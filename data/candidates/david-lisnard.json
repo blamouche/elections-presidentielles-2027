@@ -664,13 +664,19 @@
         ],
         "factCheck": {
           "verdict": "non-verifie",
-          "analyse": "Le coût des charges négatives et des exonérations n'est pas chiffré par le mouvement, et aucune vérification indépendante n'a été trouvée à la date de mise à jour.",
+          "analyse": "Le coût des charges négatives et des exonérations n'est pas chiffré par le mouvement, et aucune vérification indépendante n'a été trouvée à la date de mise à jour. Interrogé par Public Sénat, l'économiste Bruno Coquet juge la proposition « imprécise » et le diagnostic « peu clair », et rappelle que le CDI représente déjà 83 % de l'emploi salarié du privé selon l'Insee.",
           "sources": [
             {
               "titre": "Réussir une nouvelle ambition française",
               "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
               "media": "Nouvelle Énergie (site du mouvement)",
               "date": "2026"
+            },
+            {
+              "titre": "David Lisnard ressort le « vieux débat » du contrat de travail unique : une mesure « imprécise » et un diagnostic du marché du travail « peu clair », selon l'économiste Bruno Coquet",
+              "url": "https://www.publicsenat.fr/actualites/economie/david-lisnard-ressort-le-vieux-debat-du-contrat-de-travail-unique-une-mesure-imprecise-et-un-diagnostic-du-marche-du-travail-peu-clai",
+              "media": "Public Sénat",
+              "date": "2026-12-15"
             }
           ]
         }
@@ -990,11 +996,11 @@
         "theme": "sante",
         "type": "proposition",
         "titre": "Ouvrir l'Assurance maladie à la concurrence d'organismes privés",
-        "description": "Laisser chaque assuré choisir entre l'Assurance maladie et un autre organisme, privé, pour le remboursement d'un « panier de soins obligatoires » fixé par la loi, en s'inspirant des Pays-Bas. Selon son équipe, l'affiliation resterait obligatoire, aucun organisme ne pourrait refuser un assuré ni lui appliquer de surprime, et la cotisation serait proportionnelle aux revenus, sans franchise.",
+        "description": "Laisser chaque assuré choisir entre l'Assurance maladie et un autre organisme, privé, pour le remboursement d'un « panier de soins obligatoires » fixé par la loi, en s'inspirant des Pays-Bas. Selon son équipe, l'affiliation resterait obligatoire, aucun organisme ne pourrait refuser un assuré ni lui appliquer de surprime, et la cotisation serait proportionnelle aux revenus, sans franchise. Le 23 décembre 2026, il a précisé que chaque assuré pourrait garder l'Assurance maladie ou choisir un organisme privé non lucratif, « obligé d'accepter tout le monde ».",
         "chiffres": [
           "Franchise annuelle aux Pays-Bas : 385 € (mécanisme écarté par son équipe)"
         ],
-        "date": "2026-12-10",
+        "date": "2026-12-23",
         "sources": [
           {
             "titre": "En quoi consiste le projet de privatisation partielle de la Sécurité sociale que propose David Lisnard, dénoncé par les autres candidats à la présidentielle ?",
@@ -1007,6 +1013,12 @@
             "url": "https://www.franceinfo.fr/elections/je-suis-le-meilleur-antidote-a-tous-les-extremes-les-sequences-a-retenir-du-passage-de-david-lisnard-dans-l-heure-de-verite-sur-france-2_8324166.html",
             "media": "franceinfo",
             "date": "2026-12-10"
+          },
+          {
+            "titre": "«Je veux sauver la Sécurité sociale» : David Lisnard détaille le choix qu'il laisserait à chaque assuré",
+            "url": "https://www.capital.fr/economie-politique/je-veux-sauver-la-securite-sociale-david-lisnard-detaille-le-choix-qu-il-laisserait-a-chaque-assure-1532864",
+            "media": "Capital",
+            "date": "2026-12-23"
           }
         ],
         "factCheck": {
@@ -1249,8 +1261,78 @@
           "analyse": "Aucun chiffrage national n'a été trouvé. Le chiffre de 3 800 pages est celui du candidat, rapporté par LCP sans vérification ; nous ne l'avons pas confirmé.",
           "sources": []
         }
+      },
+      {
+        "id": "hlm-familles-delinquants",
+        "theme": "logement",
+        "type": "proposition",
+        "titre": "Retirer leur logement social aux familles qui hébergent un délinquant",
+        "description": "Lors d'un direct sur YouTube le 22 décembre 2026, il confirme vouloir retirer leur HLM aux familles qui hébergent un délinquant : « Oui, c'est vrai ». Il dit viser « les trafiquants, les récidivistes, ceux qui agressent les autres » et présente la mesure comme « sociale » au bénéfice des ménages en attente d'un logement.",
+        "chiffres": [],
+        "date": "2026-12-22",
+        "sources": [
+          {
+            "titre": "Présidentielle 2027 : David Lisnard confirme qu'il veut expulser des HLM les familles de « délinquants »",
+            "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+            "media": "20 Minutes",
+            "date": "2026-12-24"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Une partie du dispositif existe déjà : depuis la loi du 13 juin 2025 sur le narcotrafic, le préfet peut enjoindre à un bailleur social de demander en justice la résiliation du bail pour des agissements liés au trafic qui troublent l'ordre public, et saisir lui-même le juge en cas de refus. La décision revient toujours au juge et le Conseil constitutionnel a limité ces motifs aux faits commis à proximité du logement. Étendre l'expulsion à toute la famille du seul fait d'un délit commis par un proche irait au-delà de ce cadre ; le candidat n'a pas précisé les critères et aucune évaluation indépendante n'a été trouvée.",
+          "sources": [
+            {
+              "titre": "Résiliation du bail d'habitation et trafic de drogues",
+              "url": "https://www.neujanicki.com/resiliation-du-bail-dhabitation-et-trafic-de-drogues/",
+              "media": "Cabinet Neu-Janicki",
+              "date": "2025-08-31"
+            },
+            {
+              "titre": "Présidentielle 2027 : David Lisnard confirme qu'il veut expulser des HLM les familles de « délinquants »",
+              "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+              "media": "20 Minutes",
+              "date": "2026-12-24"
+            }
+          ]
+        }
+      },
+      {
+        "id": "pas-impot-fortune",
+        "theme": "economie-fiscalite",
+        "type": "proposition",
+        "titre": "Pas de rétablissement de l'impôt sur la fortune",
+        "description": "Le 22 décembre 2026, il déclare : « Il n'y aura pas d'impôt sur la fortune ». Il reconnaît que « ceux qui gagnent plus doivent payer plus », mais juge cet impôt « moral » et coûteux.",
+        "chiffres": [],
+        "date": "2026-12-22",
+        "sources": [
+          {
+            "titre": "«Il n'y aura pas d'impôt sur la fortune» : David Lisnard écarte un impôt «moral mais qui coûte plus cher»",
+            "url": "https://www.capital.fr/economie-politique/il-n-y-aura-pas-d-impot-sur-la-fortune-david-lisnard-ecarte-un-impot-moral-mais-qui-coute-plus-cher-1532890",
+            "media": "Capital",
+            "date": "2026-12-25"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Le candidat ne chiffre pas le coût qu'il attribue à cet impôt. Selon le Conseil d'analyse économique (juillet 2025), les effets de l'exil fiscal sont faibles : une hausse de 4 milliards d'euros de la fiscalité des hauts patrimoines réduirait à long terme la valeur ajoutée totale d'au plus 0,05 % par ce canal. L'étude ajoute que d'autres réactions des contribuables, qu'elle ne mesure pas pour la France, pèsent davantage sur les recettes.",
+          "sources": [
+            {
+              "titre": "Fiscalité du capital : quels sont les effets de l'exil fiscal sur l'économie ? (Focus n° 118)",
+              "url": "https://cae-eco.fr/static/pdf/Focus_118_emigration_fiscale_250725_v2.pdf",
+              "media": "Conseil d'analyse économique",
+              "date": "2025-07"
+            },
+            {
+              "titre": "«Il n'y aura pas d'impôt sur la fortune» : David Lisnard écarte un impôt «moral mais qui coûte plus cher»",
+              "url": "https://www.capital.fr/economie-politique/il-n-y-aura-pas-d-impot-sur-la-fortune-david-lisnard-ecarte-un-impot-moral-mais-qui-coute-plus-cher-1532890",
+              "media": "Capital",
+              "date": "2026-12-25"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-23"
+  "derniereMiseAJour": "2026-12-25"
 }

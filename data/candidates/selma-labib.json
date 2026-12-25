@@ -8,7 +8,7 @@
   "couleur": "#C8102E",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Désignée candidate à l'élection présidentielle de 2027 par le comité politique national du NPA-Révolutionnaires réuni les 6 et 7 juin 2026, annonce rendue publique par communiqué du 17 juin 2026. Sa candidature est soutenue par le postier et syndicaliste Gaël Quirante. Le NPA-R avait proposé à Lutte ouvrière une campagne commune derrière Nathalie Arthaud, ce que LO a refusé. Selon le communiqué, « plusieurs dizaines de maires » avaient accepté de la parrainer en juin 2026 ; 500 parrainages sont requis avant le 12 mars 2027.",
+    "texte": "Désignée candidate à l'élection présidentielle de 2027 par le comité politique national du NPA-Révolutionnaires réuni les 6 et 7 juin 2026, annonce rendue publique par communiqué du 17 juin 2026. Sa candidature est soutenue par le postier et syndicaliste Gaël Quirante. Le NPA-R avait proposé à Lutte ouvrière une campagne commune derrière Nathalie Arthaud, ce que LO a refusé. Selon le communiqué, « plusieurs dizaines de maires » avaient accepté de la parrainer en juin 2026 ; 500 parrainages sont requis avant le 5 mars 2027.",
     "date": "2026-06-17",
     "sources": [
       {
@@ -34,6 +34,12 @@
         "url": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
         "media": "LCP",
         "date": "2026-11-10"
+      },
+      {
+        "titre": "Le premier tour de la présidentielle avancé au 10 avril, le second tour au 24 avril pour les Outre-mer",
+        "url": "https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-10-avril-le-second-tour-au-24-avril-pour-les-outre-mer-1770119.html",
+        "media": "Outre-mer La 1ère",
+        "date": "2026-12-23"
       }
     ]
   },
@@ -511,5 +517,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-11-16"
+  "derniereMiseAJour": "2026-12-25"
 }

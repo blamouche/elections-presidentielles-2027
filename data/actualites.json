@@ -1,7 +1,399 @@
 {
-  "miseAJour": "2026-12-23",
-  "periode": "2026-11-01/2026-12-23",
+  "miseAJour": "2026-12-25",
+  "periode": "2026-11-01/2026-12-25",
   "items": [
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "francois-hollande"
+      ],
+      "categorie": "candidature",
+      "titre": "François Hollande, toujours non déclaré, relaie une vidéo de vœux générée par IA aux allures de clip de campagne",
+      "sources": [
+        {
+          "titre": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html",
+          "media": "franceinfo",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "david-lisnard",
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Baromètre des réseaux BFMTV-Backbone : David Lisnard repasse troisième, derrière Jean-Luc Mélenchon et Marine Le Pen",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-decroche-de-notre-barometre-des-reseaux-et-retrouve-la-troisieme-place-derriere-jean-luc-melenchon-et-marine-le-pen_AN-202612250016.html",
+          "media": "BFMTV",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "david-lisnard",
+        "marine-le-pen",
+        "dominique-de-villepin"
+      ],
+      "categorie": "programme",
+      "titre": "« Il n'y aura pas d'impôt sur la fortune » : Lisnard écarte un retour que défendent, sous des formes différentes, Villepin et Le Pen",
+      "sources": [
+        {
+          "titre": "«Il n'y aura pas d'impôt sur la fortune» : David Lisnard écarte un impôt «moral mais qui coûte plus cher»",
+          "url": "https://www.capital.fr/economie-politique/il-n-y-aura-pas-d-impot-sur-la-fortune-david-lisnard-ecarte-un-impot-moral-mais-qui-coute-plus-cher-1532890",
+          "media": "Capital",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "LFI évalue entre 1,4 et 2 millions d'euros le surcoût du changement de dates pour la campagne de Jean-Luc Mélenchon",
+      "sources": [
+        {
+          "titre": "La France insoumise estime que la modification des dates de la présidentielle engendrera un surcoût de \"1,4 à 2 millions d'euros\" pour la campagne de Jean-Luc Mélenchon",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/la-france-insoumise-estime-que-la-modification-des-dates-de-la-presidentielle-engendra-un-surcout-de-1-4-a-2-millions-d-euros-pour-la-campagne-de-jean-luc-melenchon_8343149.html",
+          "media": "franceinfo",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Changement de dates : entre 15 000 et 16 000 jeunes n'auront pas 18 ans à temps pour voter, estime 20 Minutes d'après l'Insee",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
+          "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie",
+          "media": "20 Minutes",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "judiciaire",
+      "titre": "Les nouvelles dates ne changent pas le calendrier judiciaire de Marine Le Pen : audience le 4 mars, décision fin mars ou début avril",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Les nouvelles dates ont-elles une conséquence sur la décision de justice de Marine Le Pen ?",
+          "url": "https://www.20minutes.fr/politique/4271960-20261224-presidentielle-2027-nouvelles-dates-elles-consequence-decision-justice-marine-pen",
+          "media": "20 Minutes",
+          "date": "2026-12-24"
+        },
+        {
+          "titre": "Procurations, parrainages, plafond des dépenses de campagne… Que changent les nouvelles dates de l'élection présidentielle",
+          "url": "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html",
+          "media": "franceinfo",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "candidature",
+      "titre": "Édouard Philippe redit qu'il décidera fin février ou début mars de se maintenir ou non, selon ses chances de gagner",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : dans \"Les Dossiers\" de Gaspard G, Édouard Philippe assure qu'il \"prendra ses responsabilités\" s'il n'a \"pas de chances de gagner\"",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html",
+          "media": "TF1 Info",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "David Lisnard confirme vouloir retirer leur HLM aux familles qui hébergent un délinquant",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : David Lisnard confirme qu'il veut expulser des HLM les familles de « délinquants »",
+          "url": "https://www.20minutes.fr/politique/4271991-20261224-presidentielle-2027-david-lisnard-confirme-veut-expulser-hlm-familles-delinquants",
+          "media": "20 Minutes",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "david-lisnard",
+        "marine-le-pen",
+        "jordan-bardella",
+        "jean-luc-melenchon",
+        "eric-zemmour"
+      ],
+      "categorie": "sondage",
+      "titre": "Observatoire Elabe-Les Échos : Le Pen et Bardella à 34 % d'image positive, Lisnard à 27 % ; Zemmour (71 %) et Mélenchon (70 %) les plus rejetés",
+      "sources": [
+        {
+          "titre": "L'Observatoire Politique – Bilan de l'année 2026",
+          "url": "https://elabe.fr/lobservatoire-politique-bilan-2026/",
+          "media": "Elabe",
+          "date": "2026-12-24"
+        },
+        {
+          "titre": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
+          "url": "https://www.ladepeche.fr/2026/12/24/presidentielle-2027-david-lisnard-en-tete-dun-classement-politique-jean-luc-melenchon-parmi-les-personnalites-les-plus-rejetees-13719055.php",
+          "media": "La Dépêche du Midi",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "autre",
+      "titre": "Amine Kessaci visé par des menaces sur X après son ralliement à Raphaël Glucksmann, qui demande que « ces appels au meurtre soient punis »",
+      "sources": [
+        {
+          "titre": "Amine Kessaci, visé par des menaces sur X, reçoit le soutien de Glucksmann",
+          "url": "https://www.huffingtonpost.fr/politique/article/amine-kessaci-vise-par-des-menaces-sur-x-recoit-le-soutien-de-glucksmann_377885.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "candidature",
+      "titre": "Teddy Riner annonce son premier meeting de campagne pour le 26 décembre au Gosier, en Guadeloupe",
+      "sources": [
+        {
+          "titre": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html",
+          "media": "franceinfo",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "delphine-batho"
+      ],
+      "categorie": "candidature",
+      "titre": "Delphine Batho se dit « la seule candidate » écologiste et assure que ses parrainages « avancent pas mal »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
+          "media": "BFMTV",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Marine Le Pen condamne « avec la plus grande fermeté » la frappe russe contre le siège de la Croix-Rouge à Kiev",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Premier meeting en Guadeloupe pour Teddy Riner, l'Intérieur pronostique un taux de participation record en avril",
+          "url": "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes",
+          "media": "20 Minutes",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "marine-le-pen",
+        "eric-zemmour",
+        "gabriel-attal",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "david-lisnard",
+        "dominique-de-villepin",
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "Déficit : Le Pen vise moins de 3 % dès 2030, Retailleau et Villepin 2031 ; Mélenchon veut geler la dette détenue par la BCE",
+      "sources": [
+        {
+          "titre": "Faut-il baisser d'urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+          "media": "LCP",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "La Ligue des droits de l'homme revendique plus de 1 500 adhésions depuis que Marine Le Pen a promis de couper ses subventions",
+      "sources": [
+        {
+          "titre": "Les adhésions à la Ligue des droits de l'homme explosent depuis qu'elle a été critiquée par Marine Le Pen",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/les-adhesions-a-la-ligue-des-droits-de-l-homme-explosent-depuis-qu-elle-a-ete-critiquee-par-marine-le-pen_8342513.html",
+          "media": "franceinfo",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "L'Élysée avance la présidentielle d'une semaine : 11 et 25 avril 2027 ; les parrainages seront clos le 5 mars",
+      "sources": [
+        {
+          "titre": "Le premier tour de la présidentielle avancé au 10 avril, le second tour au 24 avril pour les Outre-mer",
+          "url": "https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-10-avril-le-second-tour-au-24-avril-pour-les-outre-mer-1770119.html",
+          "media": "Outre-mer La 1ère",
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "Procurations, parrainages, plafond des dépenses de campagne… Que changent les nouvelles dates de l'élection présidentielle",
+          "url": "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html",
+          "media": "franceinfo",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "david-lisnard",
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Nouvelles dates : Mélenchon dénonce une situation « insupportable » ; Philippe, Retailleau et Lisnard approuvent, Glucksmann « prend acte »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Comment les candidats réagissent-ils au changement de date ?",
+          "url": "https://www.20minutes.fr/politique/4271904-20261223-presidentielle-2027-comment-candidats-reagissent-changement-date",
+          "media": "20 Minutes",
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "Modification des dates de la présidentielle: la plupart des candidats saluent le changement, Jean-Luc Mélenchon dénonce une situation \"insupportable\"",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/modification-des-dates-de-la-presidentielle-la-plupart-des-candidats-saluent-le-changement-jean-luc-melenchon-denonce-une-situation-insupportable_AV-202612230567.html",
+          "media": "BFMTV",
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "Présidentielle : parrainages, candidatures, campagne, temps de parole… Tout ce qui évolue avec le changement de date",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-parrainages-candidatures-campagne-temps-de-parole-tout-ce-qui-evolue-avec-le-changement-de-date-20261223",
+          "media": "Le Figaro",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "bruno-retailleau"
+      ],
+      "categorie": "programme",
+      "titre": "Bruno Retailleau veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution",
+      "sources": [
+        {
+          "titre": "Bruno Retailleau au Figaro : « La nouvelle année ouvrira une nouvelle séquence »",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/bruno-retailleau-au-figaro-la-nouvelle-annee-ouvrira-une-nouvelle-sequence-20261223",
+          "media": "Le Figaro",
+          "date": "2026-12-23"
+        },
+        {
+          "titre": "Inscrire la laïcité et nos racines judéo-chrétiennes dans la Constitution",
+          "url": "https://www.avecretailleau.fr/projet/mesure/inscrire-la-laicite-et-nos-racines-dans-la-constitution",
+          "media": "Site de campagne de Bruno Retailleau",
+          "date": "2026-09-11"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "ralliement",
+      "titre": "À Marseille, des cadres du parti d'Emmanuel Maurel quittent Raphaël Glucksmann pour Jean-Luc Mélenchon",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : plusieurs cadres marseillais du parti d'Emmanuel Maurel lâchent Raphaël Glucksmann et rejoignent Jean-Luc Mélenchon",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-plusieurs-cadres-marseillais-du-parti-demmanuel-maurel-lachent-raphael-glucksmann-et-rejoignent-jean-luc-melenchon-24-12-2026-FJP52ZR3PNEUTAUMH6MNM423BU.php",
+          "media": "Le Parisien",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "international",
+      "titre": "Dans Le Monde, l'opposant russe Garry Kasparov estime que Vladimir Poutine choisirait un second tour Le Pen-Mélenchon",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : « Le Pen et Mélenchon sont les deux favoris de Poutine », Garry Kasparov en est « convaincu »",
+          "url": "https://www.20minutes.fr/politique/4271826-20261223-presidentielle-2027-pen-melenchon-deux-favoris-poutine-garry-kasparov-convaincu",
+          "media": "20 Minutes",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "L'équipe de David Lisnard se désolidarise des propos sexistes d'un entrepreneur présenté comme un soutien sur BFMTV",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : « Un lissage brésilien à 200 euros »… Le camp de Lisnard dénonce des propos d'un sympathisant",
+          "url": "https://www.20minutes.fr/politique/4271906-20261223-presidentielle-2027-lissage-bresilien-200-euros-camp-lisnard-denonce-propos-sympathisant",
+          "media": "20 Minutes",
+          "date": "2026-12-23"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "candidats": [
@@ -123,6 +515,38 @@
           "url": "https://www.franceinfo.fr/elections/avant-la-presidentielle-le-mois-de-janvier-sera-un-mois-de-clarification-pour-le-bloc-central-selon-agnes-pannier-runacher_8341157.html",
           "media": "franceinfo",
           "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "olivier-becht"
+      ],
+      "categorie": "candidature",
+      "titre": "Olivier Becht revendique « entre 200 et 250 » promesses de parrainages",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
+          "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
+          "media": "Le Parisien",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Non, David Lisnard n'a pas fait répandre de l'eau de Javel sur les plages de Cannes : TF1 Info rappelle qu'il s'agissait d'eau oxygénée",
+      "sources": [
+        {
+          "titre": "VÉRIF' - David Lisnard a-t-il répandu de l'eau de Javel sur les plages de Cannes pendant la pandémie de Covid ?",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/verif-david-lisnard-a-t-il-repandu-de-l-eau-de-javel-sur-les-plages-de-cannes-pendant-la-pandemie-de-covid-2484132.html",
+          "media": "TF1 Info",
+          "date": "2026-12-22"
         }
       ]
     },

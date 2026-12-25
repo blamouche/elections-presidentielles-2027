@@ -8,7 +8,7 @@
   "couleur": "#0D2C54",
   "statutCandidature": "potentiel",
   "candidature": {
-    "texte": "Non candidat déclaré. Président du RN, Jordan Bardella s'est présenté dès avril 2025 comme le candidat de substitution si Marine Le Pen était empêchée (« si elle devait être empêchée demain, je pense pouvoir dire que je serai son candidat »). Depuis la candidature de Marine Le Pen annoncée le 7 juillet 2026, il forme avec elle un « binôme » de campagne et serait son Premier ministre en cas de victoire. Son éventuelle candidature dépend de l'issue du pourvoi de Marine Le Pen devant la Cour de cassation (arrêt attendu au plus tard début avril 2027, QPC examinées le 16 décembre 2026) et de l'appréciation de son éligibilité par le Conseil constitutionnel, qui doit publier la liste des candidats au plus tard le 26 mars 2027.",
+    "texte": "Non candidat déclaré. Président du RN, Jordan Bardella s'est présenté dès avril 2025 comme le candidat de substitution si Marine Le Pen était empêchée (« si elle devait être empêchée demain, je pense pouvoir dire que je serai son candidat »). Depuis la candidature de Marine Le Pen annoncée le 7 juillet 2026, il forme avec elle un « binôme » de campagne et serait son Premier ministre en cas de victoire. Son éventuelle candidature dépend de l'issue du pourvoi de Marine Le Pen devant la Cour de cassation (arrêt attendu au plus tard début avril 2027, QPC examinées le 16 décembre 2026) et de l'appréciation de son éligibilité par le Conseil constitutionnel, qui doit publier la liste des candidats quelques semaines avant le premier tour, avancé au 11 avril 2027.",
     "date": "2025-04-26",
     "sources": [
       {
@@ -40,6 +40,12 @@
         "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/marine-le-pen-est-elle-vraiment-ineligible-a-l-election-presidentielle-comme-l-affirme-un-magistrat-honoraire-de-la-cour-de-cassation_8257378.html",
         "media": "franceinfo",
         "date": "2026-10-30"
+      },
+      {
+        "titre": "Le premier tour de la présidentielle avancé au 10 avril, le second tour au 24 avril pour les Outre-mer",
+        "url": "https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-10-avril-le-second-tour-au-24-avril-pour-les-outre-mer-1770119.html",
+        "media": "Outre-mer La 1ère",
+        "date": "2026-12-23"
       }
     ]
   },
@@ -1494,5 +1500,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-23"
+  "derniereMiseAJour": "2026-12-25"
 }

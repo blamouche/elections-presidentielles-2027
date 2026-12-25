@@ -8,7 +8,7 @@
   "couleur": "#C99A06",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "A annoncé le 19 décembre 2025, sur Sud Radio, sa candidature à l'élection présidentielle de 2027, avec un projet revendiquant « plus de 300 propositions ». Sa campagne s'appuie sur « Les Ruches », un mouvement citoyen organisé en cellules départementales, se présentant comme « sans parti, sans chef » et financé par ses membres. LCP le range parmi les candidats déclarés « moins connus du grand public » (liste du 10/11/2026) et Public Sénat parmi les candidats « surprises ». Il doit réunir 500 parrainages d'élus avant le 12 mars 2027.",
+    "texte": "A annoncé le 19 décembre 2025, sur Sud Radio, sa candidature à l'élection présidentielle de 2027, avec un projet revendiquant « plus de 300 propositions ». Sa campagne s'appuie sur « Les Ruches », un mouvement citoyen organisé en cellules départementales, se présentant comme « sans parti, sans chef » et financé par ses membres. LCP le range parmi les candidats déclarés « moins connus du grand public » (liste du 10/11/2026) et Public Sénat parmi les candidats « surprises ». Il doit réunir 500 parrainages d'élus avant le 5 mars 2027.",
     "date": "2025-12-19",
     "sources": [
       {
@@ -34,6 +34,12 @@
         "url": "https://www.publicsenat.fr/actualites/politique/election-presidentielle-2027-qui-sont-les-candidats-declares-ou-presque",
         "media": "Public Sénat",
         "date": "2026-10-14"
+      },
+      {
+        "titre": "Le premier tour de la présidentielle avancé au 10 avril, le second tour au 24 avril pour les Outre-mer",
+        "url": "https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-10-avril-le-second-tour-au-24-avril-pour-les-outre-mer-1770119.html",
+        "media": "Outre-mer La 1ère",
+        "date": "2026-12-23"
       }
     ]
   },
@@ -967,5 +973,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-20"
+  "derniereMiseAJour": "2026-12-25"
 }
