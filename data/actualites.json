@@ -1,7 +1,197 @@
 {
-  "miseAJour": "2026-12-25",
-  "periode": "2026-11-01/2026-12-25",
+  "miseAJour": "2026-12-26",
+  "periode": "2026-11-01/2026-12-26",
   "items": [
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "Banque de France : Mélenchon ne pourrait pas révoquer seul le gouverneur, dont le mandat court jusqu'en juin 2032, rappelle BFMTV",
+      "sources": [
+        {
+          "titre": "Il risque de devoir patienter jusqu'à 2032 avant un changement à la tête de la Banque de France: Jean-Luc Mélenchon peut-il vraiment pousser le gouverneur de l'institution à quitter ses fonctions?",
+          "url": "https://www.bfmtv.com/economie/economie-social/il-risque-de-devoir-patienter-jusqu-a-2032-avant-un-changement-a-la-tete-de-la-banque-de-france-jean-luc-melenchon-peut-il-vraiment-pousser-le-gouverneur-de-l-institution-a-quitter-ses-fonctions_AV-202612260013.html",
+          "media": "BFMTV",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "franceinfo décrit l'entourage de David Lisnard : un noyau cannois et une campagne dirigée par l'ancien préfet Philippe Castanet",
+      "sources": [
+        {
+          "titre": "Premier cercle cannois, famille libérale et figures médiatiques : on vous présente la galaxie David Lisnard pour la présidentielle",
+          "url": "https://www.franceinfo.fr/elections/premier-cercle-cannois-famille-liberale-et-figures-mediatiques-on-vous-presente-la-galaxie-david-lisnard-pour-la-presidentielle_8338409.html",
+          "media": "franceinfo",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "autre",
+      "titre": "Filmé en train de séparer deux hommes lors d'une bagarre à Saint-Ouen, Teddy Riner dément toute mise en scène",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Teddy Riner s'interpose lors d'une bagarre et dément toute mise en scène",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-2027-teddy-riner-s-interpose-lors-d-une-bagarre-et-dement-toute-mise-en-scene-2484864.html",
+          "media": "TF1 Info",
+          "date": "2026-12-25"
+        },
+        {
+          "titre": "« Je ne savais pas que j'étais filmé »… Teddy Riner s'interpose dans une bagarre de rue à Saint-Ouen",
+          "url": "https://www.20minutes.fr/arts-stars/insolite/4272110-20261225-savais-filme-teddy-riner-interpose-bagarre-rue-saint-ouen",
+          "media": "20 Minutes",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "international",
+      "titre": "Probable missile russe abattu en Finlande : Raphaël Glucksmann demande la saisie des avoirs russes et plus d'aide militaire à l'Ukraine",
+      "sources": [
+        {
+          "titre": "Missile russe abattu en Finlande : Raphaël Glucksmann réclame une réponse européenne plus ferme face à Moscou",
+          "url": "https://entrevue.fr/guerres-et-conflits/missile-russe-abattu-en-finlande-raphael-glucksmann-reclame-une-reponse/",
+          "media": "Entrevue",
+          "date": "2026-12-26"
+        },
+        {
+          "titre": "La Finlande convoque l'ambassadeur de la Russie après la \"grave et exceptionnelle violation\" de son espace aérien avec \"très probablement un missile de croisière russe\"",
+          "url": "https://www.franceinfo.fr/monde/russie/l-engin-volant-abattu-mercredi-en-finlande-etait-probablement-un-missile-russe-avec-des-explosifs-selon-le-president-du-pays_8344289.html",
+          "media": "franceinfo",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Marine Le Pen s'est entretenue en septembre avec Gideon Saar, alors chef de la diplomatie israélienne, selon le site Ynet",
+      "sources": [
+        {
+          "titre": "Saar s'est entretenu secrètement avec Marine Le Pen en septembre après des décennies de boycott israélien",
+          "url": "https://www.i24news.tv/fr/actu/israel/diplomatie-defense/artc-sa-ar-s-est-entretenu-secretement-avec-marine-le-pen-apres-des-decennies-de-boycott-israelien",
+          "media": "i24NEWS (d'après Ynet)",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "candidature",
+      "titre": "Jean-Luc Mélenchon revendique 550 000 « parrainages citoyens », qui ne remplacent pas les 500 signatures d'élus exigées",
+      "sources": [
+        {
+          "titre": "Sur X, Jean-Luc Mélenchon candidat LFI à la présidentielle, déclare avoir atteint les 550.000 parrainages citoyens",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sur-x-jean-luc-melenchon-candidat-lfi-a-la-presidentielle-declare-avoir-atteint-les-550-000-parrainages-citoyens_VN-202612250249.html",
+          "media": "BFMTV",
+          "date": "2026-12-25"
+        },
+        {
+          "titre": "Mélenchon revendique 550 000 parrainages citoyens : ce que ce chiffre signifie vraiment",
+          "url": "https://entrevue.fr/politique/presidentielle-2027/melenchon-revendique-550-000-parrainages-citoyens-ce-que-ce-chiffre/",
+          "media": "Entrevue",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Audiovisuel public : David Lisnard renonce à privatiser France 2 et veut fermer des chaînes pour économiser plus d'un milliard d'euros",
+      "sources": [
+        {
+          "titre": "«Fermer des chaînes» : David Lisnard renonce à privatiser France 2 et vise un milliard d'euros d'économies",
+          "url": "https://www.capital.fr/economie-politique/fermer-des-chaines-david-lisnard-renonce-a-privatiser-france-2-et-vise-un-milliard-d-euros-d-economies-1532897",
+          "media": "Capital",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "programme",
+      "titre": "Édouard Philippe juge la France « au début d'une crise financière » et reproche à ses rivaux de « contourner l'obstacle » des retraites",
+      "sources": [
+        {
+          "titre": "«Nous sommes au début d'une crise financière» : Edouard Philippe accuse ses rivaux d'esquiver les retraites",
+          "url": "https://www.capital.fr/votre-retraite/nous-sommes-au-debut-d-une-crise-financiere-edouard-philippe-accuse-ses-rivaux-d-esquiver-les-retraites-1532894",
+          "media": "Capital",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [
+        "fabien-roussel"
+      ],
+      "categorie": "autre",
+      "titre": "Fermeture d'Eurocast à Vaulx-en-Velin (88 postes) : Fabien Roussel demande à l'État d'agir, « quitte à participer au capital »",
+      "sources": [
+        {
+          "titre": "Fermeture d'Eurocast à Vaulx-en-Velin : Fabien Roussel interpelle le ministre de l'Industrie",
+          "url": "https://www.lyoncapitale.fr/actualite/fermeture-deurocast-a-vaulx-en-velin-fabien-roussel-interpelle-le-ministre-de-lindustrie",
+          "media": "Lyon Capitale",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Près d'un Français sur cinq mal ou non inscrit sur les listes électorales : franceinfo juge vraie l'affirmation d'Aurélie Trouvé (LFI)",
+      "sources": [
+        {
+          "titre": "Un Français sur cinq est-il mal ou non inscrit sur les listes électorales, comme l'affirme la députée LFI Aurélie Trouvé ?",
+          "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/un-francais-sur-cinq-est-il-mal-ou-non-inscrit-sur-les-listes-electorales-comme-l-affirme-la-deputee-lfi-aurelie-trouve_8314464.html",
+          "media": "franceinfo",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Nouvelles dates : inscription sur les listes électorales jusqu'au 5 mars, sauf exceptions, et décret de convocation d'ici au 31 janvier",
+      "sources": [
+        {
+          "titre": "Procurations, parrainages, plafond des dépenses de campagne… Que changent les nouvelles dates de l'élection présidentielle",
+          "url": "https://www.franceinfo.fr/elections/procurations-parrainages-plafond-des-depenses-de-campagne-que-changent-les-nouvelles-dates-de-l-election-presidentielle_8341868.html",
+          "media": "franceinfo",
+          "date": "2026-12-25"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "candidats": [
@@ -51,6 +241,74 @@
           "url": "https://www.capital.fr/economie-politique/il-n-y-aura-pas-d-impot-sur-la-fortune-david-lisnard-ecarte-un-impot-moral-mais-qui-coute-plus-cher-1532890",
           "media": "Capital",
           "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "David Lisnard détaille son « impôt résidentiel » : les plus modestes exonérés, la taxe foncière déduite pour les propriétaires occupants",
+      "sources": [
+        {
+          "titre": "«Des gros hypocrites» : accusé de rétablir la taxe d'habitation, David Lisnard détaille son impôt résidentiel",
+          "url": "https://www.capital.fr/immobilier/des-gros-hypocrites-accuse-de-retablir-la-taxe-d-habitation-david-lisnard-detaille-son-impot-residentiel-1532880",
+          "media": "Capital",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Contrat unique et enseignants contractuels : David Lisnard assure que CDI et statuts actuels seraient conservés",
+      "sources": [
+        {
+          "titre": "Votre CDI supprimé ? «C'est pas vrai», répond David Lisnard, qui réserve son contrat unique aux nouveaux entrants",
+          "url": "https://www.capital.fr/votre-carriere/votre-cdi-supprime-c-est-pas-vrai-repond-david-lisnard-qui-reserve-son-contrat-unique-aux-nouveaux-entrants-1532884",
+          "media": "Capital",
+          "date": "2026-12-24"
+        },
+        {
+          "titre": "«20% de rémunération en plus» : ce que David Lisnard propose aux enseignants qui quitteraient leur statut",
+          "url": "https://www.capital.fr/votre-carriere/20-de-remuneration-en-plus-ce-que-david-lisnard-propose-aux-enseignants-qui-quitteraient-leur-statut-1532875",
+          "media": "Capital",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Surcoût du changement de dates : le porte-parole de Marine Le Pen favorable à une prise en charge par l'État",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : le changement de dates du scrutin, un casse-tête pour les maires et les candidats",
+          "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-changement-de-dates-du-scrutin-un-casse-tete-pour-les-maires-et-les-candidats_8343422.html",
+          "media": "franceinfo",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [],
+      "categorie": "candidature",
+      "titre": "TF1 Info compte 61 candidats déclarés au 22 décembre, dont 34 issus de la société civile ; 18 autres se sont retirés",
+      "sources": [
+        {
+          "titre": "Élection présidentielle : pas moins d'une soixantaine de candidats en lice à ce stade",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-pas-moins-d-une-soixantaine-de-candidats-en-lice-a-ce-stade-2484573.html",
+          "media": "TF1 Info",
+          "date": "2026-12-24"
         }
       ]
     },

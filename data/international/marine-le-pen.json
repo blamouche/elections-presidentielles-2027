@@ -1,6 +1,6 @@
 {
   "id": "marine-le-pen",
-  "derniereMiseAJour": "2026-12-25",
+  "derniereMiseAJour": "2026-12-26",
   "resume": "Marine Le Pen défend une « Europe des nations » sans sortie de l'UE, une baisse de la contribution française au budget européen et une sortie du commandement intégré de l'OTAN au cours du quinquennat. Sur l'Ukraine, elle annonce la fin de l'aide financière française six mois après son élection tout en proposant de poursuivre la formation de soldats ukrainiens. En septembre 2026, elle a cosigné avec Jordan Bardella un communiqué dénonçant les pressions russes.",
   "axes": {
     "europe": {
@@ -198,9 +198,15 @@
     "proche-orient": {
       "position": -1,
       "titre": "Soutien à Israël, opposée à la reconnaissance palestinienne",
-      "resume": "En juillet 2025, elle juge que « reconnaître aujourd'hui un État palestinien, c'est reconnaître un État Hamas et donc un État terroriste ». Le 25 mars 2026 à l'Assemblée, elle rappelle le droit d'Israël à se défendre au Liban tout en l'appelant à respecter le droit international et à éviter les « dommages collatéraux ». Selon l'Ifri, les dirigeants du RN soutiennent officiellement la solution à deux États. Le 3 décembre 2026, elle annonce que, élue, elle dénoncerait la reconnaissance de l'État de Palestine, tout en se disant favorable à deux États une fois la Palestine sortie de la main du Hamas.",
-      "date": "2026-12-03",
+      "resume": "En juillet 2025, elle juge que « reconnaître aujourd'hui un État palestinien, c'est reconnaître un État Hamas et donc un État terroriste ». Le 25 mars 2026 à l'Assemblée, elle rappelle le droit d'Israël à se défendre au Liban tout en l'appelant à respecter le droit international et à éviter les « dommages collatéraux ». Selon l'Ifri, les dirigeants du RN soutiennent officiellement la solution à deux États. Le 3 décembre 2026, elle annonce que, élue, elle dénoncerait la reconnaissance de l'État de Palestine, tout en se disant favorable à deux États une fois la Palestine sortie de la main du Hamas. Selon le site israélien Ynet, cité par i24NEWS, elle s'est entretenue au téléphone en septembre 2026 avec Gideon Saar, alors ministre israélien des Affaires étrangères, après des décennies de refus de contacts officiels avec son parti ; elle y aurait défendu la même position.",
+      "date": "2026-12-25",
       "sources": [
+        {
+          "titre": "Saar s'est entretenu secrètement avec Marine Le Pen en septembre après des décennies de boycott israélien",
+          "url": "https://www.i24news.tv/fr/actu/israel/diplomatie-defense/artc-sa-ar-s-est-entretenu-secretement-avec-marine-le-pen-apres-des-decennies-de-boycott-israelien",
+          "media": "i24NEWS (d'après Ynet)",
+          "date": "2026-12-26"
+        },
         {
           "titre": "Etat de Palestine : les principales réactions à l'annonce de Macron",
           "url": "https://lcp.fr/actualites/etat-de-palestine-les-principales-reactions-a-l-annonce-de-macron-391199",

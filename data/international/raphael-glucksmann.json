@@ -1,6 +1,6 @@
 {
   "id": "raphael-glucksmann",
-  "derniereMiseAJour": "2026-12-19",
+  "derniereMiseAJour": "2026-12-26",
   "resume": "Raphaël Glucksmann défend une Europe fédérale et puissante, dotée d'une défense commune financée par l'emprunt, et une ligne de fermeté envers la Russie et la Chine. Il s'oppose à Donald Trump tout en restant attaché à l'alliance avec les États-Unis, selon l'analyse de l'IRIS (juillet 2026).",
   "axes": {
     "europe": {
@@ -78,9 +78,15 @@
     "russie": {
       "position": 2,
       "titre": "Fermeté et saisie des avoirs russes gelés",
-      "resume": "En 2024, il présente la guerre de Poutine comme visant « l'Europe elle-même », critique le veto hongrois sur les sanctions et dénonce le refus de saisir les « 206 milliards d'avoirs publics russes gelés ». L'IRIS (2026) résume sa ligne comme une fermeté face à la Russie. Le 18 décembre 2026, il redemande la saisie des 210 milliards d'euros d'avoirs publics russes gelés.",
-      "date": "2026-12-18",
+      "resume": "En 2024, il présente la guerre de Poutine comme visant « l'Europe elle-même », critique le veto hongrois sur les sanctions et dénonce le refus de saisir les « 206 milliards d'avoirs publics russes gelés ». L'IRIS (2026) résume sa ligne comme une fermeté face à la Russie. Le 18 décembre 2026, il redemande la saisie des 210 milliards d'euros d'avoirs publics russes gelés. Le 25 décembre 2026, après la destruction en Finlande d'un engin identifié comme un probable missile russe, il appelle à être « intraitables » et redemande la saisie de ces avoirs.",
+      "date": "2026-12-25",
       "sources": [
+        {
+          "titre": "Missile russe abattu en Finlande : Raphaël Glucksmann réclame une réponse européenne plus ferme face à Moscou",
+          "url": "https://entrevue.fr/guerres-et-conflits/missile-russe-abattu-en-finlande-raphael-glucksmann-reclame-une-reponse/",
+          "media": "Entrevue",
+          "date": "2026-12-26"
+        },
         {
           "titre": "Bâtir l'Europe de 2030 : la doctrine Glucksmann",
           "url": "https://legrandcontinent.eu/fr/2024/05/16/batir-leurope-de-2030-la-doctrine-glucksmann-gc/",
@@ -104,9 +110,15 @@
     "ukraine": {
       "position": 2,
       "titre": "Aide accrue et élargissement à l'Ukraine",
-      "resume": "Il qualifie l'Ukraine de « première ligne de défense » européenne, propose en 2024 un fonds de défense de 100 Md€ par emprunt commun avec priorité aux commandes ukrainiennes, et soutient l'élargissement de l'UE à l'Ukraine couplé à une réforme institutionnelle. Le 19 novembre 2026, il a appelé la France à être une « locomotive » de l'aide à l'Ukraine et à « augmenter le soutien à la résistance ukrainienne », accusant Jean-Luc Mélenchon d'être « le perroquet de M. Lavrov ». Le 18 décembre 2026, il estime que l'aide devrait être accrue et veut y affecter les avoirs russes saisis.",
-      "date": "2026-12-18",
+      "resume": "Il qualifie l'Ukraine de « première ligne de défense » européenne, propose en 2024 un fonds de défense de 100 Md€ par emprunt commun avec priorité aux commandes ukrainiennes, et soutient l'élargissement de l'UE à l'Ukraine couplé à une réforme institutionnelle. Le 19 novembre 2026, il a appelé la France à être une « locomotive » de l'aide à l'Ukraine et à « augmenter le soutien à la résistance ukrainienne », accusant Jean-Luc Mélenchon d'être « le perroquet de M. Lavrov ». Le 18 décembre 2026, il estime que l'aide devrait être accrue et veut y affecter les avoirs russes saisis. Le 25 décembre 2026, il demande « un bouclier anti-missiles pour protéger le ciel ukrainien » et d'« augmenter drastiquement l'aide militaire ».",
+      "date": "2026-12-25",
       "sources": [
+        {
+          "titre": "Missile russe abattu en Finlande : Raphaël Glucksmann réclame une réponse européenne plus ferme face à Moscou",
+          "url": "https://entrevue.fr/guerres-et-conflits/missile-russe-abattu-en-finlande-raphael-glucksmann-reclame-une-reponse/",
+          "media": "Entrevue",
+          "date": "2026-12-26"
+        },
         {
           "titre": "Bâtir l'Europe de 2030 : la doctrine Glucksmann",
           "url": "https://legrandcontinent.eu/fr/2024/05/16/batir-leurope-de-2030-la-doctrine-glucksmann-gc/",

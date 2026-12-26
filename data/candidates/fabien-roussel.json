@@ -1083,8 +1083,40 @@
             }
           ]
         }
+      },
+      {
+        "id": "decl-211-md-aides",
+        "theme": "economie-fiscalite",
+        "type": "declaration-chiffree",
+        "titre": "« 211 milliards d'aides publiques » aux entreprises",
+        "description": "Dans une vidéo sur la fermeture annoncée de l'usine GMD Eurocast de Vaulx-en-Velin (88 postes), il dénonce les « 211 milliards d'aides publiques » et demande au ministre de l'Industrie d'agir pour maintenir l'activité, « quitte à participer au capital ».",
+        "chiffres": [
+          "Aides publiques : 211 Md€ (selon le candidat)",
+          "Postes supprimés à Vaulx-en-Velin : 88"
+        ],
+        "date": "2026-12-25",
+        "sources": [
+          {
+            "titre": "Fermeture d'Eurocast à Vaulx-en-Velin : Fabien Roussel interpelle le ministre de l'Industrie",
+            "url": "https://www.lyoncapitale.fr/actualite/fermeture-deurocast-a-vaulx-en-velin-fabien-roussel-interpelle-le-ministre-de-lindustrie",
+            "media": "Lyon Capitale",
+            "date": "2026-12-25"
+          }
+        ],
+        "factCheck": {
+          "verdict": "plutot-vrai",
+          "analyse": "Le chiffre est celui de la commission d'enquête du Sénat, calculé pour 2023. Il retient une définition large : allègements de cotisations (75 Md€), dépenses fiscales (88 Md€), prêts et garanties de Bpifrance (41 Md€) et subventions (7 Md€). Au sens strict, le Sénat retient environ 108 Md€.",
+          "sources": [
+            {
+              "titre": "211 milliards d'euros d'aides publiques aux entreprises : sur quoi repose le calcul de la commission d'enquête du Sénat",
+              "url": "https://www.publicsenat.fr/actualites/economie/211-milliards-deuros-daides-publiques-aux-entreprises-sur-quoi-repose-le-calcul-de-la-commission-denquete-du-senat",
+              "media": "Public Sénat",
+              "date": "2025-09-15"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-23"
+  "derniereMiseAJour": "2026-12-26"
 }

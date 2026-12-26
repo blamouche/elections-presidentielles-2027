@@ -8,7 +8,7 @@
   "couleur": "#0066CC",
   "statutCandidature": "potentiel",
   "candidature": {
-    "texte": "Xavier Bertrand a dit le 27 août 2026, à l'université d'été du Medef, qu'il serait candidat (« Je le serai »), tout en précisant que « le moment n'est pas venu » de se déclarer officiellement. Il a annoncé qu'il se présenterait « en candidat indépendant », sans passer par Les Républicains, dont le candidat est Bruno Retailleau, et refuse toute primaire de la droite et du centre. Il prévoit une déclaration officielle d'ici la fin de l'année 2026 ; au 10 novembre 2026, LCP le classe encore parmi les candidats potentiels, une annonce étant attendue « d'ici la fin de l'année ». Mi-décembre 2026, il a repoussé cette annonce à janvier 2027, selon RTL, qui l'explique par la montée de David Lisnard dans les sondages.",
+    "texte": "Xavier Bertrand a dit le 27 août 2026, à l'université d'été du Medef, qu'il serait candidat (« Je le serai »), tout en précisant que « le moment n'est pas venu » de se déclarer officiellement. Il a annoncé qu'il se présenterait « en candidat indépendant », sans passer par Les Républicains, dont le candidat est Bruno Retailleau, et refuse toute primaire de la droite et du centre. Il prévoit une déclaration officielle d'ici la fin de l'année 2026 ; au 10 novembre 2026, LCP le classe encore parmi les candidats potentiels, une annonce étant attendue « d'ici la fin de l'année ». Mi-décembre 2026, il a repoussé cette annonce à janvier 2027, selon RTL, qui l'explique par la montée de David Lisnard dans les sondages. Le 7 décembre, il avait jugé que se déclarer alors comme « le candidat de plus » serait « une erreur ». Au 22 décembre, TF1 Info le comptait toujours parmi les candidats potentiels non officialisés.",
     "date": "2026-08-27",
     "sources": [
       {
@@ -58,6 +58,18 @@
         "url": "https://www.rtl.fr/actu/politique/decembre-c-est-le-mois-de-david-lisnard-pourquoi-xavier-bertrand-repousse-encore-son-entree-dans-la-presidentielle-2027-7900707404",
         "media": "RTL",
         "date": "2026-12-16"
+      },
+      {
+        "titre": "Être le candidat de plus aujourd'hui, « ce serait une erreur » : pourquoi Xavier Bertrand attend son heure pour se déclarer à la présidentielle [La Voix du Nord]",
+        "url": "https://www.nousfrance.fr/2026/12/etre-le-candidat-de-plus-aujourdhui-ce-serait-une-erreur-pourquoi-xavier-bertrand-attend-son-heure-pour-se-declarer-a-la-presidentielle-la-voix-du-nord/",
+        "media": "Nous France (d'après La Voix du Nord)",
+        "date": "2026-12"
+      },
+      {
+        "titre": "Élection présidentielle : pas moins d'une soixantaine de candidats en lice à ce stade",
+        "url": "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-pas-moins-d-une-soixantaine-de-candidats-en-lice-a-ce-stade-2484573.html",
+        "media": "TF1 Info",
+        "date": "2026-12-24"
       }
     ]
   },
@@ -946,8 +958,37 @@
             }
           ]
         }
+      },
+      {
+        "id": "sante-economies-reinvesties",
+        "theme": "sante",
+        "type": "proposition",
+        "titre": "Réinvestir dans la santé chaque euro économisé",
+        "description": "Il juge qu'il faudra des « moyens supplémentaires » pour la santé et veut que chaque euro économisé par une meilleure organisation y soit « intégralement réinvesti » : moins d'actes redondants, meilleure coordination entre ville et hôpital, partage des données médicales. Il demande que le ministère de la Santé, et non Bercy, fixe les priorités.",
+        "chiffres": [],
+        "date": "2026-12-10",
+        "sources": [
+          {
+            "titre": "Xavier Bertrand : la santé, priorité nationale",
+            "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+            "media": "Nous France (site du mouvement)",
+            "date": "2026-12-10"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Le texte ne chiffre ni les économies attendues ni les moyens supplémentaires. Il ne précise pas non plus comment cet engagement s'accorde avec son objectif de réduire la dépense publique de 20 Md€ par an. Aucune évaluation indépendante n'a été trouvée.",
+          "sources": [
+            {
+              "titre": "Xavier Bertrand : la santé, priorité nationale",
+              "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+              "media": "Nous France (site du mouvement)",
+              "date": "2026-12-10"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-20"
+  "derniereMiseAJour": "2026-12-26"
 }
