@@ -1,7 +1,218 @@
 {
-  "miseAJour": "2026-12-26",
-  "periode": "2026-11-01/2026-12-26",
+  "miseAJour": "2026-12-27",
+  "periode": "2026-11-01/2026-12-27",
   "items": [
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "dominique-de-villepin"
+      ],
+      "categorie": "ralliement",
+      "titre": "120 personnalités, dont 63 élus et responsables politiques, appellent à la victoire de Dominique de Villepin dans La Tribune Dimanche",
+      "sources": [
+        {
+          "titre": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
+          "media": "BFMTV",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "jordan-bardella",
+        "teddy-riner"
+      ],
+      "categorie": "sondage",
+      "titre": "Personnalités préférées des Français (CSA-JDD) : Marine Le Pen 5e, Jordan Bardella 10e, Jean-Luc Mélenchon 43e ; Teddy Riner sort du top 50",
+      "sources": [
+        {
+          "titre": "Le classement des personnalités préférées des Français dominé par Goldman avec peu de candidats à l'Élysée",
+          "url": "https://www.huffingtonpost.fr/divertissement/article/le-classement-des-personnalites-preferees-des-francais-domine-par-goldman-avec-peu-de-candidats-a-l-elysee_379007.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "eric-zemmour"
+      ],
+      "categorie": "candidature",
+      "titre": "Éric Zemmour n'aurait que 350 promesses de parrainages, selon Le JDD cité par 20 Minutes",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Quel candidat pourrait jeter l'éponge en premier ?",
+          "url": "https://www.20minutes.fr/politique/4271848-20261227-presidentielle-2027-candidat-pourrait-jeter-eponge-premier",
+          "media": "20 Minutes",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "programme",
+      "titre": "Édouard Philippe prévoirait de mettre l'école, la santé et le logement en avant dès janvier, selon Le Monde cité par Entrevue",
+      "sources": [
+        {
+          "titre": "École, santé, logement : Édouard Philippe préparerait un recentrage pour janvier",
+          "url": "https://entrevue.fr/politique/presidentielle-2027/ecole-sante-logement-edouard-philippe-preparerait-un-recentrage-pour-janvier/",
+          "media": "Entrevue (d'après Le Monde)",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "candidature",
+      "titre": "Premier meeting de Teddy Riner aux Abymes devant plus de 400 personnes : « Je veux une France qui n'oublie aucun de ses territoires »",
+      "sources": [
+        {
+          "titre": "\"Je veux une France qui n'oublie aucun de ses territoires\" : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+          "url": "https://www.franceinfo.fr/sports/judo/teddy-riner/je-veux-une-france-qui-n-oublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_8345795.html",
+          "media": "franceinfo",
+          "date": "2026-12-27"
+        },
+        {
+          "titre": "Présidentielle 2027 : « Dois-je m'excuser d'être noir, sportif et d'avoir réussi ? », interroge Riner en Guadeloupe",
+          "url": "https://www.20minutes.fr/politique/4272189-20261227-presidentielle-2027-dois-excuser-etre-noir-sportif-avoir-reussi-interroge-riner-guadeloupe",
+          "media": "20 Minutes",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "programme",
+      "titre": "Teddy Riner promet un plan de l'eau de cinq ans en Guadeloupe, avec un partenariat public-privé, sans détailler le financement",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Teddy Riner relance sa campagne en Guadeloupe et fait de l'eau sa priorité pour le territoire",
+          "url": "https://la1ere.franceinfo.fr/guadeloupe/presidentielle-2027-teddy-riner-relance-sa-campagne-en-guadeloupeet-fait-de-l-eau-sa-priorite-pour-le-territoire-1770959.html",
+          "media": "Outre-mer La 1ère",
+          "date": "2026-12-27"
+        },
+        {
+          "titre": "Eau en Guadeloupe : Teddy Riner promet de régler la crise en moins de trois ans",
+          "url": "https://entrevue.fr/politique/eau-en-guadeloupe-teddy-riner-promet-de-regler-la-crise-en-moins-de-trois-ans/",
+          "media": "Entrevue (d'après France-Antilles)",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "autre",
+      "titre": "140 militants socialistes reprochent à Raphaël Glucksmann une « faute morale » pour avoir mis LFI et le RN sur le même plan",
+      "sources": [
+        {
+          "titre": "Dans une tribune parue dans « Libération », 140 militants socialistes dénoncent « la faute morale » de Raphaël Glucksmann",
+          "url": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "ralliement",
+      "titre": "L'ancien élu écologiste niçois Jean-Christophe Picard rejoint la campagne de Raphaël Glucksmann",
+      "sources": [
+        {
+          "titre": "Présidentielle : après Amine Kessaci, l'écologiste niçois Jean-Christophe Picard rejoint Raphaël Glucksmann",
+          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/presidentielle-apres-amine-kessaci-l-ecologiste-nicois-jean-christophe-picard-rejoint-raphael-glucksmann-3471860.html",
+          "media": "France 3 Régions",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "international",
+      "titre": "Jean-Luc Mélenchon accuse « l'Empire criminel de Trump » de préparer une invasion de Cuba ; aucune décision américaine n'est annoncée",
+      "sources": [
+        {
+          "titre": "Cuba : Mélenchon dénonce « l'Empire criminel de Trump »",
+          "url": "https://entrevue.fr/politique/cuba-melenchon-denonce-lempire-criminel-de-trump/",
+          "media": "Entrevue",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "programme",
+      "titre": "Gabriel Attal relance sa promesse de 270 € nets de plus par mois, réservée aux salaires inférieurs à 3 000 €",
+      "sources": [
+        {
+          "titre": "«270 euros de plus chaque mois dès l'été 2027» : Gabriel Attal relance en vidéo sa promesse… qui aurait un plafond",
+          "url": "https://www.capital.fr/votre-carriere/270-euros-de-plus-chaque-mois-des-l-ete-2027-gabriel-attal-relance-en-video-sa-promesse-qui-aurait-un-plafond-1532901",
+          "media": "Capital",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "École : David Lisnard veut un examen de passage en sixième et trois filières dès la quatrième",
+      "sources": [
+        {
+          "titre": "«Nous instaurerons un examen de passage en sixième» : David Lisnard envisage aussi trois filières dès la quatrième",
+          "url": "https://www.capital.fr/economie-politique/nous-instaurerons-un-examen-de-passage-en-sixieme-david-lisnard-envisage-aussi-trois-filieres-des-la-quatrieme-1532902",
+          "media": "Capital",
+          "date": "2026-12-26"
+        },
+        {
+          "titre": "Dans Valeurs actuelles, David Lisnard détaille sa révolution éducative",
+          "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+          "media": "Nouvelle Énergie (entretien à Valeurs actuelles)",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Parrainages : 48,3 % des maires interrogés par l'AMF et le Cevipof à l'automne refuseraient de signer, 27,6 % s'y disent disposés",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : près d'un maire sur deux interrogés ne souhaite pas parrainer",
+          "url": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-pres-dun-maire-sur-deux-interroges-ne-souhaite-pas-parrainer/",
+          "media": "Entrevue (d'après l'enquête AMF-Cevipof)",
+          "date": "2026-12-26"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "candidats": [
@@ -528,6 +739,23 @@
     },
     {
       "date": "2026-12-23",
+      "candidats": [
+        "david-lisnard",
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Éric Ciotti exclut toute alliance avec David Lisnard, à la présidentielle comme aux législatives",
+      "sources": [
+        {
+          "titre": "« Quand on est libéral, on ne cherche pas à augmenter les impôts ! » : Eric Ciotti exclut tout rapprochement avec David Lisnard",
+          "url": "https://www.parismatch.com/eric-ciotti-david-lisnard-nest-quun-maillon-plus-service-pretendu-front-republicain-6u7hiT0WJcZQpE7mProA2F",
+          "media": "Paris Match",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
       "candidats": [],
       "categorie": "autre",
       "titre": "L'Élysée avance la présidentielle d'une semaine : 11 et 25 avril 2027 ; les parrainages seront clos le 5 mars",
@@ -773,6 +1001,20 @@
           "url": "https://www.franceinfo.fr/elections/avant-la-presidentielle-le-mois-de-janvier-sera-un-mois-de-clarification-pour-le-bloc-central-selon-agnes-pannier-runacher_8341157.html",
           "media": "franceinfo",
           "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Non, 500 parrainages ne rapportent pas un million d'euros : les candidats reçoivent une avance de 200 000 €, rappelle TF1 Info",
+      "sources": [
+        {
+          "titre": "VERIF' - Élection présidentielle : un candidat gagne-t-il un million d'euros après avoir récolté 500 parrainages ?",
+          "url": "https://www.tf1info.fr/politique/elections/verif-election-presidentielle-un-candidat-gagne-t-il-un-million-d-euros-apres-avoir-recolte-500-parrainages-2483927.html",
+          "media": "TF1 Info",
+          "date": "2026-12-22"
         }
       ]
     },
@@ -1397,6 +1639,28 @@
           "url": "https://www.economiematin.fr/natacha-polony-250-euros-nets-hausse-salaires-financement-csg",
           "media": "Économie Matin",
           "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Sur LCP, Marine Le Pen assure qu'elle continuerait à livrer des armes à l'Ukraine, sans nouvel engagement financier",
+      "sources": [
+        {
+          "titre": "La candidate à la présidence française Marine Le Pen souhaite continuer à fournir des armes à l'Ukraine, mais exclut toute nouvelle aide financière",
+          "url": "https://fr.businessam.be/la-candidate-a-la-presidence-francaise-marine-le-pen-souhaite-continuer-a-fournir-des-armes-a-lukraine-mais-exclut-toute-nouvelle-aide-financiere/",
+          "media": "Business AM",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "Interpellée par Marc Levy, Marine Le Pen promet de maintenir les livraisons d'armes à l'Ukraine",
+          "url": "https://entrevue.fr/politique/presidentielle-2027/interpellee-par-marc-levy-marine-le-pen-promet-de-maintenir-les-livraisons/",
+          "media": "Entrevue (d'après Le Parisien)",
+          "date": "2026-12-27"
         }
       ]
     },

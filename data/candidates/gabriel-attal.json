@@ -764,14 +764,15 @@
         "theme": "pouvoir-achat-social",
         "type": "proposition",
         "titre": "« Droit au brut » : 250 € nets de plus par mois au niveau du salaire médian",
-        "description": "Supprimer des cotisations pesant sur le travail pour réduire l'écart entre salaire brut et net, afin d'augmenter de 250 € nets par mois (« l'équivalent d'un treizième mois ») un salarié au salaire médian, présenté comme égal à 2 200 € nets, dès début 2027, sans coût supplémentaire pour l'employeur. Financement annoncé : économies sur le modèle social, d'abord sur l'assurance chômage et les indemnités journalières. Lors du débat TF1-LCI du 16 novembre 2026, il a présenté la suppression de la CSG comme le moyen d'augmenter les salaires, en jugeant inefficace la baisse de TVA proposée par Marine Le Pen ; les comptes rendus ne précisent pas si cette suppression est totale ou limitée à la part salariale, ni son articulation avec le « droit au brut ». Le gain annoncé de la suppression de la CSG sur les salaires va « jusqu'à 270 euros net par mois ».",
+        "description": "Supprimer des cotisations pesant sur le travail pour réduire l'écart entre salaire brut et net, afin d'augmenter de 250 € nets par mois (« l'équivalent d'un treizième mois ») un salarié au salaire médian, présenté comme égal à 2 200 € nets, dès début 2027, sans coût supplémentaire pour l'employeur. Financement annoncé : économies sur le modèle social, d'abord sur l'assurance chômage et les indemnités journalières. Lors du débat TF1-LCI du 16 novembre 2026, il a présenté la suppression de la CSG comme le moyen d'augmenter les salaires, en jugeant inefficace la baisse de TVA proposée par Marine Le Pen ; les comptes rendus ne précisent pas si cette suppression est totale ou limitée à la part salariale, ni son articulation avec le « droit au brut ». Le gain annoncé de la suppression de la CSG sur les salaires va « jusqu'à 270 euros net par mois ». Fin décembre 2026, il relance cette promesse en vidéo : 270 € de plus par mois dès l'été 2027 pour un salaire de 2 200 € nets. Son programme réserve la suppression de la CSG aux salaires inférieurs à 3 000 €, selon Capital.",
         "chiffres": [
           "+250 € nets par mois au salaire médian",
           "Salaire médian invoqué : 2 200 € nets",
-          "Coût total : non chiffré par le candidat",
-          "Suppression de la CSG sur les salaires : jusqu'à +270 € nets par mois (débat du 16 novembre 2026)"
+          "Suppression de la CSG sur les salaires : jusqu'à +270 € nets par mois (débat du 16 novembre 2026)",
+          "Coût annoncé : 40 Md€",
+          "Financement annoncé : gel des dépenses de l'État (15 Md€), « mille-feuille administratif » (7 à 10 Md€), assurance chômage (5,5 Md€), gel des prestations sociales pendant un an (5 à 10 Md€)"
         ],
-        "date": "2026-11-13",
+        "date": "2026-12-26",
         "sources": [
           {
             "titre": "Programme – Droit au brut : un treizième mois pour les classes moyennes qui travaillent",
@@ -802,11 +803,17 @@
             "url": "https://www.economiematin.fr/?p=242146",
             "media": "Économie Matin",
             "date": "2026-11"
+          },
+          {
+            "titre": "«270 euros de plus chaque mois dès l'été 2027» : Gabriel Attal relance en vidéo sa promesse… qui aurait un plafond",
+            "url": "https://www.capital.fr/votre-carriere/270-euros-de-plus-chaque-mois-des-l-ete-2027-gabriel-attal-relance-en-video-sa-promesse-qui-aurait-un-plafond-1532901",
+            "media": "Capital",
+            "date": "2026-12-26"
           }
         ],
         "factCheck": {
           "verdict": "non-verifie",
-          "analyse": "Le chiffre de référence est exact : selon l'Insee, le salaire net médian en équivalent temps plein dans le secteur privé était de 2 190 € par mois en 2024. En revanche, le coût de la mesure (qui concernerait des millions de salariés) n'est pas publié : la fiche mesure du site (consultée le 13 novembre 2026) indique seulement que le « choc de salaires » doit être « financé à l'euro près par des économies sur le modèle social », d'abord sur l'assurance chômage et les indemnités journalières, sans montant global ni barème selon le niveau de salaire. Aucun chiffrage indépendant vérifiable n'a été trouvé ; un montant de 40 Md€ circule dans la presse régionale sans auteur ni méthode identifiables. Le financement annoncé n'est donc pas vérifiable. Le gain de 270 € n'est pas automatique : pour 2 000 € bruts mensuels, la CSG prélevée est d'environ 181 € (taux de 9,2 % sur 98,25 % du salaire).",
+          "analyse": "Le chiffre de référence est exact : selon l'Insee, le salaire net médian en équivalent temps plein dans le secteur privé était de 2 190 € par mois en 2024. Le programme chiffre désormais la mesure à 40 Md€, mais les quatre économies citées totalisent entre 32,5 et 40,5 Md€ : le financement n'est complet que dans l'hypothèse haute. Aucun chiffrage indépendant n'a été trouvé. Le gain de 270 € n'est pas automatique : pour 2 000 € bruts mensuels, la CSG prélevée est d'environ 181 € (taux de 9,2 % sur 98,25 % du salaire).",
           "sources": [
             {
               "titre": "Les salaires dans le secteur privé en 2024 (Insee Première n° 2079)",
@@ -825,6 +832,12 @@
               "url": "https://www.economiematin.fr/?p=242146",
               "media": "Économie Matin",
               "date": "2026-11"
+            },
+            {
+              "titre": "«270 euros de plus chaque mois dès l'été 2027» : Gabriel Attal relance en vidéo sa promesse… qui aurait un plafond",
+              "url": "https://www.capital.fr/votre-carriere/270-euros-de-plus-chaque-mois-des-l-ete-2027-gabriel-attal-relance-en-video-sa-promesse-qui-aurait-un-plafond-1532901",
+              "media": "Capital",
+              "date": "2026-12-26"
             }
           ]
         }
@@ -1538,5 +1551,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-23"
+  "derniereMiseAJour": "2026-12-27"
 }

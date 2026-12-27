@@ -1,7 +1,7 @@
 {
   "id": "teddy-riner",
-  "derniereMiseAJour": "2026-11-13",
-  "resume": "Teddy Riner, candidat déclaré le 9 novembre 2026 sans étiquette, n'a pas encore exprimé de positions de politique extérieure : sa déclaration de candidature porte sur la « fracture sociale », les retraites et le rassemblement.",
+  "derniereMiseAJour": "2026-12-27",
+  "resume": "Teddy Riner, candidat déclaré le 9 novembre 2026 sans étiquette, s'est peu exprimé sur la politique extérieure. Sur l'Ukraine, il demande l'arrêt de l'aide financière française et se dit prêt à une médiation avec la Russie. Aucune position n'a été identifiée sur les autres axes.",
   "axes": {
     "europe": {
       "position": null,
@@ -32,11 +32,18 @@
       "sources": []
     },
     "ukraine": {
-      "position": null,
-      "titre": "Pas de position publique identifiée",
-      "resume": "Candidat déclaré le 9 novembre 2026, il ne s'est pas exprimé publiquement sur ce sujet dans les sources consultées.",
-      "date": "2026-11-13",
-      "sources": []
+      "position": -1,
+      "titre": "Arrêt de l'aide financière, médiation",
+      "resume": "Le 25 novembre 2026, au Salon des maires, il appelle à arrêter « de donner de l'argent que nous n'avons pas » à l'Ukraine et dit ne pas comprendre l'envoi de soldats français, « alors que ce n'est pas notre guerre ». Il dit vouloir « mettre fin à cette guerre » et propose de « [s']asseoir avec la Russie et Zelensky ». Position classée −1 (et non −2) : il ne s'est pas prononcé explicitement sur les livraisons d'armes.",
+      "date": "2026-11-25",
+      "sources": [
+        {
+          "titre": "« Ce n'est pas notre guerre » : Teddy Riner au Salon des maires, entre bain de foule et petites phrases",
+          "url": "https://www.parismatch.com/nest-pas-notre-guerre-teddy-riner-salon-maires-entre-bain-foule-petites-phrases-19i3Ukj8znieq7wmCVC8mY",
+          "media": "Paris Match (avec AFP)",
+          "date": "2026-11-26"
+        }
+      ]
     },
     "chine": {
       "position": null,

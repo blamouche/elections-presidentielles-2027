@@ -8,7 +8,7 @@
   "couleur": "#48BEF9",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Déclaré le 20 novembre 2026 lors d'une conférence de presse à la Maison de l'Amérique latine (Paris) : « Je suis candidat à l'élection présidentielle de 2027 », évoquant une « décision lourde, difficile » (AFP). Il a réuni le soir même quelques centaines de personnes à la mairie de Garges-lès-Gonesse (Val-d'Oise), ville de Benoît Jimenez, président de La France humaniste, le mouvement qu'il a lancé le 23 juin 2025. Son équipe revendique environ 300 promesses de parrainages sur les 500 requis ; selon l'AFP, il est crédité de 1 à 3 % des intentions de vote et un rapprochement avec François Ruffin n'a pas abouti à ce stade. Auparavant, il avait déclaré le 30 août 2026 sur BFMTV : « Je veux être candidat, je me bats pour être candidat », puis le 3 novembre 2026 sur France Inter : « Je ne suis pas encore candidat », excluant toute alliance avec Édouard Philippe ou Gabriel Attal. Les 18 et 19 décembre 2026, il a effectué en Martinique son premier déplacement ultramarin de candidat, en présence de l'ancienne ministre Brigitte Girardin.",
+    "texte": "Déclaré le 20 novembre 2026 lors d'une conférence de presse à la Maison de l'Amérique latine (Paris) : « Je suis candidat à l'élection présidentielle de 2027 », évoquant une « décision lourde, difficile » (AFP). Il a réuni le soir même quelques centaines de personnes à la mairie de Garges-lès-Gonesse (Val-d'Oise), ville de Benoît Jimenez, président de La France humaniste, le mouvement qu'il a lancé le 23 juin 2025. Son équipe revendique environ 300 promesses de parrainages sur les 500 requis ; selon l'AFP, il est crédité de 1 à 3 % des intentions de vote et un rapprochement avec François Ruffin n'a pas abouti à ce stade. Auparavant, il avait déclaré le 30 août 2026 sur BFMTV : « Je veux être candidat, je me bats pour être candidat », puis le 3 novembre 2026 sur France Inter : « Je ne suis pas encore candidat », excluant toute alliance avec Édouard Philippe ou Gabriel Attal. Les 18 et 19 décembre 2026, il a effectué en Martinique son premier déplacement ultramarin de candidat, en présence de l'ancienne ministre Brigitte Girardin. Le 27 décembre 2026, 120 personnalités, dont 63 élus et responsables politiques, ont appelé à sa victoire dans une tribune publiée par La Tribune Dimanche.",
     "date": "2026-11-20",
     "sources": [
       {
@@ -76,6 +76,12 @@
         "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-martinique-dominique-de-villepin-esquisse-son-programme-pour-loutre-mer",
         "media": "Outremers360 (AFP)",
         "date": "2026-12-19"
+      },
+      {
+        "titre": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
+        "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
+        "media": "BFMTV",
+        "date": "2026-12-27"
       }
     ]
   },
@@ -1112,5 +1118,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-23"
+  "derniereMiseAJour": "2026-12-27"
 }

@@ -8,7 +8,7 @@
   "couleur": "#1B1F3B",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Le 17 septembre 2026, sur BFMTV (« Face à BFM »), Éric Zemmour déclare : « Je suis candidat à la présidence de la République, je serai candidat à l'élection présidentielle », confirmant qu'il portera lui-même les couleurs de Reconquête plutôt que l'eurodéputée Sarah Knafo, qui fera campagne à ses côtés. Il officialise et détaille sa candidature le 10 novembre 2026 au journal de 20 heures de TF1, en disant vouloir « enrayer le déclin » et « conserver une France française ». Il doit encore réunir les 500 parrainages d'élus requis. Le 18 novembre 2026, David Lisnard (Nouvelle Énergie) a fait de la participation d'Éric Zemmour, avec celle d'Édouard Philippe, l'une de ses deux conditions à une primaire de la droite et du centre ; Bruno Retailleau a au contraire déclaré sur Sud Radio que « si Éric Zemmour y participe, il n'y aura pas de primaire », position partagée par l'entourage de Gabriel Attal (AFP). Selon l'AFP, Éric Zemmour souhaite participer à une primaire ouverte ; aucune réaction de Reconquête aux propos du 18 novembre n'a été trouvée au 19 novembre.",
+    "texte": "Le 17 septembre 2026, sur BFMTV (« Face à BFM »), Éric Zemmour déclare : « Je suis candidat à la présidence de la République, je serai candidat à l'élection présidentielle », confirmant qu'il portera lui-même les couleurs de Reconquête plutôt que l'eurodéputée Sarah Knafo, qui fera campagne à ses côtés. Il officialise et détaille sa candidature le 10 novembre 2026 au journal de 20 heures de TF1, en disant vouloir « enrayer le déclin » et « conserver une France française ». Il doit encore réunir les 500 parrainages d'élus requis. Le 18 novembre 2026, David Lisnard (Nouvelle Énergie) a fait de la participation d'Éric Zemmour, avec celle d'Édouard Philippe, l'une de ses deux conditions à une primaire de la droite et du centre ; Bruno Retailleau a au contraire déclaré sur Sud Radio que « si Éric Zemmour y participe, il n'y aura pas de primaire », position partagée par l'entourage de Gabriel Attal (AFP). Selon l'AFP, Éric Zemmour souhaite participer à une primaire ouverte ; aucune réaction de Reconquête aux propos du 18 novembre n'a été trouvée au 19 novembre. Fin décembre 2026, il ne disposerait que d'environ 350 promesses de parrainages sur les 500 requis, selon Le JDD cité par 20 Minutes.",
     "date": "2026-09-17",
     "sources": [
       {
@@ -58,6 +58,12 @@
         "url": "https://www.lejdd.fr/politique/presidentielle-si-zemmour-y-participe-il-ny-a-pas-de-primaire-previent-retailleau-189072",
         "media": "Le JDD",
         "date": "2026-11-18"
+      },
+      {
+        "titre": "Présidentielle 2027 : Quel candidat pourrait jeter l'éponge en premier ?",
+        "url": "https://www.20minutes.fr/politique/4271848-20261227-presidentielle-2027-candidat-pourrait-jeter-eponge-premier",
+        "media": "20 Minutes",
+        "date": "2026-12-27"
       }
     ]
   },
@@ -1770,5 +1776,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-23"
+  "derniereMiseAJour": "2026-12-27"
 }

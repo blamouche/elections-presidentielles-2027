@@ -1,7 +1,7 @@
 {
   "id": "marine-le-pen",
-  "derniereMiseAJour": "2026-12-26",
-  "resume": "Marine Le Pen défend une « Europe des nations » sans sortie de l'UE, une baisse de la contribution française au budget européen et une sortie du commandement intégré de l'OTAN au cours du quinquennat. Sur l'Ukraine, elle annonce la fin de l'aide financière française six mois après son élection tout en proposant de poursuivre la formation de soldats ukrainiens. En septembre 2026, elle a cosigné avec Jordan Bardella un communiqué dénonçant les pressions russes.",
+  "derniereMiseAJour": "2026-12-27",
+  "resume": "Marine Le Pen défend une « Europe des nations » sans sortie de l'UE, une baisse de la contribution française au budget européen et une sortie du commandement intégré de l'OTAN au cours du quinquennat. Sur l'Ukraine, elle annonce la fin de l'aide financière française six mois après son élection tout en promettant de poursuivre les livraisons d'armes, l'aide humanitaire et la formation de soldats ukrainiens. En septembre 2026, elle a cosigné avec Jordan Bardella un communiqué dénonçant les pressions russes.",
   "axes": {
     "europe": {
       "position": -1,
@@ -133,10 +133,22 @@
     },
     "ukraine": {
       "position": -1,
-      "titre": "Fin de l'aide financière, formation maintenue",
-      "resume": "Le 16 septembre 2026 sur LCI, elle déclare : « On peut continuer à former leurs soldats [...] Mais financièrement, nous ne pouvons plus », jugeant que ce n'est « pas un acte d'hostilité à l'égard de l'Ukraine ». Le 14 octobre 2026 (VRT), elle précise que l'aide serait maintenue six mois puis cesserait. Le RN a refusé en 2026 le prêt européen de 90 Md€ à l'Ukraine et s'oppose à son adhésion à l'UE. Début décembre 2026, elle justifie cet arrêt par l'état des finances publiques : « Je ne peux plus engager 6 milliards d'euros par an au soutien de l'Ukraine. » Le 24 décembre 2026, elle a condamné « avec la plus grande fermeté » la frappe de drone russe contre le siège du CICR à Kiev, sans revenir sur l'arrêt de l'aide financière.",
+      "titre": "Fin de l'aide financière, armes et formation maintenues",
+      "resume": "Le 16 septembre 2026 sur LCI, elle déclare : « On peut continuer à former leurs soldats [...] Mais financièrement, nous ne pouvons plus », jugeant que ce n'est « pas un acte d'hostilité à l'égard de l'Ukraine ». Le 14 octobre 2026 (VRT), elle précise que l'aide serait maintenue six mois puis cesserait. Le RN a refusé en 2026 le prêt européen de 90 Md€ à l'Ukraine et s'oppose à son adhésion à l'UE. Début décembre 2026, elle justifie cet arrêt par l'état des finances publiques : « Je ne peux plus engager 6 milliards d'euros par an au soutien de l'Ukraine. » Le 24 décembre 2026, elle a condamné « avec la plus grande fermeté » la frappe de drone russe contre le siège du CICR à Kiev, sans revenir sur l'arrêt de l'aide financière. Dans une émission diffusée par LCP les 19 et 20 décembre 2026, face à l'écrivain Marc Levy, elle assure qu'élue, elle continuerait « à livrer des armes, de l'aide humanitaire et à former leurs soldats » et honorerait les engagements financiers déjà pris, sans en accepter de nouveaux. Le cran −1 est maintenu : elle refuse toute nouvelle aide financière et l'adhésion de l'Ukraine à l'UE.",
       "date": "2026-12-24",
       "sources": [
+        {
+          "titre": "La candidate à la présidence française Marine Le Pen souhaite continuer à fournir des armes à l'Ukraine, mais exclut toute nouvelle aide financière",
+          "url": "https://fr.businessam.be/la-candidate-a-la-presidence-francaise-marine-le-pen-souhaite-continuer-a-fournir-des-armes-a-lukraine-mais-exclut-toute-nouvelle-aide-financiere/",
+          "media": "Business AM",
+          "date": "2026-12-21"
+        },
+        {
+          "titre": "Interpellée par Marc Levy, Marine Le Pen promet de maintenir les livraisons d'armes à l'Ukraine",
+          "url": "https://entrevue.fr/politique/presidentielle-2027/interpellee-par-marc-levy-marine-le-pen-promet-de-maintenir-les-livraisons/",
+          "media": "Entrevue (d'après Le Parisien)",
+          "date": "2026-12-27"
+        },
         {
           "titre": "Présidentielle 2027 : Premier meeting en Guadeloupe pour Teddy Riner, l'Intérieur pronostique un taux de participation record en avril",
           "url": "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes",
