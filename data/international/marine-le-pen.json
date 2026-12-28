@@ -1,14 +1,20 @@
 {
   "id": "marine-le-pen",
-  "derniereMiseAJour": "2026-12-27",
+  "derniereMiseAJour": "2026-12-28",
   "resume": "Marine Le Pen défend une « Europe des nations » sans sortie de l'UE, une baisse de la contribution française au budget européen et une sortie du commandement intégré de l'OTAN au cours du quinquennat. Sur l'Ukraine, elle annonce la fin de l'aide financière française six mois après son élection tout en promettant de poursuivre les livraisons d'armes, l'aide humanitaire et la formation de soldats ukrainiens. En septembre 2026, elle a cosigné avec Jordan Bardella un communiqué dénonçant les pressions russes.",
   "axes": {
     "europe": {
       "position": -1,
       "titre": "Europe des nations, contribution européenne réduite",
-      "resume": "Le plan budgétaire présenté le 6 octobre 2026 prévoit une baisse de la contribution française au budget de l'UE (contribution nette plafonnée à 5 Md€/an selon Euronews). Elle promet de réduire la réglementation européenne au « strict minimum », de « stopper » le Pacte vert et de revoir le mandat de la BCE, et demande de reporter l'accord sur le budget 2028-2034. Selon l'Ifri (octobre 2026), le RN n'entend plus sortir de l'UE mais vise à la « transformer de l'intérieur » et à affirmer la primauté du droit national. Dans Valeurs actuelles (3 décembre 2026), elle annonce que son premier déplacement de présidente serait à Bruxelles, pour reprocher à la Commission européenne de « s'attribuer des compétences que les peuples ont refusé de lui transmettre ».",
-      "date": "2026-12-02",
+      "resume": "Le plan budgétaire présenté le 6 octobre 2026 prévoit une baisse de la contribution française au budget de l'UE (contribution nette plafonnée à 5 Md€/an selon Euronews). Elle promet de réduire la réglementation européenne au « strict minimum », de « stopper » le Pacte vert et de revoir le mandat de la BCE, et demande de reporter l'accord sur le budget 2028-2034. Selon l'Ifri (octobre 2026), le RN n'entend plus sortir de l'UE mais vise à la « transformer de l'intérieur » et à affirmer la primauté du droit national. Dans Valeurs actuelles (3 décembre 2026), elle annonce que son premier déplacement de présidente serait à Bruxelles, pour reprocher à la Commission européenne de « s'attribuer des compétences que les peuples ont refusé de lui transmettre ». Le 28 décembre 2026 sur France Inter, son porte-parole de campagne Gaëtan Dussausaye déclare que Paris fixerait seul sa contribution au budget européen et refuserait de payer d'éventuelles amendes.",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Sur France Inter, Gaëtan Dussausaye dit que le RN refuserait de payer des amendes européennes",
+          "url": "https://www.politiquematin.fr/gaetan-dussausaye-france-inter-budget-europeen-amendes-28-decembre-2026",
+          "media": "Politique Matin",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Moins de fonds pour l'Ukraine et budget de l'UE en baisse : que changerait une victoire de Le Pen ?",
           "url": "https://fr.euronews.com/2026/10/17/moins-de-fonds-pour-lukraine-et-budget-de-lue-en-baisse-que-changerait-une-victoire-de-le-",
@@ -76,9 +82,15 @@
     "trump": {
       "position": 0,
       "titre": "Distance prudente, critique des droits de douane",
-      "resume": "Le 3 avril 2025, elle juge les droits de douane américains « brutaux et au bénéfice des seuls États-Unis » et appelle à un « protectionnisme intelligent » européen ; elle accueille avec prudence le soutien de Donald Trump après sa condamnation (« chasse aux sorcières » selon lui) et critique la brutalité de la suspension de l'aide américaine à l'Ukraine. Aucune critique ni soutien global de Donald Trump n'a été identifié : position classée « partagée » plutôt que « critique » par prudence.",
-      "date": "2025-04-04",
+      "resume": "Le 3 avril 2025, elle juge les droits de douane américains « brutaux et au bénéfice des seuls États-Unis » et appelle à un « protectionnisme intelligent » européen ; elle accueille avec prudence le soutien de Donald Trump après sa condamnation (« chasse aux sorcières » selon lui) et critique la brutalité de la suspension de l'aide américaine à l'Ukraine. Aucune critique ni soutien global de Donald Trump n'a été identifié : position classée « partagée » plutôt que « critique » par prudence. Le 28 décembre 2026, juste avant l'annonce de la frappe sur Cuba, l'eurodéputé et porte-parole du RN Aleksandar Nikolic indique que le parti s'oppose à une intervention américaine sur l'île et rappelle qu'elle s'était opposée à celle menée au Venezuela.",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "\"Défendre la souveraineté territoriale des États\" : le RN s'oppose à une intervention américaine à Cuba",
+          "url": "https://www.tf1info.fr/politique/defendre-la-souverainete-territoriale-des-etats-le-rassemblement-national-s-oppose-a-une-intervention-americaine-a-cuba-2485147.html",
+          "media": "TF1 Info",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Comment Marine Le Pen a-t-elle réagi au soutien de Donald Trump après sa condamnation ?",
           "url": "https://www.europe1.fr/node/671048",

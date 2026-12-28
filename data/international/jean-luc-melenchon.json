@@ -1,6 +1,6 @@
 {
   "id": "jean-luc-melenchon",
-  "derniereMiseAJour": "2026-12-27",
+  "derniereMiseAJour": "2026-12-28",
   "resume": "Jean-Luc Mélenchon veut que la France « prenne la tête du camp de la paix » : sortie de l'OTAN par étapes, confrontation assumée avec les règles européennes sans sortie de l'UE, et recherche d'une issue négociée en Ukraine. Son programme 2027 (« L'Avenir en commun », 6 novembre 2026) ajoute la protection du Groenland et le rejet de l'objectif de 5 % du PIB pour la défense demandé par les États-Unis. Ses propos du 7 novembre 2026 sur la consultation des habitants du Donbass ont été contestés par le gouvernement français et par la diplomatie ukrainienne.",
   "axes": {
     "europe": {
@@ -40,9 +40,21 @@
     "trump": {
       "position": -2,
       "titre": "Trump présenté comme une menace directe",
-      "resume": "Le 16 mars 2025, il déclare : « Celui qui nous menace physiquement, c'est monsieur Trump », en citant les pressions sur le Mexique, le Canada et le Groenland, et revendique la ligne « ni Trump, ni Poutine ». Le programme 2027 ajoute « protéger le Groenland » et « rejeter le tribut » de 5 % du PIB pour la défense ; son introduction décrit l'empire américain comme « un danger pour le monde entier ». Il s'oppose aussi aux concessions territoriales en Ukraine envisagées par Donald Trump et les Européens en décembre 2025. Le 24 décembre 2026, il demande que la France exige la fin des « menaces militaires » et du blocus américains contre Cuba ; le 26 décembre, il accuse « l'Empire criminel de Trump » de préparer une invasion de l'île, ce qu'aucune décision américaine connue ne confirme à cette date.",
-      "date": "2026-12-26",
+      "resume": "Le 16 mars 2025, il déclare : « Celui qui nous menace physiquement, c'est monsieur Trump », en citant les pressions sur le Mexique, le Canada et le Groenland, et revendique la ligne « ni Trump, ni Poutine ». Le programme 2027 ajoute « protéger le Groenland » et « rejeter le tribut » de 5 % du PIB pour la défense ; son introduction décrit l'empire américain comme « un danger pour le monde entier ». Il s'oppose aussi aux concessions territoriales en Ukraine envisagées par Donald Trump et les Européens en décembre 2025. Le 24 décembre 2026, il demande que la France exige la fin des « menaces militaires » et du blocus américains contre Cuba ; le 26 décembre, il accuse « l'Empire criminel de Trump » de préparer une invasion de l'île, ce qu'aucune décision américaine connue ne confirme à cette date. Le 28 décembre, les États-Unis annoncent une frappe contre une installation militaire du port de La Havane ; Manuel Bompard, coordinateur de LFI, demande à la France de « condamner immédiatement cette attaque ».",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
+          "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "Les Etats-Unis mènent une attaque \"de précision\" contre Cuba: Donald Trump promet de nouvelles frappes en cas de riposte",
+          "url": "https://lcp.fr/actualites/les-etats-unis-menent-une-attaque-de-precision-contre-cuba-donald-trump-promet-de",
+          "media": "LCP",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Cuba : Mélenchon dénonce « l'Empire criminel de Trump »",
           "url": "https://entrevue.fr/politique/cuba-melenchon-denonce-lempire-criminel-de-trump/",

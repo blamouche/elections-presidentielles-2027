@@ -1,7 +1,254 @@
 {
-  "miseAJour": "2026-12-27",
-  "periode": "2026-11-01/2026-12-27",
+  "miseAJour": "2026-12-28",
+  "periode": "2026-11-01/2026-12-28",
   "items": [
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "raphael-glucksmann",
+        "dominique-de-villepin",
+        "nathalie-arthaud",
+        "olivier-becht",
+        "jean-luc-melenchon",
+        "fabien-roussel"
+      ],
+      "categorie": "international",
+      "titre": "Frappe américaine sur La Havane : Glucksmann, Villepin, Arthaud et Becht la critiquent ; LFI et le PCF demandent à la France de la condamner",
+      "sources": [
+        {
+          "titre": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
+          "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "Les Etats-Unis mènent une attaque \"de précision\" contre Cuba: Donald Trump promet de nouvelles frappes en cas de riposte",
+          "url": "https://lcp.fr/actualites/les-etats-unis-menent-une-attaque-de-precision-contre-cuba-donald-trump-promet-de",
+          "media": "LCP",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Cuba : le RN s'oppose à une intervention américaine, déclare son porte-parole Aleksandar Nikolic, juste avant l'annonce de la frappe",
+      "sources": [
+        {
+          "titre": "\"Défendre la souveraineté territoriale des États\" : le RN s'oppose à une intervention américaine à Cuba",
+          "url": "https://www.tf1info.fr/politique/defendre-la-souverainete-territoriale-des-etats-le-rassemblement-national-s-oppose-a-une-intervention-americaine-a-cuba-2485147.html",
+          "media": "TF1 Info",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "David Lisnard veut rétablir le septennat, renouvelable une fois, et gouverner « largement par ordonnances » dès l'été 2027",
+      "sources": [
+        {
+          "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "David Lisnard veut interdire le Syndicat de la magistrature et le port du voile par les petites filles dans l'espace public",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "international",
+      "titre": "Europe : David Lisnard demanderait une dérogation sur l'asile et l'immigration et n'exclut pas de chercher le départ d'Ursula von der Leyen",
+      "sources": [
+        {
+          "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Budget européen : le RN refuserait de payer d'éventuelles amendes, selon Gaëtan Dussausaye, porte-parole de campagne de Marine Le Pen",
+      "sources": [
+        {
+          "titre": "Sur France Inter, Gaëtan Dussausaye dit que le RN refuserait de payer des amendes européennes",
+          "url": "https://www.politiquematin.fr/gaetan-dussausaye-france-inter-budget-europeen-amendes-28-decembre-2026",
+          "media": "Politique Matin",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "categorie": "candidature",
+      "titre": "Prisca Thevenot refuse que les sondages décident d'un retrait de Gabriel Attal et décrit Édouard Philippe comme « un partenaire politique »",
+      "sources": [
+        {
+          "titre": "Sur franceinfo, Prisca Thevenot refuse que les sondages décident du retrait de Gabriel Attal",
+          "url": "https://www.politiquematin.fr/prisca-thevenot-franceinfo-gabriel-attal-sondages-28-decembre-2026",
+          "media": "Politique Matin",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Retraites : David Lisnard défend une « dernière réforme » à 65 ans et 43,5 années de cotisation avant un âge de départ au choix",
+      "sources": [
+        {
+          "titre": "43 ans et demi de cotisation, départ à 65 ans : la «dernière réforme» des retraites que prévoit David Lisnard",
+          "url": "https://www.capital.fr/votre-retraite/43-ans-et-demi-de-cotisation-depart-a-65-ans-la-derniere-reforme-des-retraites-que-prevoit-david-lisnard-1532918",
+          "media": "Capital",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Audiovisuel public : David Lisnard veut aussi moins de stations à Radio France ; un député RN lui reproche d'avoir renoncé à privatiser",
+      "sources": [
+        {
+          "titre": "«Nos impôts n'ont pas vocation à financer de la propagande» : David Lisnard vise aussi Radio France",
+          "url": "https://www.capital.fr/economie-politique/nos-impots-nont-pas-vocation-a-financer-de-la-propagande-david-lisnard-vise-aussi-radio-france-1532916",
+          "media": "Capital",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "École : David Lisnard prévoit un tirage au sort partiel dans les établissements trop demandés, une fois la carte scolaire supprimée en ville",
+      "sources": [
+        {
+          "titre": "Carte scolaire supprimée en ville, tirage au sort pour les écoles trop demandées : ce que prévoit David Lisnard",
+          "url": "https://www.capital.fr/economie-politique/carte-scolaire-supprimee-en-ville-tirage-au-sort-pour-les-ecoles-trop-demandees-ce-que-prevoit-david-lisnard-1532911",
+          "media": "Capital",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "international",
+      "titre": "Raphaël Glucksmann met en garde contre des candidats qui « soumettront » la France à Poutine, allusion à Le Pen et Mélenchon",
+      "sources": [
+        {
+          "titre": "Présidentielle: Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Vladimir Poutine",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-vladimir-poutine_AD-202612270263.html",
+          "media": "BFMTV",
+          "date": "2026-12-27"
+        },
+        {
+          "titre": "« La menace qui pèse sur l'Europe »… Glucksmann et les Écologistes mettent en garde contre la Russie",
+          "url": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie",
+          "media": "20 Minutes",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "international",
+      "titre": "Les Écologistes défendent une autonomie européenne « au sein de l'OTAN », alors que leur accord avec LFI prévoit une sortie graduelle",
+      "sources": [
+        {
+          "titre": "Présidentielle: Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Vladimir Poutine",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-vladimir-poutine_AD-202612270263.html",
+          "media": "BFMTV",
+          "date": "2026-12-27"
+        },
+        {
+          "titre": "Les Écologistes défendent une Europe forte dans l'OTAN après avoir signé avec LFI un accord pour en sortir",
+          "url": "https://entrevue.fr/politique/les-ecologistes-defendent-une-europe-forte-dans-lotan-apres-avoir-signe/",
+          "media": "Entrevue",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "ralliement",
+      "titre": "Le centre divisé sur David Lisnard : Hervé Morin appelle à le rejoindre, François Bayrou y voit le cheval de Troie d'une union des droites",
+      "sources": [
+        {
+          "titre": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/francois-bayrou-herve-morin-bruno-le-maire-david-lisnard-provoque-la-zizanie-au-centre-20261227",
+          "media": "Le Figaro",
+          "date": "2026-12-27"
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "candidats": [
@@ -65,6 +312,22 @@
           "titre": "École, santé, logement : Édouard Philippe préparerait un recentrage pour janvier",
           "url": "https://entrevue.fr/politique/presidentielle-2027/ecole-sante-logement-edouard-philippe-preparerait-un-recentrage-pour-janvier/",
           "media": "Entrevue (d'après Le Monde)",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "programme",
+      "titre": "Vie chère : Teddy Riner propose de plafonner en outre-mer le prix de dix produits choisis par les associations de consommateurs",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : en Guadeloupe, Teddy Riner promet un plan pour l'eau et des prix plafonnés sur dix produits essentiels",
+          "url": "https://www.rci.fm/deuxiles/infos/Politique/Presidentielle-2027-en-Guadeloupe-Teddy-Riner-promet-un-plan-pour-leau-et-des-prix",
+          "media": "RCI",
           "date": "2026-12-27"
         }
       ]
@@ -452,6 +715,30 @@
           "url": "https://www.capital.fr/economie-politique/il-n-y-aura-pas-d-impot-sur-la-fortune-david-lisnard-ecarte-un-impot-moral-mais-qui-coute-plus-cher-1532890",
           "media": "Capital",
           "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "marine-le-pen",
+        "eric-zemmour",
+        "gabriel-attal",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "david-lisnard",
+        "dominique-de-villepin",
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "Déficit public : LCP compare les candidats ; Le Pen vise moins de 3 % en 2030, Retailleau et Villepin en 2031",
+      "sources": [
+        {
+          "titre": "Faut-il baisser d'urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle",
+          "url": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+          "media": "LCP",
+          "date": "2026-12-24"
         }
       ]
     },

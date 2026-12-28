@@ -1,6 +1,6 @@
 {
   "id": "marine-tondelier",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-28",
   "resume": "Marine Tondelier et Les Écologistes défendent une Europe fédérale, une défense européenne capable d'agir sans les États-Unis dans le cadre d'un pilier européen de l'OTAN, un soutien militaire accru à l'Ukraine et l'affectation des avoirs russes gelés. Le programme publié en juillet 2026 prévoit aussi un embargo sur les armes et des sanctions élargies visant le gouvernement israélien. Le maintien de sa candidature doit être tranché par un vote des adhérents du 10 au 13 décembre 2026.",
   "axes": {
     "europe": {
@@ -26,9 +26,21 @@
     "otan": {
       "position": 1,
       "titre": "Pilier européen de l'OTAN, autonomie stratégique",
-      "resume": "Le programme (juillet 2026) propose un commandement militaire intégré européen sous la tutelle du Conseil de l'UE et de « tenir compte du pilier européen de l'OTAN, qui puisse opérer sans le concours des États-Unis », tout en soutenant la mobilité militaire « dans les cadres UE et OTAN » et en envisageant l'extension de la garantie nucléaire française à d'autres pays européens.",
-      "date": "2026-07",
+      "resume": "Le programme (juillet 2026) propose un commandement militaire intégré européen sous la tutelle du Conseil de l'UE et de « tenir compte du pilier européen de l'OTAN, qui puisse opérer sans le concours des États-Unis », tout en soutenant la mobilité militaire « dans les cadres UE et OTAN » et en envisageant l'extension de la garantie nucléaire française à d'autres pays européens. L'accord conclu avec La France insoumise le 30 novembre 2026 prévoit pourtant une « sortie graduelle » de l'OTAN, en commençant par le commandement intégré. Le 27 décembre, Les Écologistes plaident pour « une autonomie européenne réelle au sein de l'OTAN ».",
+      "date": "2026-12-27",
       "sources": [
+        {
+          "titre": "Présidentielle: Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Vladimir Poutine",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-vladimir-poutine_AD-202612270263.html",
+          "media": "BFMTV",
+          "date": "2026-12-27"
+        },
+        {
+          "titre": "Les Écologistes défendent une Europe forte dans l'OTAN après avoir signé avec LFI un accord pour en sortir",
+          "url": "https://entrevue.fr/politique/les-ecologistes-defendent-une-europe-forte-dans-lotan-apres-avoir-signe/",
+          "media": "Entrevue",
+          "date": "2026-12-27"
+        },
         {
           "titre": "Pour une prospérité écologique — le nouveau programme des Écologistes",
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
@@ -60,9 +72,15 @@
     "russie": {
       "position": 2,
       "titre": "Avoirs gelés mobilisés, embargo énergétique",
-      "resume": "Le programme (juillet 2026) prévoit de consacrer « les 140 milliards d'avoirs gelés russes » aux réparations de guerre, d'arrêter immédiatement les importations de gaz, d'uranium et d'engrais russes et biélorusses, de sanctionner les entreprises qui contournent les sanctions et de faire exécuter les mandats d'arrêt de la CPI contre Vladimir Poutine. Le 14 mars 2025, elle qualifiait de « patriotes de pacotille » les opposants au gel des avoirs russes.",
-      "date": "2026-07",
+      "resume": "Le programme (juillet 2026) prévoit de consacrer « les 140 milliards d'avoirs gelés russes » aux réparations de guerre, d'arrêter immédiatement les importations de gaz, d'uranium et d'engrais russes et biélorusses, de sanctionner les entreprises qui contournent les sanctions et de faire exécuter les mandats d'arrêt de la CPI contre Vladimir Poutine. Le 14 mars 2025, elle qualifiait de « patriotes de pacotille » les opposants au gel des avoirs russes. Le 27 décembre 2026, après les incidents aériens en Finlande, Les Écologistes appellent l'Europe à « renforcer » son « réarmement » et à retrouver l'initiative diplomatique.",
+      "date": "2026-12-27",
       "sources": [
+        {
+          "titre": "« La menace qui pèse sur l'Europe »… Glucksmann et les Écologistes mettent en garde contre la Russie",
+          "url": "https://www.20minutes.fr/politique/4272213-20261227-menace-pese-europe-glucksmann-ecologistes-mettent-garde-contre-russie",
+          "media": "20 Minutes",
+          "date": "2026-12-27"
+        },
         {
           "titre": "Pour une prospérité écologique — le nouveau programme des Écologistes",
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",

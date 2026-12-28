@@ -1,6 +1,6 @@
 {
   "id": "nathalie-arthaud",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-28",
   "resume": "Nathalie Arthaud aborde la politique étrangère sous l'angle de la lutte des classes : les guerres (Ukraine, Gaza, Iran) sont présentées comme le produit des rivalités entre puissances capitalistes, et elle renvoie dos à dos les États-Unis, l'OTAN et la Russie de Poutine. Elle s'oppose à la hausse des dépenses militaires, au protectionnisme et au souverainisme, et oppose à « l'Europe capitaliste » la perspective des « États-Unis socialistes d'Europe ».",
   "axes": {
     "europe": {
@@ -52,9 +52,15 @@
     "trump": {
       "position": -2,
       "titre": "Opposition à Trump et à l'impérialisme américain",
-      "resume": "Sa brochure de campagne (juin 2026) qualifie Donald Trump de « milliardaire mégalomane installé à la Maison-Blanche » et estime que son échec en Iran est un échec « dont on ne peut que se réjouir ». Elle présente la guerre contre l'Iran, la pression sur Cuba et la menace d'annexer le Groenland comme l'expression de la volonté des États-Unis de contrôler des territoires pour leurs capitalistes.",
-      "date": "2026-06-26",
+      "resume": "Sa brochure de campagne (juin 2026) qualifie Donald Trump de « milliardaire mégalomane installé à la Maison-Blanche » et estime que son échec en Iran est un échec « dont on ne peut que se réjouir ». Elle présente la guerre contre l'Iran, la pression sur Cuba et la menace d'annexer le Groenland comme l'expression de la volonté des États-Unis de contrôler des territoires pour leurs capitalistes. Le 28 décembre 2026, elle dénonce la frappe américaine sur Cuba : « Après avoir affamé la population, l'impérialisme est prêt à la bombarder. »",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
+          "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Nathalie Arthaud – Présidentielle 2027 (brochure ; supplément à Lutte ouvrière n° 3021 du 26 juin 2026)",
           "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure_caravane_2026-01_-_couleur.pdf",

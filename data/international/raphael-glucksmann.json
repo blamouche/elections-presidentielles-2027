@@ -1,6 +1,6 @@
 {
   "id": "raphael-glucksmann",
-  "derniereMiseAJour": "2026-12-26",
+  "derniereMiseAJour": "2026-12-28",
   "resume": "Raphaël Glucksmann défend une Europe fédérale et puissante, dotée d'une défense commune financée par l'emprunt, et une ligne de fermeté envers la Russie et la Chine. Il s'oppose à Donald Trump tout en restant attaché à l'alliance avec les États-Unis, selon l'analyse de l'IRIS (juillet 2026).",
   "axes": {
     "europe": {
@@ -46,9 +46,15 @@
     "trump": {
       "position": -2,
       "titre": "Opposition frontale à Donald Trump",
-      "resume": "Le 16 mars 2025, lors d'une convention de Place publique, il a demandé aux Américains « ayant choisi de passer du côté des tyrans » de rendre la statue de la Liberté, en critiquant le revirement de Washington sur l'Ukraine ; la porte-parole de la Maison-Blanche lui a répondu publiquement. L'IRIS (2026) note son opposition à Trump. Le 18 décembre 2026, il parle de « roi fou » à Washington et y voit l'occasion de mettre fin à la dépendance de sécurité européenne.",
-      "date": "2026-12-18",
+      "resume": "Le 16 mars 2025, lors d'une convention de Place publique, il a demandé aux Américains « ayant choisi de passer du côté des tyrans » de rendre la statue de la Liberté, en critiquant le revirement de Washington sur l'Ukraine ; la porte-parole de la Maison-Blanche lui a répondu publiquement. L'IRIS (2026) note son opposition à Trump. Le 18 décembre 2026, il parle de « roi fou » à Washington et y voit l'occasion de mettre fin à la dépendance de sécurité européenne. Le 28 décembre 2026, il juge « inacceptable » la frappe américaine sur La Havane, « fondée sur aucune menace imminente, ni aucune forme de légalité », tout en qualifiant la dictature castriste de « détestable ».",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
+          "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Les États-Unis devraient rendre la statue de la Liberté à la France, selon un eurodéputé",
           "url": "https://fr.euronews.com/2025/03/17/les-etats-unis-devraient-rendre-la-statue-de-la-liberte-a-la-france-selon-un-eurodepute",
@@ -78,9 +84,15 @@
     "russie": {
       "position": 2,
       "titre": "Fermeté et saisie des avoirs russes gelés",
-      "resume": "En 2024, il présente la guerre de Poutine comme visant « l'Europe elle-même », critique le veto hongrois sur les sanctions et dénonce le refus de saisir les « 206 milliards d'avoirs publics russes gelés ». L'IRIS (2026) résume sa ligne comme une fermeté face à la Russie. Le 18 décembre 2026, il redemande la saisie des 210 milliards d'euros d'avoirs publics russes gelés. Le 25 décembre 2026, après la destruction en Finlande d'un engin identifié comme un probable missile russe, il appelle à être « intraitables » et redemande la saisie de ces avoirs.",
-      "date": "2026-12-25",
+      "resume": "En 2024, il présente la guerre de Poutine comme visant « l'Europe elle-même », critique le veto hongrois sur les sanctions et dénonce le refus de saisir les « 206 milliards d'avoirs publics russes gelés ». L'IRIS (2026) résume sa ligne comme une fermeté face à la Russie. Le 18 décembre 2026, il redemande la saisie des 210 milliards d'euros d'avoirs publics russes gelés. Le 25 décembre 2026, après la destruction en Finlande d'un engin identifié comme un probable missile russe, il appelle à être « intraitables » et redemande la saisie de ces avoirs. Le 27 décembre, il estime que la France « ne peut pas se donner à des candidats qui la soumettront à Poutine », allusion à Marine Le Pen et Jean-Luc Mélenchon selon BFMTV.",
+      "date": "2026-12-27",
       "sources": [
+        {
+          "titre": "Présidentielle: Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Vladimir Poutine",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-vladimir-poutine_AD-202612270263.html",
+          "media": "BFMTV",
+          "date": "2026-12-27"
+        },
         {
           "titre": "Missile russe abattu en Finlande : Raphaël Glucksmann réclame une réponse européenne plus ferme face à Moscou",
           "url": "https://entrevue.fr/guerres-et-conflits/missile-russe-abattu-en-finlande-raphael-glucksmann-reclame-une-reponse/",

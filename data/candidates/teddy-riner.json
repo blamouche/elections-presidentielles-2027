@@ -699,11 +699,20 @@
         "id": "outre-mer-vie-chere",
         "theme": "territoires-services-publics",
         "type": "proposition",
-        "titre": "Soutien à la lutte contre la vie chère en outre-mer",
-        "description": "En 2024, il a soutenu le mouvement contre la vie chère dans les Antilles, demandant pourquoi les prix sont plus élevés pour les Ultramarins. Il n'a pas présenté de mesure précise sur ce sujet depuis sa déclaration de candidature.",
-        "chiffres": [],
-        "date": "2024",
+        "titre": "Vie chère en outre-mer : plafonner le prix de dix produits essentiels",
+        "description": "Le 26 décembre 2026, en meeting en Guadeloupe, il propose que les associations de consommateurs choisissent dix produits essentiels, dont le préfet négocierait le prix avec les enseignes « sans dépasser un prix fixe » (lait, riz, pâtes, œufs). En 2024, il avait soutenu le mouvement contre la vie chère dans les Antilles.",
+        "chiffres": [
+          "Dix produits essentiels",
+          "Exemples cités : pack d'eau à 10 €, 16 yaourts à 9,85 € (selon le candidat)"
+        ],
+        "date": "2026-12-26",
         "sources": [
+          {
+            "titre": "Présidentielle 2027 : en Guadeloupe, Teddy Riner promet un plan pour l'eau et des prix plafonnés sur dix produits essentiels",
+            "url": "https://www.rci.fm/deuxiles/infos/Politique/Presidentielle-2027-en-Guadeloupe-Teddy-Riner-promet-un-plan-pour-leau-et-des-prix",
+            "media": "RCI",
+            "date": "2026-12-27"
+          },
           {
             "titre": "Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
             "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
@@ -713,13 +722,19 @@
         ],
         "factCheck": {
           "verdict": "non-verifie",
-          "analyse": "Aucune vérification par un fact-checkeur reconnu n'a été trouvée au 13/11/2026. Prise de position de principe sans proposition chiffrée.",
+          "analyse": "Les prix cités par le candidat n'ont pas été vérifiés. Un dispositif voisin existe déjà : le Bouclier qualité prix, négocié chaque année entre l'État, la distribution et les consommateurs, plafonne en 2026 à 308 € un panier de 106 produits en Guadeloupe. Il fixe un prix global, alors que la proposition viserait un prix par produit ; le candidat ne précise ni les niveaux de prix ni l'articulation avec ce bouclier.",
           "sources": [
             {
-              "titre": "Retraites, salaires, sécurité : que propose Teddy Riner pour la présidentielle ?",
-              "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
-              "media": "LCP",
-              "date": "2026-11-10"
+              "titre": "Bouclier Qualité Prix : le panier signé à 308 euros pour 106 produits en Guadeloupe",
+              "url": "https://rci.fm/node/5556367",
+              "media": "RCI",
+              "date": "2026-07-29"
+            },
+            {
+              "titre": "Présidentielle 2027 : en Guadeloupe, Teddy Riner promet un plan pour l'eau et des prix plafonnés sur dix produits essentiels",
+              "url": "https://www.rci.fm/deuxiles/infos/Politique/Presidentielle-2027-en-Guadeloupe-Teddy-Riner-promet-un-plan-pour-leau-et-des-prix",
+              "media": "RCI",
+              "date": "2026-12-27"
             }
           ]
         }
@@ -811,5 +826,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-27"
+  "derniereMiseAJour": "2026-12-28"
 }

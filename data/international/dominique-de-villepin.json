@@ -1,6 +1,6 @@
 {
   "id": "dominique-de-villepin",
-  "derniereMiseAJour": "2026-11-21",
+  "derniereMiseAJour": "2026-12-28",
   "resume": "Dominique de Villepin défend une « Europe souveraine », fédération d'États-nations dotée d'une défense commune « viable sans l'OTAN », et une diplomatie de désescalade fondée sur le droit international. Il critique la politique de Donald Trump et appelle depuis 2025 à isoler économiquement et stratégiquement Israël en raison de la guerre à Gaza.",
   "axes": {
     "europe": {
@@ -34,9 +34,15 @@
     "trump": {
       "position": -1,
       "titre": "Critique de Trump et de la guerre en Iran",
-      "resume": "En mars 2026, il impute à Donald Trump un « chaos mondial » lié à la guerre contre l'Iran, dénonce le chantage exercé sur les alliés et appelle l'Europe à contester Washington, « en commençant par nos mots ». En 2018 déjà, il estimait que Trump « préfère les autocrates ». Entre −1 et −2, nous retenons le cran le plus prudent.",
-      "date": "2026-03-13",
+      "resume": "En mars 2026, il impute à Donald Trump un « chaos mondial » lié à la guerre contre l'Iran, dénonce le chantage exercé sur les alliés et appelle l'Europe à contester Washington, « en commençant par nos mots ». En 2018 déjà, il estimait que Trump « préfère les autocrates ». Entre −1 et −2, nous retenons le cran le plus prudent. Le 28 décembre 2026, il qualifie la frappe américaine sur Cuba d'« agression d'un pays souverain », sans légalité, légitimité ni utilité, et demande à la France et à ses alliés de proposer des « sanctions proportionnées ».",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
+          "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Le moment européen : manifeste pour une Europe souveraine",
           "url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",

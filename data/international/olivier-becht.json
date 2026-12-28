@@ -1,6 +1,6 @@
 {
   "id": "olivier-becht",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-28",
   "resume": "Ancien ministre délégué au Commerce extérieur (2022-2024), Olivier Becht défend un « noyau dur » de six à huit États européens capables de « peser face aux États-Unis et à la Chine ». Député, il a voté en mars 2024 pour l'accord de sécurité franco-ukrainien. Ses positions publiques sur la plupart des autres dossiers internationaux restent peu détaillées à la date de mise à jour.",
   "axes": {
     "europe": {
@@ -25,11 +25,18 @@
       "sources": []
     },
     "trump": {
-      "position": null,
-      "titre": "Pas de position publique identifiée",
-      "resume": "Interrogé le 11 octobre 2026 sur Sud Radio sur les tensions avec Donald Trump, il ne le cite pas et répond qu'il faut faire en sorte que « la voix de la France compte dans le monde ».",
-      "date": "",
-      "sources": []
+      "position": -1,
+      "titre": "Critique de la frappe américaine sur Cuba",
+      "resume": "Interrogé le 11 octobre 2026 sur Sud Radio sur les tensions avec Donald Trump, il ne le cite pas et répond qu'il faut faire en sorte que « la voix de la France compte dans le monde ». Le 28 décembre 2026, il écrit que l'attaque américaine sur Cuba décidée par Donald Trump « fait glisser le monde vers un risque d'embrasement généralisé ». Cran −1 retenu sur cette seule déclaration.",
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "titre": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
+          "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        }
+      ]
     },
     "russie": {
       "position": null,

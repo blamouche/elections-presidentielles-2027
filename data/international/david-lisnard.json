@@ -1,14 +1,20 @@
 {
   "id": "david-lisnard",
-  "derniereMiseAJour": "2026-12-19",
-  "resume": "David Lisnard (Nouvelle Énergie) propose de renégocier la répartition des compétences dans l'UE par un « traité de démocratisation » et de recourir au référendum lorsque des règles supranationales empêchent la France d'exercer sa souveraineté. Il se dit attaché à une relation transatlantique forte tout en jugeant inacceptables les visées américaines sur le Groenland, et décrit la Russie comme une menace pour la démocratie. Peu de prises de position récentes ont été identifiées sur l'Ukraine, la Chine et le Proche-Orient. En décembre 2026, il a défendu un soutien « intransigeant » à l'Ukraine et critiqué la reconnaissance de l'État de Palestine, sans vouloir revenir dessus.",
+  "derniereMiseAJour": "2026-12-28",
+  "resume": "David Lisnard (Nouvelle Énergie) propose de renégocier la répartition des compétences dans l'UE par un « traité de démocratisation » et de recourir au référendum lorsque des règles supranationales empêchent la France d'exercer sa souveraineté. Il se dit attaché à une relation transatlantique forte tout en jugeant inacceptables les visées américaines sur le Groenland, et décrit la Russie comme une menace pour la démocratie. Peu de prises de position récentes ont été identifiées sur l'Ukraine et le Proche-Orient. En décembre 2026, il a défendu un soutien « intransigeant » à l'Ukraine et critiqué la reconnaissance de l'État de Palestine, sans vouloir revenir dessus.",
   "axes": {
     "europe": {
       "position": -1,
       "titre": "Traité de démocratisation, subsidiarité renforcée",
-      "resume": "Son programme prévoit de négocier un « traité de démocratisation de l'Europe » pour revoir la répartition des compétences et renforcer la subsidiarité, un recours au référendum « en cas d'impossibilité pour un État d'exercer sa souveraineté en raison de règles supranationales », la fin des surtranspositions et la maîtrise de la politique migratoire « indépendamment des hautes cours de justice, notamment européennes ». Il ne propose pas de sortie de l'UE.",
-      "date": "2026",
+      "resume": "Son programme prévoit de négocier un « traité de démocratisation de l'Europe » pour revoir la répartition des compétences et renforcer la subsidiarité, un recours au référendum « en cas d'impossibilité pour un État d'exercer sa souveraineté en raison de règles supranationales », la fin des surtranspositions et la maîtrise de la politique migratoire « indépendamment des hautes cours de justice, notamment européennes ». Il ne propose pas de sortie de l'UE. Le 28 décembre 2026 dans Le Grand Continent, il veut demander une dérogation sur l'asile et l'immigration, comme le Danemark, ramener la Commission au rang d'« outil » du Conseil européen et n'exclut pas de chercher le départ d'Ursula von der Leyen par une motion de censure.",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Notre programme",
           "url": "https://www.unenouvelleenergie.fr/notre-programme/",
@@ -80,11 +86,18 @@
       ]
     },
     "chine": {
-      "position": null,
-      "titre": "Pas de position publique identifiée",
-      "resume": "Aucune déclaration spécifique de David Lisnard sur la politique vis-à-vis de la Chine n'a été retrouvée ; son programme prévoit la réciprocité des normes dans les accords commerciaux et des clauses de sauvegarde unilatérales, sans viser un pays en particulier.",
-      "date": "2026-11-13",
-      "sources": []
+      "position": 1,
+      "titre": "Réciprocité commerciale et dépendances réduites",
+      "resume": "Le 28 décembre 2026 dans Le Grand Continent, il déclare que « l'Inde et la Chine doivent entendre que la réciprocité sera systématique », notamment sur les normes environnementales, et veut diversifier l'approvisionnement en matériaux critiques et en terres rares pour ne plus dépendre d'un seul fournisseur.",
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "titre": "Comment David Lisnard veut présider la France. Entretien exclusif",
+          "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+          "media": "Le Grand Continent",
+          "date": "2026-12-28"
+        }
+      ]
     },
     "proche-orient": {
       "position": 0,
