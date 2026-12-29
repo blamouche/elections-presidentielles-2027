@@ -879,7 +879,7 @@
         "theme": "retraites",
         "type": "proposition",
         "titre": "Supprimer l'âge légal de départ au profit de la durée de cotisation, avec une part de capitalisation",
-        "description": "Supprimer l'âge légal de départ à la retraite et faire de la durée de cotisation le critère principal, avec décote et surcote ; ajouter un pilier de capitalisation dont l'épargne finance l'innovation, avec un plan d'épargne retraite de 1 000 € ouvert par l'État à la naissance de chaque enfant et le fléchage de la moitié de l'intéressement vers l'épargne retraite. La durée de cotisation cible n'est pas précisée. Le site de campagne résume la position ainsi : « Les petites pensions protégées, et l'âge légal remplacé par la durée de cotisation » ; au 13 novembre 2026, aucune fiche mesure détaillée sur ce point n'y figure, la fiche consacrée à l'équilibre de la Sécurité sociale évoquant seulement une « nouvelle réforme des retraites ».",
+        "description": "Supprimer l'âge légal de départ à la retraite et faire de la durée de cotisation le critère principal, avec décote et surcote ; ajouter un pilier de capitalisation dont l'épargne finance l'innovation, avec un plan d'épargne retraite de 1 000 € ouvert par l'État à la naissance de chaque enfant et le fléchage de la moitié de l'intéressement vers l'épargne retraite. La durée de cotisation cible n'est pas précisée. Le site de campagne résume la position ainsi : « Les petites pensions protégées, et l'âge légal remplacé par la durée de cotisation » ; au 13 novembre 2026, aucune fiche mesure détaillée sur ce point n'y figure, la fiche consacrée à l'équilibre de la Sécurité sociale évoquant seulement une « nouvelle réforme des retraites ». Ce fléchage, qui vaut aussi pour la participation, serait obligatoire ; l'autre moitié resterait immédiatement disponible pour le salarié.",
         "chiffres": [
           "Âge légal : supprimé",
           "PER de 1 000 € ouvert par l'État à chaque naissance",
@@ -887,6 +887,12 @@
         ],
         "date": "2026-06-18",
         "sources": [
+          {
+            "titre": "Intéressement, participation : Gabriel Attal veut vous obliger à en placer la moitié pour votre retraite",
+            "url": "https://www.capital.fr/votre-retraite/interessement-participation-gabriel-attal-veut-vous-obliger-a-en-placer-la-moitie-pour-votre-retraite-1532936",
+            "media": "Capital",
+            "date": "2026-12-28"
+          },
           {
             "titre": "Nos mesures pour les retraités",
             "url": "https://attalpresident.fr/programme/publics/retraites",
@@ -920,8 +926,14 @@
         ],
         "factCheck": {
           "verdict": "non-verifie",
-          "analyse": "Faute de paramètres publiés (durée de cotisation requise, barème de décote et surcote), l'effet financier ne peut être évalué et aucun chiffrage indépendant n'a été trouvé. Édouard Philippe conteste la soutenabilité d'un système par répartition sans âge légal, mais il s'agit d'une critique politique et non d'une vérification. Le contexte invoqué est exact : l'âge légal est actuellement de 62 ans et 9 mois depuis la suspension de la réforme de 2023. La position (remplacement de l'âge légal par la durée de cotisation) est confirmée par le site de campagne, mais sans paramètres chiffrés.",
+          "analyse": "Faute de paramètres publiés (durée de cotisation requise, barème de décote et surcote), l'effet financier ne peut être évalué et aucun chiffrage indépendant n'a été trouvé. Édouard Philippe conteste la soutenabilité d'un système par répartition sans âge légal, mais il s'agit d'une critique politique et non d'une vérification. Le contexte invoqué est exact : l'âge légal est actuellement de 62 ans et 9 mois depuis la suspension de la réforme de 2023. La position (remplacement de l'âge légal par la durée de cotisation) est confirmée par le site de campagne, mais sans paramètres chiffrés. Sur l'épargne salariale, Capital relève que ni le type de plan, ni les cas de déblocage, ni la fiscalité, ni le calendrier ne sont précisés.",
           "sources": [
+            {
+              "titre": "Intéressement, participation : Gabriel Attal veut vous obliger à en placer la moitié pour votre retraite",
+              "url": "https://www.capital.fr/votre-retraite/interessement-participation-gabriel-attal-veut-vous-obliger-a-en-placer-la-moitie-pour-votre-retraite-1532936",
+              "media": "Capital",
+              "date": "2026-12-28"
+            },
             {
               "titre": "Retraites : Édouard Philippe sort du bois et propose un âge de départ à 65 ans",
               "url": "https://www.publicsenat.fr/actualites/politique/retraites-edouard-philippe-sort-du-bois-et-propose-un-age-de-depart-a-65-ans",
@@ -1551,5 +1563,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-27"
+  "derniereMiseAJour": "2026-12-29"
 }

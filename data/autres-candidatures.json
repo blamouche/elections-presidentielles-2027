@@ -1,5 +1,5 @@
 {
-  "miseAJour": "2026-12-25",
+  "miseAJour": "2026-12-29",
   "declarees": [
     {
       "nom": "Mira Markovic",
@@ -73,8 +73,14 @@
     {
       "nom": "Benoît Mathieu",
       "parti": "Sans parti",
-      "detail": "Ingénieur qui sillonne la France à vélo pour réunir les 500 parrainages. Recensé par Public Sénat, franceinfo (17 novembre 2026) et LCP (14 novembre 2026).",
+      "detail": "Ingénieur qui sillonne la France à vélo pour réunir les 500 parrainages. Recensé par Public Sénat, franceinfo (17 novembre 2026) et LCP (14 novembre 2026). Fin décembre 2026, il a parcouru près de 9 000 km et rencontré près de 300 élus ; il défend la création d'une assemblée constituante (France 3).",
       "sources": [
+        {
+          "titre": "Candidat à l'élection présidentielle, Benoît Mathieu milite à vélo pour la formation d'une assemblée constituante qui réformerait le jeu démocratique",
+          "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/deux-sevres/niort/candidat-a-l-election-presidentielle-benoit-mathieu-milite-a-velo-pour-la-formation-d-une-assemblee-constituante-qui-reformerait-le-jeu-democratique-3472589.html",
+          "media": "France 3 Nouvelle-Aquitaine",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Présidentielle 2027 : le dernier décompte des candidats déjà sur la ligne de départ",
           "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",

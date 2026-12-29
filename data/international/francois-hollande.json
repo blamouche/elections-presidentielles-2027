@@ -1,6 +1,6 @@
 {
   "id": "francois-hollande",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-29",
   "resume": "François Hollande plaide pour une autonomie stratégique européenne portée par un noyau de six à huit États, y compris en matière de défense. Depuis 2025, il juge que l'administration Trump n'est « plus un allié » de l'Europe et appelle à un rapport de force clair face à Vladimir Poutine.",
   "axes": {
     "europe": {
@@ -46,9 +46,15 @@
     "trump": {
       "position": -2,
       "titre": "L'administration Trump « n'est plus notre alliée »",
-      "resume": "En février 2025, il déclare au Monde que, si le peuple américain reste ami, « l'administration Trump, elle, n'est plus notre alliée », l'accusant de « pactiser avec nos adversaires » et de soutenir l'extrême droite européenne. En avril 2026, il estime que les États-Unis ne reviendront pas en Europe « comme avant ».",
-      "date": "2026-09-03",
+      "resume": "En février 2025, il déclare au Monde que, si le peuple américain reste ami, « l'administration Trump, elle, n'est plus notre alliée », l'accusant de « pactiser avec nos adversaires » et de soutenir l'extrême droite européenne. En avril 2026, il estime que les États-Unis ne reviendront pas en Europe « comme avant ». Le 28 décembre 2026, il juge que les frappes américaines sur Cuba n'ont « aucune justification » et doivent être « fermement condamnées par la France ».",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+          "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+          "media": "LCP",
+          "date": "2026-12-28"
+        },
         {
           "titre": "François Hollande : Trump « n'est plus un allié » de l'Europe",
           "url": "https://lanouvelletribune.info/2025/02/francois-hollande-trump-nest-plus-un-allie-de-leurope/",

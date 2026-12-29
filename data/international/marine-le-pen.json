@@ -1,6 +1,6 @@
 {
   "id": "marine-le-pen",
-  "derniereMiseAJour": "2026-12-28",
+  "derniereMiseAJour": "2026-12-29",
   "resume": "Marine Le Pen défend une « Europe des nations » sans sortie de l'UE, une baisse de la contribution française au budget européen et une sortie du commandement intégré de l'OTAN au cours du quinquennat. Sur l'Ukraine, elle annonce la fin de l'aide financière française six mois après son élection tout en promettant de poursuivre les livraisons d'armes, l'aide humanitaire et la formation de soldats ukrainiens. En septembre 2026, elle a cosigné avec Jordan Bardella un communiqué dénonçant les pressions russes.",
   "axes": {
     "europe": {
@@ -80,11 +80,23 @@
       ]
     },
     "trump": {
-      "position": 0,
-      "titre": "Distance prudente, critique des droits de douane",
-      "resume": "Le 3 avril 2025, elle juge les droits de douane américains « brutaux et au bénéfice des seuls États-Unis » et appelle à un « protectionnisme intelligent » européen ; elle accueille avec prudence le soutien de Donald Trump après sa condamnation (« chasse aux sorcières » selon lui) et critique la brutalité de la suspension de l'aide américaine à l'Ukraine. Aucune critique ni soutien global de Donald Trump n'a été identifié : position classée « partagée » plutôt que « critique » par prudence. Le 28 décembre 2026, juste avant l'annonce de la frappe sur Cuba, l'eurodéputé et porte-parole du RN Aleksandar Nikolic indique que le parti s'oppose à une intervention américaine sur l'île et rappelle qu'elle s'était opposée à celle menée au Venezuela.",
+      "position": -1,
+      "titre": "Droits de douane et Cuba : critique de Washington",
+      "resume": "Le 3 avril 2025, elle juge les droits de douane américains « brutaux et au bénéfice des seuls États-Unis » et appelle à un « protectionnisme intelligent » européen ; elle accueille avec prudence le soutien de Donald Trump après sa condamnation (« chasse aux sorcières » selon lui) et critique la brutalité de la suspension de l'aide américaine à l'Ukraine. Le 28 décembre 2026, juste avant l'annonce de la frappe sur Cuba, l'eurodéputé et porte-parole du RN Aleksandar Nikolic indique que le parti s'oppose à une intervention américaine sur l'île et rappelle qu'elle s'était opposée à celle menée au Venezuela. Dans un communiqué du même jour, elle dénonce une « agression caractérisée », demande à la France de « condamner les frappes américaines » et ajoute que cela « n'absout en rien la dictature communiste ». Cette condamnation fait passer le classement de 0 à −1.",
       "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "\"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle",
+          "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+          "media": "franceinfo",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "L'attaque de Trump sur Cuba dénoncée par Macron et tous les candidats à la présidentielle",
+          "url": "https://www.huffingtonpost.fr/politique/article/l-attaque-de-trump-sur-cuba-denoncee-par-macron-et-tous-les-candidats-a-la-presidentielle_379799.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-28"
+        },
         {
           "titre": "\"Défendre la souveraineté territoriale des États\" : le RN s'oppose à une intervention américaine à Cuba",
           "url": "https://www.tf1info.fr/politique/defendre-la-souverainete-territoriale-des-etats-le-rassemblement-national-s-oppose-a-une-intervention-americaine-a-cuba-2485147.html",
@@ -146,9 +158,15 @@
     "ukraine": {
       "position": -1,
       "titre": "Fin de l'aide financière, armes et formation maintenues",
-      "resume": "Le 16 septembre 2026 sur LCI, elle déclare : « On peut continuer à former leurs soldats [...] Mais financièrement, nous ne pouvons plus », jugeant que ce n'est « pas un acte d'hostilité à l'égard de l'Ukraine ». Le 14 octobre 2026 (VRT), elle précise que l'aide serait maintenue six mois puis cesserait. Le RN a refusé en 2026 le prêt européen de 90 Md€ à l'Ukraine et s'oppose à son adhésion à l'UE. Début décembre 2026, elle justifie cet arrêt par l'état des finances publiques : « Je ne peux plus engager 6 milliards d'euros par an au soutien de l'Ukraine. » Le 24 décembre 2026, elle a condamné « avec la plus grande fermeté » la frappe de drone russe contre le siège du CICR à Kiev, sans revenir sur l'arrêt de l'aide financière. Dans une émission diffusée par LCP les 19 et 20 décembre 2026, face à l'écrivain Marc Levy, elle assure qu'élue, elle continuerait « à livrer des armes, de l'aide humanitaire et à former leurs soldats » et honorerait les engagements financiers déjà pris, sans en accepter de nouveaux. Le cran −1 est maintenu : elle refuse toute nouvelle aide financière et l'adhésion de l'Ukraine à l'UE.",
-      "date": "2026-12-24",
+      "resume": "Le 16 septembre 2026 sur LCI, elle déclare : « On peut continuer à former leurs soldats [...] Mais financièrement, nous ne pouvons plus », jugeant que ce n'est « pas un acte d'hostilité à l'égard de l'Ukraine ». Le 14 octobre 2026 (VRT), elle précise que l'aide serait maintenue six mois puis cesserait. Le RN a refusé en 2026 le prêt européen de 90 Md€ à l'Ukraine et s'oppose à son adhésion à l'UE. Début décembre 2026, elle justifie cet arrêt par l'état des finances publiques : « Je ne peux plus engager 6 milliards d'euros par an au soutien de l'Ukraine. » Le 24 décembre 2026, elle a condamné « avec la plus grande fermeté » la frappe de drone russe contre le siège du CICR à Kiev, sans revenir sur l'arrêt de l'aide financière. Dans une émission diffusée par LCP les 19 et 20 décembre 2026, face à l'écrivain Marc Levy, elle assure qu'élue, elle continuerait « à livrer des armes, de l'aide humanitaire et à former leurs soldats » et honorerait les engagements financiers déjà pris, sans en accepter de nouveaux. Le cran −1 est maintenu : elle refuse toute nouvelle aide financière et l'adhésion de l'Ukraine à l'UE. Le 28 décembre 2026, son porte-parole de campagne Gaëtan Dussausaye confirme que la France n'apporterait plus de soutien financier, sans revenir sur les engagements déjà pris, dont le prêt européen de 90 Md€.",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html",
+          "media": "franceinfo",
+          "date": "2026-12-28"
+        },
         {
           "titre": "La candidate à la présidence française Marine Le Pen souhaite continuer à fournir des armes à l'Ukraine, mais exclut toute nouvelle aide financière",
           "url": "https://fr.businessam.be/la-candidate-a-la-presidence-francaise-marine-le-pen-souhaite-continuer-a-fournir-des-armes-a-lukraine-mais-exclut-toute-nouvelle-aide-financiere/",

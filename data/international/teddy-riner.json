@@ -1,7 +1,7 @@
 {
   "id": "teddy-riner",
-  "derniereMiseAJour": "2026-12-27",
-  "resume": "Teddy Riner, candidat déclaré le 9 novembre 2026 sans étiquette, s'est peu exprimé sur la politique extérieure. Sur l'Ukraine, il demande l'arrêt de l'aide financière française et se dit prêt à une médiation avec la Russie. Aucune position n'a été identifiée sur les autres axes.",
+  "derniereMiseAJour": "2026-12-29",
+  "resume": "Teddy Riner, candidat déclaré le 9 novembre 2026 sans étiquette, s'est peu exprimé sur la politique extérieure. Sur l'Ukraine, il demande l'arrêt de l'aide financière française et se dit prêt à une médiation avec la Russie. Il a jugé « inadmissible » la frappe américaine sur Cuba du 28 décembre 2026. Aucune position n'a été identifiée sur les autres axes.",
   "axes": {
     "europe": {
       "position": null,
@@ -18,11 +18,18 @@
       "sources": []
     },
     "trump": {
-      "position": null,
-      "titre": "Pas de position publique identifiée",
-      "resume": "Candidat déclaré le 9 novembre 2026, il ne s'est pas exprimé publiquement sur ce sujet dans les sources consultées.",
-      "date": "2026-11-13",
-      "sources": []
+      "position": -1,
+      "titre": "Critique de la frappe américaine sur Cuba",
+      "resume": "Le 28 décembre 2026 sur Martinique La 1ère, il juge « inadmissible » la frappe américaine sur Cuba : « Même si les Etats-Unis sont nos alliés, tout le monde doit respecter le droit international. » Il évoque une « ligne rouge » déjà franchie au Venezuela et demande une réunion d'urgence à l'ONU. Cran −1 retenu sur cette seule déclaration.",
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "titre": "Teddy Riner en Martinique : vie chère, sécurité, jeunesse… le candidat à l'élection présidentielle détaille son programme",
+          "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-vie-chere-securite-jeunesse-le-candidat-a-l-election-presidentielle-detaille-son-programme-1771433.html",
+          "media": "Outre-mer La 1ère",
+          "date": "2026-12-29"
+        }
+      ]
     },
     "russie": {
       "position": null,

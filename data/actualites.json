@@ -1,7 +1,392 @@
 {
-  "miseAJour": "2026-12-28",
-  "periode": "2026-11-01/2026-12-28",
+  "miseAJour": "2026-12-29",
+  "periode": "2026-11-01/2026-12-29",
   "items": [
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "david-lisnard",
+        "eric-zemmour"
+      ],
+      "categorie": "ralliement",
+      "titre": "Guillaume Kasbarian et Hervé Morin, soutiens de David Lisnard, écartent pour l'instant une alliance avec Sarah Knafo, en raison de ses liens avec l'AfD",
+      "sources": [
+        {
+          "titre": "\"Une ligne rouge\": soutien de David Lisnard, Guillaume Kasbarian exclut un rapprochement avec Sarah Knafo en raison de son \"alliance\" avec l'AFD au Parlement européen",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/une-ligne-rouge-soutien-de-david-lisnard-guillaume-kasbarian-exclut-un-rapprochement-avec-sarah-knafo-en-raison-de-son-alliance-avec-l-afd-au-parlement-europeen_AV-202612290177.html",
+          "media": "BFMTV",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "Pourquoi les proches de David Lisnard seraient gênés par un soutien de Sarah Knafo",
+          "url": "https://www.huffingtonpost.fr/politique/article/pourquoi-les-soutiens-de-david-lisnard-seraient-genes-par-un-soutien-de-sarah-knafo_379701.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Marc Fesneau (MoDem) juge David Lisnard « plutôt proche de Marine Le Pen » sur bien des sujets ; Richard Ramos le dit « encore plus loin » que Fillon",
+      "sources": [
+        {
+          "titre": "«Plutôt proche de Marine Le Pen» : Marc Fesneau (MoDem) écarte David Lisnard et raille sa réforme des retraites",
+          "url": "https://www.capital.fr/economie-politique/plutot-proche-de-marine-le-pen-marc-fesneau-modem-ecarte-david-lisnard-et-raille-sa-reforme-des-retraites-1532939",
+          "media": "Capital",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "Sécu, retraite à 65 ans : David Lisnard va «encore plus loin» que François Fillon, juge Richard Ramos (MoDem)",
+          "url": "https://www.capital.fr/economie-politique/secu-retraite-a-65-ans-david-lisnard-va-encore-plus-loin-que-francois-fillon-juge-richard-ramos-modem-1532928",
+          "media": "Capital",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "categorie": "candidature",
+      "titre": "Sylvain Maillard (Renaissance) appelle les candidats à 2 ou 3 % à se retirer, sans dire s'il vise Gabriel Attal ou Bruno Retailleau",
+      "sources": [
+        {
+          "titre": "Sylvain Maillard sur franceinfo veut des retraits à 2 ou 3 %",
+          "url": "https://www.politiquematin.fr/sylvain-maillard-franceinfo-candidats-retrait-29-decembre-2026",
+          "media": "PolitiqueMatin",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "categorie": "autre",
+      "titre": "Marion Maréchal prépare ses propres meetings pour Marine Le Pen, malgré l'opposition de Jordan Bardella, selon La Dépêche",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : comment Marion Maréchal se prépare à jouer un rôle de premier plan dans la campagne de Marine Le Pen, alors que Jordan Bardella s'y oppose",
+          "url": "https://www.ladepeche.fr/2026/12/29/campagne-de-marine-le-pen-comment-marion-marechal-se-prepare-a-jouer-un-role-de-premier-plan-alors-que-jordan-bardella-sy-oppose-13722917.php",
+          "media": "La Dépêche",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Immobilier : David Lisnard veut supprimer les droits de mutation et calculer la taxe foncière sur la valeur réelle des biens, rappelle Capital",
+      "sources": [
+        {
+          "titre": "Frais de notaire : David Lisnard veut «supprimer les droits de mutation», ce qu'il promet aussi aux propriétaires",
+          "url": "https://www.capital.fr/immobilier/frais-de-notaire-david-lisnard-veut-supprimer-les-droits-de-mutation-ce-qu-il-promet-aussi-aux-proprietaires-1532938",
+          "media": "Capital",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "bruno-retailleau",
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Cuba : Le Pen, Philippe, Retailleau, Lisnard et Attal condamnent aussi la frappe américaine ; Philippe demande de saisir le Conseil de sécurité",
+      "sources": [
+        {
+          "titre": "\"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle",
+          "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+          "media": "franceinfo",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "L'attaque de Trump sur Cuba dénoncée par Macron et tous les candidats à la présidentielle",
+          "url": "https://www.huffingtonpost.fr/politique/article/l-attaque-de-trump-sur-cuba-denoncee-par-macron-et-tous-les-candidats-a-la-presidentielle_379799.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "international",
+      "titre": "Gabriel Attal veut une Europe capable de suspendre l'accès des Américains à son marché et plaide pour des « États-Unis d'Europe »",
+      "sources": [
+        {
+          "titre": "Frappes sur Cuba : Attal plaide pour l'Europe",
+          "url": "https://attalpresident.fr/actualites/cuba-frappes-americaines-gabriel-attal-europe",
+          "media": "Site de campagne de Gabriel Attal",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "\"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle",
+          "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+          "media": "franceinfo",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "dominique-de-villepin"
+      ],
+      "categorie": "international",
+      "titre": "Cuba : Dominique de Villepin souhaite la convocation de l'ambassadeur américain et l'étude de sanctions contre des responsables américains",
+      "sources": [
+        {
+          "titre": "Dominique de Villepin sur LCI veut convoquer l'ambassadeur américain",
+          "url": "https://www.politiquematin.fr/dominique-de-villepin-lci-ambassadeur-americain-cuba-28-decembre-2026",
+          "media": "PolitiqueMatin",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "anasse-kazib"
+      ],
+      "categorie": "international",
+      "titre": "Rassemblements pour Cuba : Mélenchon enverrait la Marine nationale autour des Antilles françaises, « non pour devenir co-belligérant »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Lisnard veut le retour du septennat, Macron prépare ses derniers vœux aux Français…",
+          "url": "https://www.20minutes.fr/politique/4272378-20261228-direct-presidentielle-2027-lisnard-veut-retour-septennat-macron-prepare-derniers-voeux-francais",
+          "media": "20 Minutes",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "Frappes à Cuba: Fabien Roussel, candidat PCF à la présidentielle, dénonce \"une déclaration de guerre totalement illégale contre Cuba\"",
+          "url": "https://www.bfmtv.com/replay-emissions/100-mabrouk/video-frappes-a-cuba-fabien-roussel-candidat-pcf-a-la-presidentielle-denonce-une-declaration-de-guerre-totalement-illegale-contre-cuba_VN-202612280459.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "« Solidarité avec Cuba ! » : Anasse Kazib dénonce l'agression impérialiste contre Cuba",
+          "url": "https://www.revolutionpermanente.fr/Solidarite-avec-Cuba-Anasse-Kazib-denonce-l-agression-imperialiste-contre-Cuba-au-rassemblement-a",
+          "media": "Révolution permanente",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "marine-tondelier"
+      ],
+      "categorie": "international",
+      "titre": "Marine Tondelier demande à Emmanuel Macron une réunion d'urgence de toutes les forces politiques sur la situation internationale",
+      "sources": [
+        {
+          "titre": "Cuba, Finlande, Liban... Les Écologistes demande à Emmanuel Macron une \"réunion d'urgence de l'ensemble des forces politiques\"",
+          "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/cuba-finlande-liban-les-ecologistes-demande-a-emmanuel-macron-une-reunion-d-urgence-de-l-ensemble-des-forces-politiques_AN-202612280462.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "international",
+      "titre": "Cuba : Teddy Riner juge la frappe américaine « inadmissible » et demande une réunion d'urgence à l'ONU",
+      "sources": [
+        {
+          "titre": "Teddy Riner en Martinique : vie chère, sécurité, jeunesse… le candidat à l'élection présidentielle détaille son programme",
+          "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-vie-chere-securite-jeunesse-le-candidat-a-l-election-presidentielle-detaille-son-programme-1771433.html",
+          "media": "Outre-mer La 1ère",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "programme",
+      "titre": "En Martinique, Teddy Riner veut attaquer les narcotrafiquants « au portefeuille » et créer des pôles universitaires outre-mer",
+      "sources": [
+        {
+          "titre": "Teddy Riner en Martinique : vie chère, sécurité, jeunesse… le candidat à l'élection présidentielle détaille son programme",
+          "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-vie-chere-securite-jeunesse-le-candidat-a-l-election-presidentielle-detaille-son-programme-1771433.html",
+          "media": "Outre-mer La 1ère",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "candidature",
+      "titre": "Teddy Riner revendique une trentaine de parrainages en Martinique ; son soutien Olivier Serva en annonce plus de 50 en Guadeloupe",
+      "sources": [
+        {
+          "titre": "Teddy Riner en Martinique : vie chère, sécurité, jeunesse… le candidat à l'élection présidentielle détaille son programme",
+          "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-vie-chere-securite-jeunesse-le-candidat-a-l-election-presidentielle-detaille-son-programme-1771433.html",
+          "media": "Outre-mer La 1ère",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "Teddy Riner en Martinique : une visite express pour défendre sa candidature à la présidentielle",
+          "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-une-visite-express-pour-defendre-sa-candidature-a-la-presidentielle-1771388.html",
+          "media": "Outre-mer La 1ère",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "En campagne en Martinique, Teddy Riner entame sa visite par une rencontre avec Serge Letchimy",
+          "url": "https://rci.fm/martinique/infos/Politique/En-campagne-en-Martinique-Teddy-Riner-entame-sa-visite-par-une-rencontre-avec-Serge",
+          "media": "RCI",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "candidature",
+      "titre": "L'équipe de Raphaël Glucksmann revendique plus de 1 000 promesses de parrainages ; la collecte officielle n'a pas commencé",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages de maires, selon son équipe",
+          "url": "https://www.ladepeche.fr/2026/12/28/direct-presidentielle-2027-emmanuel-macron-va-presenter-ses-derniers-voeux-aux-francais-en-tant-que-president-ce-jeudi-31-decembre-13722366.php",
+          "media": "La Dépêche (d'après Le Parisien)",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "francois-hollande"
+      ],
+      "categorie": "candidature",
+      "titre": "« Il est trop tôt pour faire un choix » : François Hollande détourne une scène de « La Flamme » et renvoie sa décision à fin janvier",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages de maires, selon son équipe",
+          "url": "https://www.ladepeche.fr/2026/12/28/direct-presidentielle-2027-emmanuel-macron-va-presenter-ses-derniers-voeux-aux-francais-en-tant-que-president-ce-jeudi-31-decembre-13722366.php",
+          "media": "La Dépêche (d'après Le Parisien)",
+          "date": "2026-12-28"
+        },
+        {
+          "titre": "Présidentielle 2027 : \"Je ne peux pas rester spectateur de ce qui se prépare aujourd'hui\" François Hollande laisse encore planer le doute sur sa candidature",
+          "url": "https://www.ladepeche.fr/2026/12/28/presidentielle-2027-je-ne-peux-pas-rester-spectateur-de-ce-qui-se-prepare-aujourdhui-francois-hollande-laisse-encore-planer-le-doute-sur-sa-13722396.php",
+          "media": "La Dépêche (d'après Paris Match)",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "programme",
+      "titre": "Épargne retraite : Capital relève que l'obligation de placer la moitié de l'intéressement, voulue par Gabriel Attal, reste sans calendrier ni fiscalité",
+      "sources": [
+        {
+          "titre": "Intéressement, participation : Gabriel Attal veut vous obliger à en placer la moitié pour votre retraite",
+          "url": "https://www.capital.fr/votre-retraite/interessement-participation-gabriel-attal-veut-vous-obliger-a-en-placer-la-moitie-pour-votre-retraite-1532936",
+          "media": "Capital",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "candidature",
+      "titre": "Jean-Luc Mélenchon ouvrira l'année 2027 par un grand meeting à Montpellier le 9 janvier",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : face à la poussée de David Lisnard, Jean-Luc Mélenchon prépare une rentrée tambour battant",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-face-a-la-poussee-de-david-lisnard-jean-luc-melenchon-prepare-une-rentree-tambour-battant-20261228",
+          "media": "Le Figaro",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "international",
+      "titre": "Ukraine : promettre de maintenir l'aide financière française, « c'est tout simplement mentir », affirme le porte-parole de campagne de Marine Le Pen",
+      "sources": [
+        {
+          "titre": "Dire que \"la France pourrait continuer à maintenir ses aides financières à destination de l'Ukraine, c'est tout simplement mentir\" affirme Gaëtan Dussausaye, porte-parole de la campagne du RN",
+          "url": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/dire-que-la-france-pourrait-continuer-a-maintenir-ses-aides-financieres-a-destination-de-l-ukraine-c-est-tout-simplement-mentir-affirme-gaetan-dussausaye-porte-parole-de-la-campagne-du-rn_8346875.html",
+          "media": "franceinfo",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "sondage",
+      "titre": "Artisans et commerçants (Odoxa-Cnams) : 56 % jugent que Marine Le Pen défendrait bien leurs intérêts, 34 % David Lisnard, 14 % Jean-Luc Mélenchon",
+      "sources": [
+        {
+          "titre": "Face à une situation qui «se dégrade», les artisans et commerçants prêts à voter Marine Le Pen ou David Lisnard",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/face-a-une-situation-qui-se-degrade-les-artisans-et-commercants-prets-a-voter-marine-le-pen-ou-david-lisnard-20261228",
+          "media": "Le Figaro",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Non, réunir 500 parrainages ne rapporte pas un million d'euros : Les Surligneurs corrigent une affirmation de Cyril Hanouna",
+      "sources": [
+        {
+          "titre": "Non, l'obtention des 500 parrainages par un candidat à la présidentielle ne lui permet pas de recevoir un million d'euros",
+          "url": "https://lessurligneurs.eu/non-lobtention-des-500-parrainages-par-un-candidat-a-la-presidentielle-ne-lui-permet-pas-de-recevoir-un-million-deuros/",
+          "media": "Les Surligneurs",
+          "date": "2026-12-28"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "candidats": [
@@ -715,6 +1100,22 @@
           "url": "https://www.capital.fr/economie-politique/il-n-y-aura-pas-d-impot-sur-la-fortune-david-lisnard-ecarte-un-impot-moral-mais-qui-coute-plus-cher-1532890",
           "media": "Capital",
           "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "Changement de Constitution : Les Surligneurs nuancent les précédents historiques invoqués par Jean-Luc Mélenchon pour sa VIe République",
+      "sources": [
+        {
+          "titre": "Comment changer de Constitution : les imprécisions de Jean-Luc Mélenchon",
+          "url": "https://lessurligneurs.eu/comment-changer-de-constitution-les-imprecisions-de-jean-luc-melenchon/",
+          "media": "Les Surligneurs",
+          "date": "2026-12-24"
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "id": "marine-tondelier",
-  "derniereMiseAJour": "2026-12-28",
+  "derniereMiseAJour": "2026-12-29",
   "resume": "Marine Tondelier et Les Écologistes défendent une Europe fédérale, une défense européenne capable d'agir sans les États-Unis dans le cadre d'un pilier européen de l'OTAN, un soutien militaire accru à l'Ukraine et l'affectation des avoirs russes gelés. Le programme publié en juillet 2026 prévoit aussi un embargo sur les armes et des sanctions élargies visant le gouvernement israélien. Le maintien de sa candidature doit être tranché par un vote des adhérents du 10 au 13 décembre 2026.",
   "axes": {
     "europe": {
@@ -52,9 +52,15 @@
     "trump": {
       "position": -1,
       "titre": "Critique de Trump, sans rupture de l'alliance",
-      "resume": "Le 15 janvier 2026, elle juge que « Trump teste les limites » et qu'« il faut montrer clairement que s'il met un pied au Groenland, l'Europe réagira », tout en précisant : « Je ne dirais pas qu'il n'est plus notre allié ». Le programme (juillet 2026) prévoit de dénoncer puis renégocier l'accord commercial UE-États-Unis du 27 juillet 2025 et de protéger les membres de la Cour pénale internationale face aux sanctions américaines.",
-      "date": "2026-07",
+      "resume": "Le 15 janvier 2026, elle juge que « Trump teste les limites » et qu'« il faut montrer clairement que s'il met un pied au Groenland, l'Europe réagira », tout en précisant : « Je ne dirais pas qu'il n'est plus notre allié ». Le programme (juillet 2026) prévoit de dénoncer puis renégocier l'accord commercial UE-États-Unis du 27 juillet 2025 et de protéger les membres de la Cour pénale internationale face aux sanctions américaines. Le 28 décembre 2026, elle range la frappe sur Cuba parmi les opérations conduites « en violant sciemment le droit international » et demande à Emmanuel Macron une réunion d'urgence de l'ensemble des forces politiques.",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Cuba, Finlande, Liban... Les Écologistes demande à Emmanuel Macron une \"réunion d'urgence de l'ensemble des forces politiques\"",
+          "url": "https://www.bfmtv.com/politique/europe-ecologie-les-verts/cuba-finlande-liban-les-ecologistes-demande-a-emmanuel-macron-une-reunion-d-urgence-de-l-ensemble-des-forces-politiques_AN-202612280462.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Marine Tondelier : Le Groenland devient un enjeu à cause du changement climatique",
           "url": "https://www.sudradio.fr/linvite-politique/marine-tondelier-le-groenland-devient-un-enjeu-a-cause-du-changement-climatique",

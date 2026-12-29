@@ -1,6 +1,6 @@
 {
   "id": "edouard-philippe",
-  "derniereMiseAJour": "2026-12-23",
+  "derniereMiseAJour": "2026-12-29",
   "resume": "Édouard Philippe présente l'Europe comme « une condition de la puissance de la France » et propose une « subsidiarité stratégique » avec les États volontaires. Il défend un soutien plein à l'Ukraine, une base industrielle de défense européenne au sein de l'OTAN et la réciprocité commerciale face à la Chine.",
   "axes": {
     "europe": {
@@ -46,9 +46,15 @@
     "trump": {
       "position": -1,
       "titre": "Dire « non » aux États-Unis quand ils menacent",
-      "resume": "En juin 2026, il écrit que le « non » européen « doit également être adressé aux États-Unis lorsqu'ils nous menacent » et cite la décision de l'administration Trump de restreindre l'accès non américain à certains modèles d'IA comme preuve de la dépendance technologique européenne.",
-      "date": "2026-06-18",
+      "resume": "En juin 2026, il écrit que le « non » européen « doit également être adressé aux États-Unis lorsqu'ils nous menacent » et cite la décision de l'administration Trump de restreindre l'accès non américain à certains modèles d'IA comme preuve de la dépendance technologique européenne. Le 28 décembre 2026, il qualifie la frappe sur Cuba de « violation flagrante du droit international », rappelle que Donald Trump recourt à la force pour la troisième fois après le Venezuela et l'Iran, et demande à la France de saisir le Conseil de sécurité.",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "\"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle",
+          "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+          "media": "franceinfo",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Le moment gaullien (pièce de doctrine d'Édouard Philippe)",
           "url": "https://legrandcontinent.eu/fr/2026/06/18/philippe-moment-gaullien/",

@@ -1,6 +1,6 @@
 {
   "id": "anasse-kazib",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-29",
   "resume": "Anasse Kazib (Révolution permanente) affirme que « ni Trump, ni Poutine, ni les États européens » ne défendent les intérêts des travailleurs, s'oppose au réarmement européen et à l'envoi de troupes, et son programme préliminaire prévoit le démantèlement de « la machine de guerre française » et le retrait des troupes françaises à l'étranger. Il qualifie la situation à Gaza de génocide et réclame la « libération de la Palestine ». Ses positions sur l'Union européenne et la Chine n'ont pas été identifiées.",
   "axes": {
     "europe": {
@@ -33,9 +33,15 @@
     "trump": {
       "position": -1,
       "titre": "Critique de Trump",
-      "resume": "Le 6 mars 2025, il affirme que « ni Trump, ni Poutine, ni les États européens » ne défendent les intérêts des travailleurs, critique le projet de Donald Trump de faire de Gaza une « Riviera » et sa négociation avec Vladimir Poutine qui ignore les garanties de sécurité demandées par l'Ukraine et l'UE.",
-      "date": "2025-03-06",
+      "resume": "Le 6 mars 2025, il affirme que « ni Trump, ni Poutine, ni les États européens » ne défendent les intérêts des travailleurs, critique le projet de Donald Trump de faire de Gaza une « Riviera » et sa négociation avec Vladimir Poutine qui ignore les garanties de sécurité demandées par l'Ukraine et l'UE. Le 28 décembre 2026, au rassemblement parisien de soutien à Cuba, il dénonce l'agression « impérialiste » des États-Unis, selon le site de son organisation.",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "« Solidarité avec Cuba ! » : Anasse Kazib dénonce l'agression impérialiste contre Cuba",
+          "url": "https://www.revolutionpermanente.fr/Solidarite-avec-Cuba-Anasse-Kazib-denonce-l-agression-imperialiste-contre-Cuba-au-rassemblement-a",
+          "media": "Révolution permanente",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Macron y Europa se preparan para la guerra ¡Debemos detenerlos!",
           "url": "https://www.laizquierdadiario.com/Macron-y-Europa-se-preparan-para-la-guerra-Debemos-detenerlos",

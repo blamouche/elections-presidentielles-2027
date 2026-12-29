@@ -1,7 +1,7 @@
 {
   "id": "bruno-retailleau",
-  "derniereMiseAJour": "2026-12-23",
-  "resume": "Bruno Retailleau, candidat des Républicains, défend une primauté du droit national sur certaines normes européennes et internationales. Il soutient l'Ukraine face à la Russie, à qui il a consacré son premier déplacement international de campagne en mai 2026, tout en jugeant l'adhésion de Kiev à l'UE et à l'OTAN impossible à court et moyen terme. Aucune position publique récente n'a été identifiée sur l'OTAN, Donald Trump ou la Chine.",
+  "derniereMiseAJour": "2026-12-29",
+  "resume": "Bruno Retailleau, candidat des Républicains, défend une primauté du droit national sur certaines normes européennes et internationales. Il soutient l'Ukraine face à la Russie, à qui il a consacré son premier déplacement international de campagne en mai 2026, tout en jugeant l'adhésion de Kiev à l'UE et à l'OTAN impossible à court et moyen terme. Aucune position publique récente n'a été identifiée sur l'OTAN ou la Chine. En décembre 2026, il a critiqué la frappe américaine sur Cuba.",
   "axes": {
     "europe": {
       "position": -1,
@@ -31,11 +31,18 @@
       "sources": []
     },
     "trump": {
-      "position": null,
-      "titre": "Pas de position publique identifiée",
-      "resume": "Aucune déclaration de Bruno Retailleau sur Donald Trump (droits de douane, Groenland, Ukraine) n'a été retrouvée dans les sources consultées.",
-      "date": "2026-11-13",
-      "sources": []
+      "position": -1,
+      "titre": "Critique de la frappe américaine sur Cuba",
+      "resume": "Le 28 décembre 2026, il écrit qu'« on ne frappe pas un pays sans menace imminente démontrée et en violation du droit international », à propos de la frappe américaine sur Cuba, tout en qualifiant le régime castriste de « dictature communiste ». Cran −1 retenu sur cette seule déclaration.",
+      "date": "2026-12-28",
+      "sources": [
+        {
+          "titre": "\"Il est urgent que la France et ses alliés européens se désolidarisent\" : après les frappes américaines sur Cuba, les condamnations unanimes des candidats à la présidentielle",
+          "url": "https://www.franceinfo.fr/monde/cuba/il-est-urgent-que-la-france-et-ses-allies-europeens-se-desolidarisent-apres-les-frappes-americaines-sur-cuba-les-condamnations-unanimes-des-candidats-a-la-presidentielle_8346893.html",
+          "media": "franceinfo",
+          "date": "2026-12-28"
+        }
+      ]
     },
     "russie": {
       "position": 1,

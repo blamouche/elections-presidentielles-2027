@@ -1,6 +1,6 @@
 {
   "id": "natacha-polony",
-  "derniereMiseAJour": "2026-11-13",
+  "derniereMiseAJour": "2026-12-29",
   "resume": "Natacha Polony critique le fonctionnement de l'UE (traités jugés défavorables, Commission qui « outrepasse » ses prérogatives) sans proposer d'en sortir, et défend une industrie de défense hors du marché unique et la préférence européenne face aux achats d'armes américaines. Elle appelle les Européens qui « refusent d'être les vassaux des États-Unis » à faire pression sur Washington, et à défendre les filières industrielles face à la concurrence chinoise. Aucune position récente n'a été identifiée sur la Russie, l'Ukraine et le Proche-Orient.",
   "axes": {
     "europe": {
@@ -46,9 +46,15 @@
     "trump": {
       "position": -1,
       "titre": "Pression européenne sur Washington",
-      "resume": "Le 15 septembre 2026, elle a appelé à « utiliser la puissance économique de l'Europe et nos outils de coercition pour signifier aux États-Unis que cela suffit et exiger l'arrêt de cette guerre totalement illégitime », en lien avec la fermeture du détroit d'Ormuz. Donald Trump n'est pas nommé ; le cran −1 (critique) est retenu par prudence plutôt que −2.",
-      "date": "2026-09-15",
+      "resume": "Le 15 septembre 2026, elle a appelé à « utiliser la puissance économique de l'Europe et nos outils de coercition pour signifier aux États-Unis que cela suffit et exiger l'arrêt de cette guerre totalement illégitime », en lien avec la fermeture du détroit d'Ormuz. Donald Trump n'est pas nommé ; le cran −1 (critique) est retenu par prudence plutôt que −2. Le 28 décembre 2026, après la frappe sur Cuba, elle dénonce une « entreprise de prédation et d'appropriation du monde par les États-Unis » et appelle la France à défendre « la souveraineté des peuples ».",
+      "date": "2026-12-28",
       "sources": [
+        {
+          "titre": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
+          "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
+          "media": "BFMTV",
+          "date": "2026-12-28"
+        },
         {
           "titre": "Natacha Polony : « Le Rassemblement national ne dit pas des choses fausses sur tout »",
           "url": "https://www.sudradio.fr/sud-radio/natacha-polony-je-lance-un-appel-aux-orphelins-de-la-politique",
