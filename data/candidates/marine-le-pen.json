@@ -2044,8 +2044,46 @@
             }
           ]
         }
+      },
+      {
+        "id": "supprimer-taxe-emeutes",
+        "theme": "economie-fiscalite",
+        "type": "proposition",
+        "titre": "Supprimer la « taxe émeutes » sur les assurances",
+        "description": "Revenir sur la contribution prélevée sur les assurances dommages pour financer la nouvelle garantie émeutes, et faire payer aux auteurs des dégâts la totalité de leur coût : « s'ils doivent payer toute leur vie, ils paieront toute leur vie ».",
+        "chiffres": [
+          "Contribution : 0,8 % de la part dommages des primes",
+          "Rendement attendu : environ 400 M€ par an"
+        ],
+        "date": "2026-12-29",
+        "sources": [
+          {
+            "titre": "Assurance habitation et auto : Marine Le Pen promet de revenir sur la taxe émeutes qui s'appliquera dès vendredi",
+            "url": "https://www.capital.fr/economie-politique/ils-cassent-vous-payez-ils-recommencent-marine-le-pen-promet-de-revenir-sur-la-taxe-emeutes-de-vos-assurances-1532950",
+            "media": "Capital",
+            "date": "2026-12-29"
+          }
+        ],
+        "factCheck": {
+          "verdict": "plutot-vrai",
+          "analyse": "Les assurés risquent bien de payer : la contribution s'applique le 1er janvier 2027 et devrait rapporter environ 400 M€ par an, et la Macif prévoit de la répercuter sur ses clients. Mais le résumé « ils cassent, vous payez » omet sa contrepartie : elle alimente un fonds géré par la Caisse centrale de réassurance, qui couvre les dégâts d'émeutes dans les contrats dommages des particuliers et des entreprises. La candidate ne dit pas, dans les sources consultées, comment ces victimes seraient indemnisées sans ce fonds, notamment quand les auteurs ne sont pas identifiés ou pas solvables.",
+          "sources": [
+            {
+              "titre": "Assurance habitation et auto : Marine Le Pen promet de revenir sur la taxe émeutes qui s'appliquera dès vendredi",
+              "url": "https://www.capital.fr/economie-politique/ils-cassent-vous-payez-ils-recommencent-marine-le-pen-promet-de-revenir-sur-la-taxe-emeutes-de-vos-assurances-1532950",
+              "media": "Capital",
+              "date": "2026-12-29"
+            },
+            {
+              "titre": "Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
+              "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er",
+              "media": "LCP",
+              "date": "2026-12-23"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-27"
+  "derniereMiseAJour": "2026-12-30"
 }

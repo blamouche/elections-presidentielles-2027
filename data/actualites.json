@@ -1,7 +1,425 @@
 {
-  "miseAJour": "2026-12-29",
-  "periode": "2026-11-01/2026-12-29",
+  "miseAJour": "2026-12-30",
+  "periode": "2026-11-01/2026-12-30",
   "items": [
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "Le porte-parole de Bruno Retailleau pose deux conditions à un retrait au profit de David Lisnard : sondages maintenus et programme convaincant",
+      "sources": [
+        {
+          "titre": "Bruno Retailleau prêt à s'effacer devant David Lisnard ? Son porte-parole pose deux conditions",
+          "url": "https://entrevue.fr/presidentielle-2027/bruno-retailleau-pret-a-seffacer-devant-david-lisnard-son-porte-parole-pose/",
+          "media": "Entrevue (d'après franceinfo et PolitiqueMatin)",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "bruno-retailleau"
+      ],
+      "categorie": "programme",
+      "titre": "Électricité : l'équipe de Bruno Retailleau promet deux à trois mensualités de moins par an, sans détailler le calcul",
+      "sources": [
+        {
+          "titre": "Pierre-Henri Dumont sur BFMTV : deux mensualités en moins ?",
+          "url": "https://www.politiquematin.fr/pierre-henri-dumont-bfmtv-electricite-retailleau-30-decembre-2026",
+          "media": "PolitiqueMatin",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "david-lisnard",
+        "eric-zemmour"
+      ],
+      "categorie": "autre",
+      "titre": "franceinfo décrit une « mauvaise passe médiatique » de David Lisnard : retraites confuses, revirements et ambiguïtés envers Sarah Knafo",
+      "sources": [
+        {
+          "titre": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+          "url": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html",
+          "media": "franceinfo",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Carburants : David Lisnard suspendrait six mois les certificats d'économie d'énergie, pour 17 centimes de moins par litre selon lui",
+      "sources": [
+        {
+          "titre": "«Une baisse immédiate de 17 centimes par litre» : comment David Lisnard veut faire baisser le prix de votre plein",
+          "url": "https://www.capital.fr/conso/une-baisse-immediate-de-17-centimes-par-litre-comment-david-lisnard-veut-faire-baisser-le-prix-de-votre-plein-1532960",
+          "media": "Capital",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "jordan-bardella",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "teddy-riner"
+      ],
+      "categorie": "sondage",
+      "titre": "Personnalités préférées des Français (Ifop) : Jordan Bardella 10e, Marine Le Pen 15e, Jean-Luc Mélenchon 54e ; Teddy Riner sort du top 60",
+      "sources": [
+        {
+          "titre": "EXCLUSIF - Découvrez le classement 2026 des personnalités préférées des Français",
+          "url": "https://www.tf1info.fr/culture/exclusif-decouvrez-le-classement-2026-des-personnalites-preferees-des-francais-2485472.html",
+          "media": "TF1 Info",
+          "date": "2026-12-30"
+        },
+        {
+          "titre": "Teddy Riner dégringole au classement des personnalités préférées des Français",
+          "url": "https://rmcsport.bfmtv.com/judo/teddy-riner-degringole-au-classement-des-personnalites-preferees-des-francais_AV-202612300201.html",
+          "media": "RMC Sport",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "candidature",
+      "titre": "LFI revendique 4 000 « parrainages citoyens » de plus depuis Noël, sans chiffrer les promesses d'élus, seules à compter",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : la France Insoumise revendique \"4 000 soutiens supplémentaires\" à la candidature de Jean-Luc Mélenchon sur son site de campagne, rapporte Antoine Léaument",
+          "url": "https://www.ladepeche.fr/2026/12/30/presidentielle-2027-la-france-insoumise-revendique-4-000-soutiens-supplementaires-a-la-candidature-de-jean-luc-melenchon-sur-son-site-de-campagne-13724908.php",
+          "media": "La Dépêche",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "international",
+      "titre": "Gabriel Attal expose quatre conséquences qu'aurait, selon lui, un abandon de l'Ukraine : guerre plus proche, blé, attaques, réfugiés",
+      "sources": [
+        {
+          "titre": "Abandonner l'Ukraine : les 4 conséquences pour la France selon Gabriel Attal",
+          "url": "https://attalpresident.fr/actualites/si-la-france-lachait-l-ukraine-consequences-gabriel-attal",
+          "media": "Site de campagne de Gabriel Attal",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Passation : Franck Allisio (RN) demande à Emmanuel Macron de partir dès l'élection, sans attendre le 13 mai",
+      "sources": [
+        {
+          "titre": "\"Qu'il parte vite\" : sur LCI, Franck Allisio (RN) appelle Emmanuel Macron à quitter l'Élysée dès la présidentielle passée",
+          "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-qu-il-parte-vite-sur-lci-franck-allisio-rn-appelle-emmanuel-macron-a-quitter-l-elysee-des-la-presidentielle-passee-2485541.html",
+          "media": "TF1 Info",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Henri Guaino attribue la percée de David Lisnard au « rejet des autres » ; Franck Allisio (RN) lui prédit 10 à 15 %",
+      "sources": [
+        {
+          "titre": "Henri Guaino sur CNews et Europe 1 : le vote Lisnard par défaut",
+          "url": "https://www.politiquematin.fr/henri-guaino-cnews-europe-1-david-lisnard-30-decembre-2026",
+          "media": "PolitiqueMatin",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "programme",
+      "titre": "Marine Le Pen promet de revenir sur la « taxe émeutes » de 0,8 % prélevée sur les assurances dès le 1er janvier 2027",
+      "sources": [
+        {
+          "titre": "Assurance habitation et auto : Marine Le Pen promet de revenir sur la taxe émeutes qui s'appliquera dès vendredi",
+          "url": "https://www.capital.fr/economie-politique/ils-cassent-vous-payez-ils-recommencent-marine-le-pen-promet-de-revenir-sur-la-taxe-emeutes-de-vos-assurances-1532950",
+          "media": "Capital",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
+          "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er",
+          "media": "LCP",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "categorie": "autre",
+      "titre": "Marine Le Pen compare la liberté économique défendue par David Lisnard à celle « du renard dans le poulailler »",
+      "sources": [
+        {
+          "titre": "« La liberté du renard dans le poulailler » : Marine Le Pen s'en prend au programme de David Lisnard",
+          "url": "https://entrevue.fr/presidentielle-2027/la-liberte-du-renard-dans-le-poulailler-marine-le-pen-sen-prend/",
+          "media": "Entrevue (d'après RTL)",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "LFI remet en avant un congé d'accueil de l'enfant obligatoire de 20 semaines par parent ; indemnisation et coût non précisés",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Jean-Luc Mélenchon veut remplacer les congés paternité et maternité par un congé d'accueil de l'enfant d'une durée de 20 semaines et obligatoire",
+          "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-jean-luc-melenchon-veut-remplacer-les-conges-paternite-et-maternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-et-13724138.php",
+          "media": "La Dépêche",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "Comment nous allons garantir les droits des enfants",
+          "url": "https://melenchon2027.fr/plans-thematiques/enfance/",
+          "media": "Site de campagne de Jean-Luc Mélenchon",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "Sans majorité aux législatives, David Lisnard ne démissionnerait « pas du tout », assure son porte-parole après des propos ambigus du candidat",
+      "sources": [
+        {
+          "titre": "«Non, pas du tout» : David Lisnard ne démissionnerait pas sans majorité, assure son porte-parole Geoffroy Boulard",
+          "url": "https://www.capital.fr/economie-politique/non-pas-du-tout-david-lisnard-ne-demissionnerait-pas-sans-majorite-assure-son-porte-parole-geoffroy-boulard-1532943",
+          "media": "Capital",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "Présidentielle 2027 : David Lisnard envisage de démissionner s'il est élu à l'Élysée mais perd les législatives",
+          "url": "https://www.20minutes.fr/politique/4272532-20261229-presidentielle-2027-lisnard-envisage-demissionner-elu-elysee-perd-legislatives",
+          "media": "20 Minutes",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Retraites : Guillaume Kasbarian, soutien de David Lisnard, évoque une « non-revalorisation systématique » des pensions et des cotisations plus longues",
+      "sources": [
+        {
+          "titre": "«Non revalorisation systématique» des retraites : l'option qu'évoque Guillaume Kasbarian, soutien de David Lisnard",
+          "url": "https://www.capital.fr/votre-retraite/non-revalorisation-systematique-des-retraites-l-option-qu-evoque-guillaume-kasbarian-soutien-de-david-lisnard-1532952",
+          "media": "Capital",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Capital rappelle l'objectif de David Lisnard : 500 euros d'écart au moins entre un temps plein et le revenu d'assistance",
+      "sources": [
+        {
+          "titre": "David Lisnard veut qu'un salarié à temps plein gagne au moins 500 euros de plus que celui qui ne travaille pas",
+          "url": "https://www.capital.fr/votre-retraite/david-lisnard-veut-qu-un-salarie-a-temps-plein-gagne-au-moins-500-euros-de-plus-que-celui-qui-ne-travaille-pas-1532954",
+          "media": "Capital",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "xavier-bertrand",
+        "francois-hollande"
+      ],
+      "categorie": "ralliement",
+      "titre": "Le MoDem n'écarte ni Xavier Bertrand ni François Hollande ; Marc Fesneau espère « une solution » avant fin janvier",
+      "sources": [
+        {
+          "titre": "Qui le Modem va-t-il soutenir à la présidentielle? Marc Fesneau espère une \"solution\" \"dans le mois de janvier\" et n'écarte pas les options Xavier Bertrand et François Hollande",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html",
+          "media": "BFMTV",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "candidature",
+      "titre": "« Il y aura un bulletin Gabriel Attal au premier tour », assure Prisca Thevenot, malgré des sondages sous 5 %",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : «Il y aura un bulletin Gabriel Attal au premier tour», assure Prisca Thévenot",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-il-y-aura-un-bulletin-gabriel-attal-au-premier-tour-assure-prisca-thevenot-20261229",
+          "media": "Le Figaro",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "programme",
+      "titre": "Gabriel Attal détaille une politique européenne commune de l'IA, financée par le budget de l'UE et un endettement commun",
+      "sources": [
+        {
+          "titre": "Une PAC de l'IA : la proposition de Gabriel Attal expliquée",
+          "url": "https://attalpresident.fr/actualites/pac-de-l-ia-gabriel-attal-explication",
+          "media": "Site de campagne de Gabriel Attal",
+          "date": "2026-12-29"
+        },
+        {
+          "titre": "Puissance de calcul IA : porter l'Europe à 20 %",
+          "url": "https://attalpresident.fr/programme/mesures/puissance-de-calcul-europeenne",
+          "media": "Site de campagne de Gabriel Attal",
+          "date": "2026"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "candidature",
+      "titre": "En Guyane, Teddy Riner obtient l'intention de parrainage du maire de Sinnamary, président de l'Association des maires",
+      "sources": [
+        {
+          "titre": "Teddy Riner en quête de parrainage en Guyane : « je repars avec le sourire»",
+          "url": "https://www.franceguyane.fr/regions/guyane/teddy-riner-en-quete-de-parrainage-en-guyane-repart-avec-le-sourire-1104546.php",
+          "media": "France-Guyane",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "autre",
+      "titre": "Philippe Veran, chargé des finances de la campagne de Teddy Riner, dit son désaccord sur l'Ukraine mais reste dans l'équipe",
+      "sources": [
+        {
+          "titre": "En désaccord avec Teddy Riner sur l'Ukraine, Philippe Veran explique pourquoi il reste dans sa campagne",
+          "url": "https://entrevue.fr/politique/presidentielle-2027/en-desaccord-avec-teddy-riner-sur-lukraine-philippe-veran-explique-pourquoi/",
+          "media": "Entrevue (d'après RTL)",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "international",
+      "titre": "Cuba : la proposition de Jean-Luc Mélenchon sur la Marine nationale lui vaut un reproche de « deux poids deux mesures »",
+      "sources": [
+        {
+          "titre": "Pourquoi la crise à Cuba a tout pour devenir inflammable pour Jean-Luc Mélenchon et LFI",
+          "url": "https://www.huffingtonpost.fr/politique/article/pourquoi-la-crise-a-cuba-a-tout-pour-devenir-inflammable-pour-jean-luc-melenchon-et-lfi_380201.html",
+          "media": "Le HuffPost",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "ralliement",
+      "titre": "À Toulouse, des écologistes opposés à l'accord avec LFI quittent le parti ; certains rejoignent la campagne de Raphaël Glucksmann",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : chez les Ecologistes toulousains, l'onde de choc du soutien à Jean-Luc Mélenchon",
+          "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-chez-les-ecologistes-toulousains-londe-de-choc-du-soutien-a-jean-luc-melenchon-13723019.php",
+          "media": "La Dépêche",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Sébastien Lecornu veut le logement au cœur de la campagne et une loi promulguée avant la fin de l'hiver",
+      "sources": [
+        {
+          "titre": "Sébastien Lecornu souhaite que le sujet du logement soit au cœur de la campagne présidentielle",
+          "url": "https://lcp.fr/actualites/sebastien-lecornu-souhaite-que-le-sujet-du-logement-soit-au-coeur-de-la-campagne",
+          "media": "LCP",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Un maire de Dordogne dénonce le « harcèlement » de candidats en quête de signatures et ne parrainera personne",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Face au « harcèlement » des candidats, ce maire de Dordogne annonce qu'il ne parrainera personne",
+          "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne",
+          "media": "20 Minutes",
+          "date": "2026-12-29"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "candidats": [
