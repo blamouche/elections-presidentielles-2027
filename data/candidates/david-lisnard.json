@@ -1982,8 +1982,71 @@
             }
           ]
         }
+      },
+      {
+        "id": "allocation-unique-plafonnee",
+        "theme": "pouvoir-achat-social",
+        "type": "proposition",
+        "titre": "Fusionner les aides sociales en une allocation unique plafonnée",
+        "description": "Regrouper « l'ensemble des aides en une allocation unique plafonnée à un pourcentage du Smic » (meeting de Saint-Raphaël, 3 juillet 2026), pour que « le travail rapporte toujours plus que l'assistance ». Les délinquants et les familles qui les hébergent perdraient aides sociales et logement social. Les prestations non contributives cesseraient d'être versées aux personnes parties vivre à l'étranger et aux étrangers résidant en France sans avoir contribué.",
+        "chiffres": [
+          "Plafond : un pourcentage du Smic, non précisé",
+          "Économies attendues : non chiffrées sur son site"
+        ],
+        "date": "2026-07-03",
+        "sources": [
+          {
+            "titre": "Aides sociales : David Lisnard veut «une allocation unique plafonnée», les trois cas où il couperait les versements",
+            "url": "https://www.capital.fr/economie-politique/aides-sociales-david-lisnard-veut-une-allocation-unique-plafonnee-les-trois-cas-ou-il-couperait-les-versements-1532967",
+            "media": "Capital",
+            "date": "2026-12-30"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "La mesure ne peut pas être évaluée en l'état : Capital relève que ni le taux du plafond, ni la liste des aides fusionnées, ni les économies attendues ne sont publiés. Son effet sur les ménages dépend entièrement de ces paramètres. Aucune vérification indépendante ne figure parmi les sources consultées au 31 décembre 2026.",
+          "sources": [
+            {
+              "titre": "Aides sociales : David Lisnard veut «une allocation unique plafonnée», les trois cas où il couperait les versements",
+              "url": "https://www.capital.fr/economie-politique/aides-sociales-david-lisnard-veut-une-allocation-unique-plafonnee-les-trois-cas-ou-il-couperait-les-versements-1532967",
+              "media": "Capital",
+              "date": "2026-12-30"
+            }
+          ]
+        }
+      },
+      {
+        "id": "parents-payeurs-degradations-mineurs",
+        "theme": "securite-justice",
+        "type": "proposition",
+        "titre": "Faire payer aux parents les dégradations commises par leurs enfants mineurs",
+        "description": "Après une dégradation commise par un mineur, « les parents solvables devront payer » ; pour les autres, la somme serait retenue sur les aides sociales du foyer (meeting de Saint-Raphaël, 3 juillet 2026, et site de campagne).",
+        "chiffres": [
+          "Plafond des sommes et allocations concernées : non précisés"
+        ],
+        "date": "2026-07-03",
+        "sources": [
+          {
+            "titre": "Casse des mineurs : «les parents solvables devront payer», prévient David Lisnard, ou leurs aides seront amputées",
+            "url": "https://www.capital.fr/economie-politique/casse-des-mineurs-les-parents-solvables-devront-payer-previent-david-lisnard-ou-leurs-aides-seront-amputees-1532970",
+            "media": "Capital",
+            "date": "2026-12-30"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Le principe existe déjà en partie : le Code civil rend les parents civilement responsables des dommages causés par leurs enfants mineurs. La nouveauté serait la retenue sur les prestations sociales. Capital note que ni le plafond des sommes réclamées, ni la liste des allocations concernées, ni l'âge visé ne sont précisés.",
+          "sources": [
+            {
+              "titre": "Casse des mineurs : «les parents solvables devront payer», prévient David Lisnard, ou leurs aides seront amputées",
+              "url": "https://www.capital.fr/economie-politique/casse-des-mineurs-les-parents-solvables-devront-payer-previent-david-lisnard-ou-leurs-aides-seront-amputees-1532970",
+              "media": "Capital",
+              "date": "2026-12-30"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-30"
+  "derniereMiseAJour": "2026-12-31"
 }

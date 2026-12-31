@@ -8,9 +8,15 @@
   "couleur": "#D8232A",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Candidature validée par une consultation des militants du PCF du 3 au 6 septembre 2026 (72,06 % de votes favorables, environ 24 000 votants selon le parti), puis annoncée le dimanche 6 septembre 2026 au journal de 20 heures de TF1. En juillet 2026, la conférence nationale du PCF avait proposé son nom à une large majorité. Candidature autonome, en dehors de la primaire PS-Place publique et malgré les critiques de La France insoumise. Le 5 novembre 2026, neuf des dix-sept députés du groupe Gauche démocrate et républicaine (GDR), dont son président Stéphane Peu, ont annoncé soutenir Jean-Luc Mélenchon plutôt que lui (quatre députés communistes et cinq ultramarins selon LCP ; trois membres du PCF selon l'AFP). Le 7 novembre, le conseil national du PCF a indiqué que « celui ou celle qui fait ce choix se met de lui-même en dehors du parti et de ses instances » : ces élus restent adhérents mais ne siègent plus dans les instances du parti. Le 8 novembre, sur ICI et franceinfo, Fabien Roussel a confirmé sa candidature (« Oui, nous irons jusqu'au bout »), en regrettant ces défections, apprises selon lui « par la presse » de manière « très inélégante » (« Ce n'est pas une hémorragie, ils sont trois »). Il était alors crédité de 2 à 3 % des intentions de vote selon l'AFP. Le 10 novembre, Stéphane Peu a annoncé que le groupe GDR, qui « abrite en son sein au moins quatre positions différentes sur l'élection présidentielle », ne parlerait plus de la présidentielle dans l'hémicycle ni lors de sa conférence de presse hebdomadaire.",
+    "texte": "Candidature validée par une consultation des militants du PCF du 3 au 6 septembre 2026 (72,06 % de votes favorables, environ 24 000 votants selon le parti), puis annoncée le dimanche 6 septembre 2026 au journal de 20 heures de TF1. En juillet 2026, la conférence nationale du PCF avait proposé son nom à une large majorité. Candidature autonome, en dehors de la primaire PS-Place publique et malgré les critiques de La France insoumise. Le 5 novembre 2026, neuf des dix-sept députés du groupe Gauche démocrate et républicaine (GDR), dont son président Stéphane Peu, ont annoncé soutenir Jean-Luc Mélenchon plutôt que lui (quatre députés communistes et cinq ultramarins selon LCP ; trois membres du PCF selon l'AFP). Le 7 novembre, le conseil national du PCF a indiqué que « celui ou celle qui fait ce choix se met de lui-même en dehors du parti et de ses instances » : ces élus restent adhérents mais ne siègent plus dans les instances du parti. Le 8 novembre, sur ICI et franceinfo, Fabien Roussel a confirmé sa candidature (« Oui, nous irons jusqu'au bout »), en regrettant ces défections, apprises selon lui « par la presse » de manière « très inélégante » (« Ce n'est pas une hémorragie, ils sont trois »). Il était alors crédité de 2 à 3 % des intentions de vote selon l'AFP. Le 10 novembre, Stéphane Peu a annoncé que le groupe GDR, qui « abrite en son sein au moins quatre positions différentes sur l'élection présidentielle », ne parlerait plus de la présidentielle dans l'hémicycle ni lors de sa conférence de presse hebdomadaire. Le 31 décembre, son directeur de campagne, Ian Brossat, assure qu'« il y aura bien un bulletin de vote Fabien Roussel au premier tour » et se dit confiant sur les 500 parrainages, sans donner de décompte.",
     "date": "2026-09-06",
     "sources": [
+      {
+        "titre": "\"Il y aura bien un bulletin de vote Fabien Roussel au premier tour\" de la présidentielle, assure Ian Brossat",
+        "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/il-y-aura-bien-un-bulletin-de-vote-fabien-roussel-au-premier-tour-assure-ian-brossat-directeur-de-campagne-du-communiste_8351018.html",
+        "media": "franceinfo",
+        "date": "2026-12-31"
+      },
       {
         "titre": "Présidentielle 2027 : Fabien Roussel officialise sa candidature avec le PCF",
         "url": "https://www.france24.com/fr/france/20260906-pr%C3%A9sidentielle-2027-fabien-roussel-officialise-sa-candidature-avec-le-pcf",
@@ -1118,5 +1124,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-26"
+  "derniereMiseAJour": "2026-12-31"
 }

@@ -1,6 +1,6 @@
 {
   "id": "raphael-glucksmann",
-  "derniereMiseAJour": "2026-12-28",
+  "derniereMiseAJour": "2026-12-31",
   "resume": "Raphaël Glucksmann défend une Europe fédérale et puissante, dotée d'une défense commune financée par l'emprunt, et une ligne de fermeté envers la Russie et la Chine. Il s'oppose à Donald Trump tout en restant attaché à l'alliance avec les États-Unis, selon l'analyse de l'IRIS (juillet 2026).",
   "axes": {
     "europe": {
@@ -84,9 +84,21 @@
     "russie": {
       "position": 2,
       "titre": "Fermeté et saisie des avoirs russes gelés",
-      "resume": "En 2024, il présente la guerre de Poutine comme visant « l'Europe elle-même », critique le veto hongrois sur les sanctions et dénonce le refus de saisir les « 206 milliards d'avoirs publics russes gelés ». L'IRIS (2026) résume sa ligne comme une fermeté face à la Russie. Le 18 décembre 2026, il redemande la saisie des 210 milliards d'euros d'avoirs publics russes gelés. Le 25 décembre 2026, après la destruction en Finlande d'un engin identifié comme un probable missile russe, il appelle à être « intraitables » et redemande la saisie de ces avoirs. Le 27 décembre, il estime que la France « ne peut pas se donner à des candidats qui la soumettront à Poutine », allusion à Marine Le Pen et Jean-Luc Mélenchon selon BFMTV.",
-      "date": "2026-12-27",
+      "resume": "En 2024, il présente la guerre de Poutine comme visant « l'Europe elle-même », critique le veto hongrois sur les sanctions et dénonce le refus de saisir les « 206 milliards d'avoirs publics russes gelés ». L'IRIS (2026) résume sa ligne comme une fermeté face à la Russie. Le 18 décembre 2026, il redemande la saisie des 210 milliards d'euros d'avoirs publics russes gelés. Le 25 décembre 2026, après la destruction en Finlande d'un engin identifié comme un probable missile russe, il appelle à être « intraitables » et redemande la saisie de ces avoirs. Le 27 décembre, il estime que la France « ne peut pas se donner à des candidats qui la soumettront à Poutine », allusion à Marine Le Pen et Jean-Luc Mélenchon selon BFMTV. Le 30 décembre, il reproche aux dirigeants européens leur « passivité » et juge que Vladimir Poutine « ne comprend que le langage de la force » ; un déplacement en Estonie, à Tallinn et Narva, est annoncé du 2 au 4 janvier 2027.",
+      "date": "2026-12-30",
       "sources": [
+        {
+          "titre": "« Le langage de la force » : Glucksmann presse les Européens d'agir face à Poutine",
+          "url": "https://entrevue.fr/politique/le-langage-de-la-force-glucksmann-presse-les-europeens-dagir-face-a-poutine/",
+          "media": "Entrevue (d'après Le Parisien et La Dépêche)",
+          "date": "2026-12-31"
+        },
+        {
+          "titre": "REPLAY. Présidentielle 2027 : le Conseil constitutionnel valide l'essentiel du budget de l'Etat pour 2027",
+          "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
+          "media": "La Dépêche",
+          "date": "2026-12-30"
+        },
         {
           "titre": "Présidentielle: Raphaël Glucksmann met en garde contre les candidats qui veulent \"soumettre\" la France à Vladimir Poutine",
           "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-raphael-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-vladimir-poutine_AD-202612270263.html",

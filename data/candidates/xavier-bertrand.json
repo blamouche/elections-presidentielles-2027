@@ -8,9 +8,15 @@
   "couleur": "#0066CC",
   "statutCandidature": "potentiel",
   "candidature": {
-    "texte": "Xavier Bertrand a dit le 27 août 2026, à l'université d'été du Medef, qu'il serait candidat (« Je le serai »), tout en précisant que « le moment n'est pas venu » de se déclarer officiellement. Il a annoncé qu'il se présenterait « en candidat indépendant », sans passer par Les Républicains, dont le candidat est Bruno Retailleau, et refuse toute primaire de la droite et du centre. Il prévoit une déclaration officielle d'ici la fin de l'année 2026 ; au 10 novembre 2026, LCP le classe encore parmi les candidats potentiels, une annonce étant attendue « d'ici la fin de l'année ». Mi-décembre 2026, il a repoussé cette annonce à janvier 2027, selon RTL, qui l'explique par la montée de David Lisnard dans les sondages. Le 7 décembre, il avait jugé que se déclarer alors comme « le candidat de plus » serait « une erreur ». Au 22 décembre, TF1 Info le comptait toujours parmi les candidats potentiels non officialisés. Le 29 décembre 2026, Marc Fesneau (MoDem) n'a pas écarté un soutien de son parti à sa candidature, dans l'attente d'« une solution » avant fin janvier.",
+    "texte": "Xavier Bertrand a dit le 27 août 2026, à l'université d'été du Medef, qu'il serait candidat (« Je le serai »), tout en précisant que « le moment n'est pas venu » de se déclarer officiellement. Il a annoncé qu'il se présenterait « en candidat indépendant », sans passer par Les Républicains, dont le candidat est Bruno Retailleau, et refuse toute primaire de la droite et du centre. Il prévoit une déclaration officielle d'ici la fin de l'année 2026 ; au 10 novembre 2026, LCP le classe encore parmi les candidats potentiels, une annonce étant attendue « d'ici la fin de l'année ». Mi-décembre 2026, il a repoussé cette annonce à janvier 2027, selon RTL, qui l'explique par la montée de David Lisnard dans les sondages. Le 7 décembre, il avait jugé que se déclarer alors comme « le candidat de plus » serait « une erreur ». Au 22 décembre, TF1 Info le comptait toujours parmi les candidats potentiels non officialisés. Le 29 décembre 2026, Marc Fesneau (MoDem) n'a pas écarté un soutien de son parti à sa candidature, dans l'attente d'« une solution » avant fin janvier. Au Figaro, le 30 décembre, il assure que « les jeux ne sont pas faits », sans donner de date.",
     "date": "2026-08-27",
     "sources": [
+      {
+        "titre": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
+        "url": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230",
+        "media": "Le Figaro",
+        "date": "2026-12-30"
+      },
       {
         "titre": "Qui le Modem va-t-il soutenir à la présidentielle? Marc Fesneau espère une \"solution\" \"dans le mois de janvier\" et n'écarte pas les options Xavier Bertrand et François Hollande",
         "url": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html",
@@ -996,5 +1002,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-30"
+  "derniereMiseAJour": "2026-12-31"
 }

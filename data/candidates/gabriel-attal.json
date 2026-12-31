@@ -1625,8 +1625,71 @@
             }
           ]
         }
+      },
+      {
+        "id": "pause-fiscalite-tabac-cinq-ans",
+        "theme": "economie-fiscalite",
+        "type": "proposition",
+        "titre": "Geler la hausse de la fiscalité du tabac pendant cinq ans",
+        "description": "Dans un courrier aux buralistes daté du 11 décembre et publié le 30 décembre 2026, il propose « une pause sur toute trajectoire de hausse de la fiscalité sur le tabac pendant 5 ans », au motif que « le trafic de contrebande explose », avec davantage de contrôles douaniers et policiers. Sa cosignataire, Sandra Diniz, souhaite aussi affecter une plus grande part des taxes à la prévention du cancer.",
+        "chiffres": [
+          "Durée : 5 ans",
+          "Effet sur les recettes et sur la consommation : non chiffré"
+        ],
+        "date": "2026-12-11",
+        "sources": [
+          {
+            "titre": "Gabriel Attal et Sandra Diniz s'adressent aux buralistes",
+            "url": "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz",
+            "media": "Site de campagne de Gabriel Attal",
+            "date": "2026-12-30"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Le courrier n'apporte ni donnée ni source sur l'évolution de la contrebande, et ne chiffre pas l'effet d'un gel sur les recettes publiques ou sur la consommation de tabac. Aucune vérification indépendante ne figure parmi les sources consultées au 31 décembre 2026.",
+          "sources": [
+            {
+              "titre": "Gabriel Attal et Sandra Diniz s'adressent aux buralistes",
+              "url": "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz",
+              "media": "Site de campagne de Gabriel Attal",
+              "date": "2026-12-30"
+            }
+          ]
+        }
+      },
+      {
+        "id": "commerces-1er-mai-dimanche-auto-tpe",
+        "theme": "emploi-travail",
+        "type": "proposition",
+        "titre": "Autoriser le travail volontaire le 1er mai et le dimanche, créer un statut « Auto-TPE »",
+        "description": "Dans un courrier aux commerçants publié le 26 décembre 2026, il propose d'autoriser le travail le 1er mai et le dimanche « avec une rémunération majorée, sur la base du volontariat et sans aucune sanction en cas de refus », et de créer un statut « Auto-TPE » pour embaucher un premier salarié. Il promet aussi un « répit fiscal » aux patrons de TPE et PME : pas de contrôle en août, droit à l'erreur, une même pièce jamais demandée deux fois.",
+        "chiffres": [
+          "Taux de majoration : non précisé"
+        ],
+        "date": "2026-12-11",
+        "sources": [
+          {
+            "titre": "Gabriel Attal et Sandra Diniz s'adressent aux commerçants",
+            "url": "https://attalpresident.fr/actualites/commercants-courrier-gabriel-attal-sandra-diniz",
+            "media": "Site de campagne de Gabriel Attal",
+            "date": "2026-12-26"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Le courrier ne précise ni le taux de majoration, ni les commerces concernés, ni les modalités du statut « Auto-TPE ». Aucune vérification indépendante ne figure parmi les sources consultées au 31 décembre 2026.",
+          "sources": [
+            {
+              "titre": "Gabriel Attal et Sandra Diniz s'adressent aux commerçants",
+              "url": "https://attalpresident.fr/actualites/commercants-courrier-gabriel-attal-sandra-diniz",
+              "media": "Site de campagne de Gabriel Attal",
+              "date": "2026-12-26"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-30"
+  "derniereMiseAJour": "2026-12-31"
 }

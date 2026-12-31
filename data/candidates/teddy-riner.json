@@ -865,10 +865,16 @@
         "theme": "securite-justice",
         "type": "proposition",
         "titre": "Narcotrafic : tracer l'argent et renforcer les contrôles aux frontières",
-        "description": "S'attaquer aux narcotrafiquants « au portefeuille » en renforçant les outils de traçage de l'argent, et renforcer les contrôles dans les airs, en mer et sur terre avec des scanners et des drones, pour faire reculer la violence et le trafic d'armes outre-mer.",
+        "description": "S'attaquer aux narcotrafiquants « au portefeuille » en renforçant les outils de traçage de l'argent, et renforcer les contrôles dans les airs, en mer et sur terre avec des scanners et des drones, pour faire reculer la violence et le trafic d'armes outre-mer. Le 29 décembre en Guyane, il demande de « sécuriser immédiatement les frontières » par des moyens terrestres, maritimes et aériens, et de négocier avec les pays voisins.",
         "chiffres": [],
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "sources": [
+          {
+            "titre": "Teddy Riner en Guyane : sécurité, économie et développement au cœur de son programme présidentiel",
+            "url": "https://la1ere.franceinfo.fr/guyane/contenu-sans-titre-30-12-2026-1771862.html",
+            "media": "Guyane La 1ère",
+            "date": "2026-12-30"
+          },
           {
             "titre": "Teddy Riner en Martinique : vie chère, sécurité, jeunesse… le candidat à l'élection présidentielle détaille son programme",
             "url": "https://la1ere.franceinfo.fr/martinique/teddy-riner-en-martinique-vie-chere-securite-jeunesse-le-candidat-a-l-election-presidentielle-detaille-son-programme-1771433.html",
@@ -922,8 +928,39 @@
           "analyse": "Aucune vérification indépendante n'a été trouvée au 29 décembre 2026. Le candidat ne précise ni les filières, ni les lieux, ni le coût, ni le financement.",
           "sources": []
         }
+      },
+      {
+        "id": "fonds-developpement-outre-mer-mines",
+        "theme": "territoires-services-publics",
+        "type": "proposition",
+        "titre": "Créer un fonds de développement réservé à l'outre-mer et soutenir une activité minière légale",
+        "description": "Le 29 décembre 2026 sur Guyane La 1ère, il propose un « fonds de développement dédié uniquement aux territoires ultramarins » pour faciliter le financement des entreprises. Interrogé sur une activité minière légale face à l'orpaillage clandestin, il s'y dit favorable, comme à la mobilisation de moyens pour le pétrole.",
+        "chiffres": [
+          "Montant et financement du fonds : non précisés"
+        ],
+        "date": "2026-12-29",
+        "sources": [
+          {
+            "titre": "Teddy Riner en Guyane : sécurité, économie et développement au cœur de son programme présidentiel",
+            "url": "https://la1ere.franceinfo.fr/guyane/contenu-sans-titre-30-12-2026-1771862.html",
+            "media": "Guyane La 1ère",
+            "date": "2026-12-30"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "Le candidat ne donne ni montant, ni mode de financement, ni règles d'attribution pour ce fonds, et n'indique pas quels garde-fous environnementaux encadreraient l'activité minière. Aucune vérification indépendante ne figure parmi les sources consultées au 31 décembre 2026.",
+          "sources": [
+            {
+              "titre": "Teddy Riner en Guyane : sécurité, économie et développement au cœur de son programme présidentiel",
+              "url": "https://la1ere.franceinfo.fr/guyane/contenu-sans-titre-30-12-2026-1771862.html",
+              "media": "Guyane La 1ère",
+              "date": "2026-12-30"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-30"
+  "derniereMiseAJour": "2026-12-31"
 }

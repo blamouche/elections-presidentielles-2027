@@ -1851,8 +1851,55 @@
             }
           ]
         }
+      },
+      {
+        "id": "renationaliser-sncf-refus-concurrence",
+        "theme": "territoires-services-publics",
+        "type": "proposition",
+        "titre": "« Renationaliser » la SNCF et refuser la mise en concurrence des lignes",
+        "description": "« Nous renationaliserons la Société nationale des chemins de fer français (SNCF) et refuserons la mise en concurrence des lignes de transport », écrit la députée LFI Clémence Guetté, responsable du programme. Le programme prévoit aussi de relancer Fret SNCF.",
+        "chiffres": [],
+        "date": "2026-12-30",
+        "sources": [
+          {
+            "titre": "REPLAY. Présidentielle 2027 : le Conseil constitutionnel valide l'essentiel du budget de l'Etat pour 2027",
+            "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
+            "media": "La Dépêche",
+            "date": "2026-12-30"
+          },
+          {
+            "titre": "Nationalisations : la liste des entreprises visées par le programme de Mélenchon",
+            "url": "https://lessentieldeleco.fr/9789-nationalisations-la-liste-des-entreprises-visees-par-le-programme-de-melenchon/",
+            "media": "L'Essentiel de l'Éco",
+            "date": "2026-11-26"
+          }
+        ],
+        "factCheck": {
+          "verdict": "trompeur",
+          "analyse": "Le mot « renationaliser » prête à confusion : la loi de 2018 prévoit que le capital de la SNCF est intégralement détenu par l'État et ne peut pas être cédé. La portée réelle de la mesure est le refus de la concurrence. Il se heurterait au droit en vigueur : selon la commission des finances du Sénat, toute convention TER arrivant à échéance doit être mise en concurrence depuis décembre 2023, avec des dérogations temporaires permises par le droit européen.",
+          "sources": [
+            {
+              "titre": "Nouveau pacte ferroviaire : texte définitif de la loi",
+              "url": "https://www.senat.fr/leg/tas17-123.html",
+              "media": "Sénat",
+              "date": "2018-06"
+            },
+            {
+              "titre": "Nationalisations : la liste des entreprises visées par le programme de Mélenchon",
+              "url": "https://lessentieldeleco.fr/9789-nationalisations-la-liste-des-entreprises-visees-par-le-programme-de-melenchon/",
+              "media": "L'Essentiel de l'Éco",
+              "date": "2026-11-26"
+            },
+            {
+              "titre": "Contrôle budgétaire sur l'ouverture à la concurrence ferroviaire : l'essentiel",
+              "url": "https://www.senat.fr/fileadmin/cru-1778089154/Commissions/Finances/2025-2026/Controles/Controle_concurrence_ferroviaire__essentiel_post_commission.pdf",
+              "media": "Sénat, commission des finances",
+              "date": "2026"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-30"
+  "derniereMiseAJour": "2026-12-31"
 }

@@ -1219,15 +1219,22 @@
         "theme": "pouvoir-achat-social",
         "type": "proposition",
         "titre": "TVA à 5,5 % sur l'électricité, le gaz et les carburants",
-        "description": "Ramener la TVA de 20 % à 5,5 % sur l'électricité, le gaz et les carburants. Le contre-budget RN chiffre la mesure à environ 11 Md€ (10,96 Md€), Jordan Bardella a évoqué 12 Md€.",
+        "description": "Ramener la TVA de 20 % à 5,5 % sur l'électricité, le gaz et les carburants. Le contre-budget RN chiffre la mesure à environ 11 Md€ (10,96 Md€), Jordan Bardella a évoqué 12 Md€. Le 29 décembre 2026, Aleksandar Nikolic, porte-parole du RN, en fait la première mesure « dès le lendemain de l'élection » et avance « plus de 300 euros par an » d'économies pour des ménages ruraux faisant deux pleins par mois.",
         "chiffres": [
           "Taux : de 20 % à 5,5 %",
           "Coût selon le RN : 10,96 Md€ (contre-budget) ; 12 Md€ (Jordan Bardella)",
           "Coût selon Bercy : 17 Md€ (baisse de TVA et de TICPE)",
-          "Coût estimé par Gabriel Attal (cité par l'AFP) : 12 à 15 Md€"
+          "Coût estimé par Gabriel Attal (cité par l'AFP) : 12 à 15 Md€",
+          "Gain avancé par le RN : plus de 300 € par an pour un ménage rural (deux pleins par mois, électricité et fioul)"
         ],
-        "date": "2026-10-06",
+        "date": "2026-12-29",
         "sources": [
+          {
+            "titre": "«Plus de 300 euros d'économie par an» sur l'énergie : ce que le parti de Marine Le Pen promet aux ménages ruraux",
+            "url": "https://www.capital.fr/economie-politique/plus-de-300-euros-d-economie-par-an-sur-l-energie-ce-que-le-parti-de-marine-le-pen-promet-aux-menages-ruraux-1532983",
+            "media": "Capital",
+            "date": "2026-12-31"
+          },
           {
             "titre": "Marine Le Pen a présenté son \"contre-budget\" pour dégager 140 milliards d'euros d'économies",
             "url": "https://www.planet.fr/marine-le-pen-a-presente-son-contre-budget-pour-degager-140-milliards-deuros-deconomies.2999682.817022.html",
@@ -1243,7 +1250,7 @@
         ],
         "factCheck": {
           "verdict": "trompeur",
-          "analyse": "Droit européen : la directive TVA de 2006 révisée en 2022 autorise des taux réduits pour l'électricité et le gaz, mais pas pour les carburants ; le ministère chargé des Comptes publics indique que « l'application des taux réduits de TVA est interdite pour les carburants et les combustibles », ce qui rend illégale une baisse unilatérale sur les carburants sans modification du droit de l'UE. Coût : les estimations divergent selon le périmètre (Bercy 17 Md€ avec la TICPE, Gabriel Attal, cité par l'AFP, 12 à 15 Md€) ; l'Institut Montaigne chiffrait en 2022 une mesure comparable (carburants, électricité, gaz, fioul) entre 8,2 et 12,4 Md€/an et 11,3 Md€ en 2024, si bien que le chiffrage du RN (environ 11 Md€) se situe dans le bas de la fourchette. La partie électricité-gaz est faisable, la partie carburants ne l'est pas en l'état du droit.",
+          "analyse": "Droit européen : la directive TVA de 2006 révisée en 2022 autorise des taux réduits pour l'électricité et le gaz, mais pas pour les carburants ; le ministère chargé des Comptes publics indique que « l'application des taux réduits de TVA est interdite pour les carburants et les combustibles », ce qui rend illégale une baisse unilatérale sur les carburants sans modification du droit de l'UE. Coût : les estimations divergent selon le périmètre (Bercy 17 Md€ avec la TICPE, Gabriel Attal, cité par l'AFP, 12 à 15 Md€) ; l'Institut Montaigne chiffrait en 2022 une mesure comparable (carburants, électricité, gaz, fioul) entre 8,2 et 12,4 Md€/an et 11,3 Md€ en 2024, si bien que le chiffrage du RN (environ 11 Md€) se situe dans le bas de la fourchette. La partie électricité-gaz est faisable, la partie carburants ne l'est pas en l'état du droit. Gain de « plus de 300 euros » : l'ordre de grandeur est plausible si la baisse est entièrement répercutée. D'après notre calcul, deux pleins de 50 litres par mois aux prix moyens du 25 décembre 2026 (1,90 € le SP95-E10, 1,95 € le gazole) représenteraient environ 275 à 285 € d'économie par an, auxquels s'ajouterait l'électricité ou le fioul. Mais l'essentiel de ce gain vient des carburants, la partie contraire au droit européen.",
           "sources": [
             {
               "titre": "Baisser la TVA sur les carburants à 5,5%, une idée contraire au droit européen",
@@ -1268,6 +1275,18 @@
               "url": "https://www.connaissancedesenergies.org/afp/la-campagne-dattal-et-de-philippe-percutee-par-la-crise-des-carburants-260922",
               "media": "Connaissance des Énergies (AFP)",
               "date": "2026-09-22"
+            },
+            {
+              "titre": "«Plus de 300 euros d'économie par an» sur l'énergie : ce que le parti de Marine Le Pen promet aux ménages ruraux",
+              "url": "https://www.capital.fr/economie-politique/plus-de-300-euros-d-economie-par-an-sur-l-energie-ce-que-le-parti-de-marine-le-pen-promet-aux-menages-ruraux-1532983",
+              "media": "Capital",
+              "date": "2026-12-31"
+            },
+            {
+              "titre": "Gazole à 1,95 €/L, SP95 à 1,97 €/L en moyenne : Leclerc ne voit pas de retour aux prix d'avant-crise",
+              "url": "https://www.itransports.fr/gazole-1-95-sp95-1-97-leclerc-prix-avant-crise",
+              "media": "iTransports",
+              "date": "2026-12-25"
             }
           ]
         }
@@ -2082,8 +2101,47 @@
             }
           ]
         }
+      },
+      {
+        "id": "hausse-salaires-10-pourcent-exoneree",
+        "theme": "emploi-travail",
+        "type": "declaration-chiffree",
+        "titre": "Exonérer de cotisations patronales les hausses de salaire de 10 %",
+        "description": "Le 29 décembre 2026 sur franceinfo, Aleksandar Nikolic, porte-parole du RN, annonce que les salaires pourront « augmenter sans que ça coûte aux entreprises, avec une augmentation de 10 % des salaires, sans qu'il y ait de cotisations patronales sur cette augmentation », soit selon lui « plus de 3 000 euros au bout d'un an ».",
+        "chiffres": [
+          "Hausse de salaire visée : 10 %",
+          "Gain avancé : plus de 3 000 € par an",
+          "Financement : non détaillé"
+        ],
+        "date": "2026-12-29",
+        "sources": [
+          {
+            "titre": "«Plus de 300 euros d'économie par an» sur l'énergie : ce que le parti de Marine Le Pen promet aux ménages ruraux",
+            "url": "https://www.capital.fr/economie-politique/plus-de-300-euros-d-economie-par-an-sur-l-energie-ce-que-le-parti-de-marine-le-pen-promet-aux-menages-ruraux-1532983",
+            "media": "Capital",
+            "date": "2026-12-31"
+          }
+        ],
+        "factCheck": {
+          "verdict": "trompeur",
+          "analyse": "La hausse ne serait pas gratuite pour l'entreprise : l'exonération supprimerait les cotisations patronales sur l'augmentation, mais l'employeur paierait l'augmentation elle-même. Le porte-parole ne précise ni les salaires concernés, ni si le gain est brut ou net. En net, 10 % ne dépassent 3 000 € par an qu'à partir de 2 500 € par mois : c'est vrai au salaire moyen du privé (2 797 € en 2025, soit environ 3 360 €), pas au salaire médian (2 238 €, soit environ 2 690 €). Calculs effectués par nos soins à partir des données de l'Insee.",
+          "sources": [
+            {
+              "titre": "«Plus de 300 euros d'économie par an» sur l'énergie : ce que le parti de Marine Le Pen promet aux ménages ruraux",
+              "url": "https://www.capital.fr/economie-politique/plus-de-300-euros-d-economie-par-an-sur-l-energie-ce-que-le-parti-de-marine-le-pen-promet-aux-menages-ruraux-1532983",
+              "media": "Capital",
+              "date": "2026-12-31"
+            },
+            {
+              "titre": "Les salaires dans le secteur privé en 2025 - Insee Première n° 2132",
+              "url": "https://www.insee.fr/fr/statistiques/9087193",
+              "media": "Insee",
+              "date": "2026-10"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-30"
+  "derniereMiseAJour": "2026-12-31"
 }

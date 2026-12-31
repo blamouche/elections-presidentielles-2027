@@ -1,7 +1,291 @@
 {
-  "miseAJour": "2026-12-30",
-  "periode": "2026-11-01/2026-12-30",
+  "miseAJour": "2026-12-31",
+  "periode": "2026-11-01/2026-12-31",
   "items": [
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "fabien-roussel",
+        "jean-luc-melenchon"
+      ],
+      "categorie": "candidature",
+      "titre": "« Il y aura bien un bulletin de vote Fabien Roussel au premier tour », assure Ian Brossat, qui oppose le nucléaire à Jean-Luc Mélenchon",
+      "sources": [
+        {
+          "titre": "\"Il y aura bien un bulletin de vote Fabien Roussel au premier tour\" de la présidentielle, assure Ian Brossat",
+          "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/il-y-aura-bien-un-bulletin-de-vote-fabien-roussel-au-premier-tour-assure-ian-brossat-directeur-de-campagne-du-communiste_8351018.html",
+          "media": "franceinfo",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "marine-le-pen",
+        "david-lisnard"
+      ],
+      "categorie": "sondage",
+      "titre": "Odoxa pour Le Figaro : 88 % des Français jugent 2026 mauvaise pour la France ; Le Pen et Lisnard cités pour inverser la tendance",
+      "sources": [
+        {
+          "titre": "Après une «mauvaise» année 2026, les Français comptent sur Marine Le Pen ou David Lisnard pour inverser la tendance en 2027",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/sondages/apres-une-mauvaise-annee-2026-les-francais-comptent-sur-marine-le-pen-ou-david-lisnard-pour-inverser-la-tendance-en-2027-20261231",
+          "media": "Le Figaro (Odoxa-Backbone)",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "franceinfo : rien ne permet d'affirmer que le baromètre Ifop surreprésente l'extrême droite, contrairement à ce que dit Antoine Léaument (LFI)",
+      "sources": [
+        {
+          "titre": "Vrai ou faux. Le baromètre Ifop des personnalités préférées des Français est-il \"très orienté à l'extrême droite\", comme l'affirme LFI ?",
+          "url": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-le-barometre-ifop-des-personnalites-preferees-des-francais-est-il-tres-oriente-a-l-extreme-droite-comme-l-affirme-lfi_8314845.html",
+          "media": "franceinfo",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "Passation anticipée réclamée par le RN : juridiquement possible par accord, mais l'entourage d'Emmanuel Macron l'écarte",
+      "sources": [
+        {
+          "titre": "\"Qu'il parte vite\" : le Rassemblement national souhaite réduire le délai entre le second tour de la présidentielle et la passation de pouvoir",
+          "url": "https://www.franceinfo.fr/elections/qu-il-parte-vite-le-rassemblement-national-souhaite-reduire-le-delai-entre-le-second-tour-de-la-presidentielle-et-la-passation-de-pouvoir_8350523.html",
+          "media": "franceinfo",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "L'équipe d'Édouard Philippe fournit à ses militants « Le Mur libre », un outil de visuels et vidéos pour les réseaux sociaux",
+      "sources": [
+        {
+          "titre": "INFO RTL - \"Le Mur libre\" : comment Édouard Philippe veut relancer sa campagne à la présidentielle sur les réseaux sociaux",
+          "url": "https://www.rtl.fr/actu/politique/info-rtl-le-mur-libre-comment-edouard-philippe-veut-relancer-sa-campagne-a-la-presidentielle-sur-les-reseaux-sociaux-7900712072",
+          "media": "RTL",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "Sylvain Maillard (Renaissance) attend de janvier une clarification à droite et au centre et ne désigne pas de favori",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 sur CNEWS et Europe 1 : Sylvain Maillard voit janvier comme le mois des choix",
+          "url": "https://www.politiquematin.fr/sylvain-maillard-cnews-europe-1-presidentielle-31-decembre-2026",
+          "media": "PolitiqueMatin",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "autre",
+      "titre": "Jean-Luc Mélenchon s'insurge contre la nomination de Didier Lallement à la commission des émeutes et laisse entendre qu'il le révoquerait",
+      "sources": [
+        {
+          "titre": "« Le boucher des Gilets jaunes » : la nomination de Didier Lallement à la commission des émeutes fait bondir Jean-Luc Mélenchon",
+          "url": "https://www.lopinion.fr/politique/le-boucher-des-gilets-jaunes-la-nomination-de-didier-lallement-a-la-commission-des-emeutes-fait-bondir-jean-luc-melenchon",
+          "media": "L'Opinion",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "international",
+      "titre": "Raphaël Glucksmann appelle à « agir » face à Vladimir Poutine ; il est attendu en Estonie du 2 au 4 janvier",
+      "sources": [
+        {
+          "titre": "REPLAY. Présidentielle 2027 : le Conseil constitutionnel valide l'essentiel du budget de l'Etat pour 2027",
+          "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
+          "media": "La Dépêche",
+          "date": "2026-12-30"
+        },
+        {
+          "titre": "« Le langage de la force » : Glucksmann presse les Européens d'agir face à Poutine",
+          "url": "https://entrevue.fr/politique/le-langage-de-la-force-glucksmann-presse-les-europeens-dagir-face-a-poutine/",
+          "media": "Entrevue (d'après Le Parisien et La Dépêche)",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "programme",
+      "titre": "LFI rappelle vouloir « renationaliser » la SNCF, dont l'État détient déjà tout le capital, et refuser la concurrence sur les lignes",
+      "sources": [
+        {
+          "titre": "REPLAY. Présidentielle 2027 : le Conseil constitutionnel valide l'essentiel du budget de l'Etat pour 2027",
+          "url": "https://www.ladepeche.fr/2026/12/30/direct-presidentielle-2027-emmanuel-macron-va-faire-le-bilan-de-ses-deux-mandats-ce-jeudi-13724893.php",
+          "media": "La Dépêche",
+          "date": "2026-12-30"
+        },
+        {
+          "titre": "Nationalisations : la liste des entreprises visées par le programme de Mélenchon",
+          "url": "https://lessentieldeleco.fr/9789-nationalisations-la-liste-des-entreprises-visees-par-le-programme-de-melenchon/",
+          "media": "L'Essentiel de l'Éco",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Aides sociales : Capital détaille l'allocation unique plafonnée de David Lisnard, dont le plafond n'est pas chiffré",
+      "sources": [
+        {
+          "titre": "Aides sociales : David Lisnard veut «une allocation unique plafonnée», les trois cas où il couperait les versements",
+          "url": "https://www.capital.fr/economie-politique/aides-sociales-david-lisnard-veut-une-allocation-unique-plafonnee-les-trois-cas-ou-il-couperait-les-versements-1532967",
+          "media": "Capital",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Dégradations commises par des mineurs : David Lisnard ferait payer les parents, au besoin par une retenue sur leurs aides",
+      "sources": [
+        {
+          "titre": "Casse des mineurs : «les parents solvables devront payer», prévient David Lisnard, ou leurs aides seront amputées",
+          "url": "https://www.capital.fr/economie-politique/casse-des-mineurs-les-parents-solvables-devront-payer-previent-david-lisnard-ou-leurs-aides-seront-amputees-1532970",
+          "media": "Capital",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "david-lisnard",
+        "eric-zemmour"
+      ],
+      "categorie": "ralliement",
+      "titre": "Guillaume Kasbarian ne « fixe pas de frontière » aux ralliements à David Lisnard, mais maintient le refus d'une alliance liée à l'AfD",
+      "sources": [
+        {
+          "titre": "\"Je ne fixe pas de frontière\": Guillaume Kasbarian, soutien de David Lisnard, précise sa position sur un rapprochement avec Sarah Knafo",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/je-ne-fixe-pas-de-frontiere-guillaume-kasbarian-soutien-de-david-lisnard-precise-sa-position-sur-un-rapprochement-avec-sarah-knafo_AV-202612300527.html",
+          "media": "BFMTV",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "xavier-bertrand"
+      ],
+      "categorie": "candidature",
+      "titre": "« Les jeux ne sont pas faits » : Xavier Bertrand se prépare à entrer en campagne, sans annoncer de date",
+      "sources": [
+        {
+          "titre": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230",
+          "media": "Le Figaro",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "programme",
+      "titre": "Gabriel Attal publie son courrier aux buralistes : pas de hausse de la fiscalité du tabac pendant cinq ans",
+      "sources": [
+        {
+          "titre": "Gabriel Attal et Sandra Diniz s'adressent aux buralistes",
+          "url": "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz",
+          "media": "Site de campagne de Gabriel Attal",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Budgets 2027 : le Conseil constitutionnel valide l'essentiel, dont la fiscalité des indemnités de licenciement, et censure la « taxe lapin »",
+      "sources": [
+        {
+          "titre": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"taxe lapin\" censurée",
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
+          "media": "LCP",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Sébastien Lecornu demande à chaque candidat de dire ce qu'il changerait « ligne par ligne » dans le budget 2027",
+      "sources": [
+        {
+          "titre": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"taxe lapin\" censurée",
+          "url": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
+          "media": "LCP",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Sabrina Roubache, ministre déléguée à l'Enseignement professionnel, quitte le gouvernement ; elle dit ne soutenir « personne »",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : La ministre déléguée à l'Enseignement professionnel a démissionné, elle annonce soutenir \"personne\"",
+          "url": "https://www.ladepeche.fr/2026/12/31/direct-presidentielle-2027-la-ministre-deleguee-a-lenseignement-professionnel-a-demissionne-emmanuel-macron-a-accepte-ce-depart-13726105.php",
+          "media": "La Dépêche",
+          "date": "2026-12-31"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "candidats": [
@@ -153,6 +437,38 @@
           "titre": "Henri Guaino sur CNews et Europe 1 : le vote Lisnard par défaut",
           "url": "https://www.politiquematin.fr/henri-guaino-cnews-europe-1-david-lisnard-30-decembre-2026",
           "media": "PolitiqueMatin",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "programme",
+      "titre": "Le RN promet plus de 300 euros d'économies par an sur l'énergie aux ménages ruraux et 3 000 euros via des hausses de salaire exonérées",
+      "sources": [
+        {
+          "titre": "«Plus de 300 euros d'économie par an» sur l'énergie : ce que le parti de Marine Le Pen promet aux ménages ruraux",
+          "url": "https://www.capital.fr/economie-politique/plus-de-300-euros-d-economie-par-an-sur-l-energie-ce-que-le-parti-de-marine-le-pen-promet-aux-menages-ruraux-1532983",
+          "media": "Capital",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "programme",
+      "titre": "En Guyane, Teddy Riner propose un fonds de développement pour l'outre-mer et se dit favorable à une activité minière légale",
+      "sources": [
+        {
+          "titre": "Teddy Riner en Guyane : sécurité, économie et développement au cœur de son programme présidentiel",
+          "url": "https://la1ere.franceinfo.fr/guyane/contenu-sans-titre-30-12-2026-1771862.html",
+          "media": "Guyane La 1ère",
           "date": "2026-12-30"
         }
       ]
