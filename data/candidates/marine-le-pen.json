@@ -8,7 +8,7 @@
   "couleur": "#0D2C54",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Candidature annoncée le 7 juillet 2026 au journal de 20 heures de TF1 (« Ce soir, je suis candidate à l'élection présidentielle »), quelques heures après sa condamnation en appel dans l'affaire des assistants parlementaires européens du FN ; elle a annoncé le même soir un pourvoi en cassation, qui suspend l'exécution de la peine, et a indiqué que Jordan Bardella mènerait campagne à ses côtés et serait son Premier ministre en cas de victoire. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » et examinera le pourvoi le 4 mars 2027, après avoir refusé le 16 décembre 2026 de transmettre ses questions prioritaires de constitutionnalité. Son éligibilité fait l'objet d'un débat juridique ; c'est le Conseil constitutionnel qui arrêtera la liste des candidats (quelques semaines avant le premier tour, avancé au 11 avril 2027). Slogan de campagne : « Pour la France, la Renaissance ». Dans Valeurs actuelles (daté du 3 décembre 2026), elle affirme qu'« il n'y a aucune chance » qu'elle ne soit pas candidate, maintient son intention de nommer Jordan Bardella à Matignon et annonce un gouvernement « d'union nationale » ouvert à d'autres formations que le RN. Le 16 décembre 2026, après le rejet de ses QPC par la Cour de cassation, elle a dit être candidate même « avec un boulet au pied », n'excluant plus de faire campagne sous bracelet électronique. Le 18 décembre, elle a déclaré ne voir « aucune raison pour l'instant » de retirer son pourvoi ; ses avocats doivent demander à la Cour de cassation un avis sur les conséquences d'une éventuelle cassation.",
+    "texte": "Candidature annoncée le 7 juillet 2026 au journal de 20 heures de TF1 (« Ce soir, je suis candidate à l'élection présidentielle »), quelques heures après sa condamnation en appel dans l'affaire des assistants parlementaires européens du FN ; elle a annoncé le même soir un pourvoi en cassation, qui suspend l'exécution de la peine, et a indiqué que Jordan Bardella mènerait campagne à ses côtés et serait son Premier ministre en cas de victoire. La Cour de cassation a indiqué pouvoir statuer « au plus tard début avril 2027 » et examinera le pourvoi le 4 mars 2027, après avoir refusé le 16 décembre 2026 de transmettre ses questions prioritaires de constitutionnalité. Son éligibilité fait l'objet d'un débat juridique ; c'est le Conseil constitutionnel qui arrêtera la liste des candidats (quelques semaines avant le premier tour, avancé au 11 avril 2027). Slogan de campagne : « Pour la France, la Renaissance ». Dans Valeurs actuelles (daté du 3 décembre 2026), elle affirme qu'« il n'y a aucune chance » qu'elle ne soit pas candidate, maintient son intention de nommer Jordan Bardella à Matignon et annonce un gouvernement « d'union nationale » ouvert à d'autres formations que le RN. Le 16 décembre 2026, après le rejet de ses QPC par la Cour de cassation, elle a dit être candidate même « avec un boulet au pied », n'excluant plus de faire campagne sous bracelet électronique. Le 18 décembre, elle a déclaré ne voir « aucune raison pour l'instant » de retirer son pourvoi ; ses avocats doivent demander à la Cour de cassation un avis sur les conséquences d'une éventuelle cassation. Au 31 décembre 2026, elle n'avait toujours pas obtenu le prêt bancaire de 10 691 775 euros recherché pour sa campagne, selon un courrier du trésorier du RN, Kévin Pfeffer, révélé par Le Monde et cité par 20 Minutes ; l'accord de principe de deux banques européennes annoncé le 10 novembre n'avait pas été signé.",
     "date": "2026-07-07",
     "sources": [
       {
@@ -76,6 +76,12 @@
         "url": "https://la1ere.franceinfo.fr/le-premier-tour-de-la-presidentielle-avance-au-10-avril-le-second-tour-au-24-avril-pour-les-outre-mer-1770119.html",
         "media": "Outre-mer La 1ère",
         "date": "2026-12-23"
+      },
+      {
+        "titre": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
+        "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
+        "media": "20 Minutes",
+        "date": "2026-12-31"
       }
     ]
   },
@@ -2143,5 +2149,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-31"
+  "derniereMiseAJour": "2027-01-01"
 }

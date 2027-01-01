@@ -1,7 +1,363 @@
 {
-  "miseAJour": "2026-12-31",
-  "periode": "2026-11-01/2026-12-31",
+  "miseAJour": "2027-01-01",
+  "periode": "2026-11-01/2027-01-01",
   "items": [
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "categorie": "candidature",
+      "titre": "Un retrait de Bruno Retailleau le 25 janvier est évoqué par des élus LR, selon La Dépêche ; son équipe répond : « Pour le moment, on continue »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : \"Je me suis trompé...\" Pourquoi Bruno Retailleau pourrait bientôt annoncer le retrait de sa candidature",
+          "url": "https://www.ladepeche.fr/2027/01/01/presidentielle-2027-je-me-suis-trompe-pourquoi-bruno-retailleau-pourrait-bientot-annoncer-le-retrait-de-sa-candidature-13726615.php",
+          "media": "La Dépêche du Midi",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Sur 80 milliards d'euros d'économies la première année, l'équipe de David Lisnard en destinerait 64 à des baisses de prélèvements et 16 au déficit",
+      "sources": [
+        {
+          "titre": "Xavier Melki sur CNEWS : où iraient les 80 milliards de Lisnard ?",
+          "url": "https://www.politiquematin.fr/xavier-melki-cnews-lisnard-economies-1er-janvier-2027",
+          "media": "Politique Matin",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "categorie": "ralliement",
+      "titre": "Boris Vallaud (PS) n'a « pas de doute » : François Hollande « finira par rejoindre » Raphaël Glucksmann",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101",
+          "media": "Le Figaro",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ],
+      "categorie": "candidature",
+      "titre": "Thierry Breton plaide pour un candidat unique du centre, attend des discussions fin janvier et n'annonce pas de candidature",
+      "sources": [
+        {
+          "titre": "Thierry Breton sur BFMTV veut un candidat unique au centre",
+          "url": "https://www.politiquematin.fr/thierry-breton-bfmtv-candidat-unique-1er-janvier-2027",
+          "media": "Politique Matin",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "Sébastien Lecornu juge « possible que le pire quinquennat de la Ve République soit le prochain », en réponse à Édouard Philippe",
+      "sources": [
+        {
+          "titre": "\"Il est possible que le pire quinquennat de la Ve République soit le prochain\" : depuis la Guyane, Sébastien Lecornu défend le bilan d'Emmanuel Macron",
+          "url": "https://www.franceinfo.fr/elections/il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-depuis-la-guyane-sebastien-lecornu-defend-le-bilan-d-emmanuel-macron_8352197.html",
+          "media": "franceinfo",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Cyberattaques : Sébastien Lecornu demande à l'Anssi de réévaluer la sécurité du vote électronique avant la présidentielle",
+      "sources": [
+        {
+          "titre": "DIRECT. Présidentielle 2027 : \"Il est possible que le pire quinquennat de la Ve République soit le prochain\", avertit Sébastien Lecornu",
+          "url": "https://www.ladepeche.fr/2027/01/01/direct-presidentielle-2027-presidentielle-il-est-possible-que-le-pire-quinquennat-de-la-ve-republique-soit-le-prochain-avertit-sebastien-lecornu-13727098.php",
+          "media": "La Dépêche du Midi",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "jean-luc-melenchon",
+        "marine-le-pen",
+        "david-lisnard",
+        "francois-hollande"
+      ],
+      "categorie": "autre",
+      "titre": "Réseaux sociaux : Jean-Luc Mélenchon creuse l'écart dans le baromètre BFMTV-Backbone, qui mesure la visibilité et non les intentions de vote",
+      "sources": [
+        {
+          "titre": "LE BAROMÈTRE DES RÉSEAUX. Grand vainqueur des fêtes, Jean-Luc Mélenchon distance ses deux principaux rivaux et François Hollande double Raphaël Glucksmann",
+          "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-barometre-des-reseaux-grand-vainqueur-des-fetes-jean-luc-melenchon-distance-ses-deux-principaux-rivaux-et-francois-hollande-double-raphael-glucksmann_AN-202701010041.html",
+          "media": "BFMTV",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "candidature",
+      "titre": "Marine Le Pen n'a toujours pas de prêt bancaire : le RN cherche 10,7 millions d'euros auprès de plusieurs dizaines de banques françaises",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
+          "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen",
+          "media": "20 Minutes",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "« Le moment des choix arrive » : Marine Le Pen présente ses vœux à cent jours du premier tour",
+      "sources": [
+        {
+          "titre": "\"Le moment des choix arrive\" : Marine Le Pen forme des vœux \"d'espérance\" à cent jours de la présidentielle",
+          "url": "https://www.franceinfo.fr/politique/marine-le-pen/video-le-moment-des-choix-arrive-marine-le-pen-forme-des-v-ux-d-esperance-a-cent-jours-de-la-presidentielle_8351768.html",
+          "media": "franceinfo",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "teddy-riner"
+      ],
+      "categorie": "international",
+      "titre": "Mediapart décrit les relations de Teddy Riner avec trois hommes qui ont été en contact avec le pouvoir russe, dont Marius Vizer",
+      "sources": [
+        {
+          "titre": "Les connexions russes de Teddy Riner",
+          "url": "https://www.mediapart.fr/journal/international/311226/les-connexions-russes-de-teddy-riner",
+          "media": "Mediapart",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Dans ses vœux, David Lisnard promet « une part obligatoire de capitalisation » pour les retraites, sans donner de chiffre",
+      "sources": [
+        {
+          "titre": "« Une part obligatoire de capitalisation » : ce que David Lisnard promet pour votre retraite dans ses vœux",
+          "url": "https://www.capital.fr/economie-politique/une-part-obligatoire-de-capitalisation-ce-que-david-lisnard-promet-pour-votre-retraite-dans-ses-voeux-1533006",
+          "media": "Capital",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "Zones à faibles émissions : Capital rappelle que David Lisnard promet de les supprimer par une loi, « au galop »",
+      "sources": [
+        {
+          "titre": "Voitures interdites en ville : David Lisnard promet de supprimer les zones à faibles émissions «au galop»",
+          "url": "https://www.capital.fr/auto/voitures-interdites-en-ville-david-lisnard-promet-de-supprimer-les-zones-a-faibles-emissions-au-galop-1532996",
+          "media": "Capital",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "À l'hôpital de Grasse, David Lisnard dit vouloir faire de la protection de l'enfance une priorité nationale",
+      "sources": [
+        {
+          "titre": "En visite à l'unité d'accueil enfants en danger du centre hospitalier de Grasse ce 31 décembre, David Lisnard veut faire de la protection de l'enfance une priorité nationale",
+          "url": "https://www.nicematin.com/societe/politique/en-visite-a-l-unite-d-accueil-enfants-en-danger-du-centre-hospitalier-de-grasse-ce-31-decembre-david-lisnard-veut-faire-de-la-protection-de-l-enfance-une-priorite-nationale-10784300",
+          "media": "Nice-Matin",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "programme",
+      "titre": "Santé mentale : Gabriel Attal publie son courrier aux psychologues et propose de prélever 2 % des revenus des réseaux sociaux en France",
+      "sources": [
+        {
+          "titre": "Gabriel Attal, Nicole Dubré-Chirat et Caroline Maistre s'adressent aux psychologues",
+          "url": "https://attalpresident.fr/actualites/psychologues-courrier-gabriel-attal-sante-mentale",
+          "media": "Site de campagne de Gabriel Attal",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "autre",
+      "titre": "« Et si en 2027 les choses se passaient bien ? » : Gabriel Attal présente des vœux sans annonce de programme",
+      "sources": [
+        {
+          "titre": "« Et si en 2027 les choses se passaient bien ? » : les vœux de Gabriel Attal",
+          "url": "https://attalpresident.fr/actualites/voeux-gabriel-attal-nouvelle-annee",
+          "media": "Site de campagne de Gabriel Attal",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "autre",
+      "titre": "En déplacement à Toulon, Édouard Philippe souhaite « une année où on remet un petit peu d'ordre dans nos comptes »",
+      "sources": [
+        {
+          "titre": "« Une année où on remet un petit peu d'ordre dans nos comptes » : le souhait pour 2027 d'Édouard Philippe en balade à Toulon ce 31 décembre",
+          "url": "https://www.nicematin.com/societe/une-annee-ou-on-remet-un-petit-peu-d-ordre-dans-nos-comptes-le-souhait-pour-2027-d-edouard-philippe-en-balade-a-toulon-ce-31-decembre-10784309",
+          "media": "Nice-Matin",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "autre",
+      "titre": "Dans ses vœux, Raphaël Glucksmann défend une « France libre » et présente le scrutin comme un choix entre « se soumettre ou se libérer »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101",
+          "media": "Le Figaro",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "jean-luc-melenchon",
+        "fabien-roussel"
+      ],
+      "categorie": "autre",
+      "titre": "Vœux d'Emmanuel Macron : « On en avait marre avant même qu'il commence », réagit Jean-Luc Mélenchon ; « Trop menti », écrit Fabien Roussel",
+      "sources": [
+        {
+          "titre": "\"Marre avant même qu'il commence\", \"merci\", \"trop comédien\"... Les réactions du monde politique aux derniers vœux d'Emmanuel Macron",
+          "url": "https://www.bfmtv.com/politique/elysee/marre-avant-meme-qu-il-commence-merci-trop-comedien-les-reactions-du-monde-politique-aux-derniers-v-ux-d-emmanuel-macron_AV-202701010159.html",
+          "media": "BFMTV",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Derniers vœux d'Emmanuel Macron : il reconnaît ne pas avoir « tout réussi » et se dit garant du scrutin face aux ingérences",
+      "sources": [
+        {
+          "titre": "\"Le vote est un acte de résistance\": pour ses derniers vœux, Emmanuel Macron défend son bilan et appelle à l'unité face à 2027",
+          "url": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son",
+          "media": "LCP",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "marine-le-pen"
+      ],
+      "categorie": "autre",
+      "titre": "La garantie émeutes, que Marine Le Pen veut supprimer, entre en vigueur le 1er janvier ; Sylvain Maillard (Renaissance) la juge « inacceptable »",
+      "sources": [
+        {
+          "titre": "Vos assurances paieront pour les émeutes dès janvier : même le macroniste Sylvain Maillard juge cela «inacceptable»",
+          "url": "https://www.capital.fr/economie-politique/vos-assurances-paieront-pour-les-emeutes-des-demain-meme-le-macroniste-sylvain-maillard-juge-cela-inacceptable-1532988",
+          "media": "Capital",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ],
+      "categorie": "autre",
+      "titre": "Donations : la loi de finances exonère les dons d'argent familiaux jusqu'à 70 000 euros pour la seule année 2027",
+      "sources": [
+        {
+          "titre": "Dons d'argent : vous pouvez donner 70 000 euros sans impôt en 2027, quel que soit votre âge, la loi est parue",
+          "url": "https://www.capital.fr/votre-argent/dons-d-argent-vous-pourrez-donner-70-000-euros-sans-impot-des-demain-quel-que-soit-votre-age-la-loi-est-parue-1532992",
+          "media": "Capital",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "L'État prévoit environ 356 millions d'euros pour organiser la présidentielle, 50 % de plus qu'en 2022, calcule Capital",
+      "sources": [
+        {
+          "titre": "Coût de la présidentielle 2027 : 356 millions d'euros prévus",
+          "url": "https://www.capital.fr/economie-politique/cout-de-la-presidentielle-2027-356-millions-d-euros-prevus-1532980",
+          "media": "Capital",
+          "date": "2026-12-31"
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "candidats": [

@@ -1828,7 +1828,7 @@
         ],
         "factCheck": {
           "verdict": "non-verifie",
-          "analyse": "Les droits de succession et de donation ont rapporté 21,1 Md€ en 2025, dont 16,1 Md€ pour les successions (FIPECO). Selon l'Insee cité par LCP, 85 % des héritages sont déjà exonérés, notamment grâce à l'abattement de 100 000 € par parent et par enfant. Aucun chiffrage indépendant de la mesure n'a été trouvé à la date de mise à jour.",
+          "analyse": "Les droits de succession et de donation ont rapporté 21,1 Md€ en 2025, dont 16,1 Md€ pour les successions (FIPECO). Selon l'Insee cité par LCP, 85 % des héritages sont déjà exonérés, notamment grâce à l'abattement de 100 000 € par parent et par enfant. Aucun chiffrage indépendant de la mesure n'a été trouvé à la date de mise à jour. À titre de comparaison, la loi de finances pour 2027 exonère déjà, pour la seule année 2027, les dons familiaux de sommes d'argent jusqu'à 70 000 € par donateur, dans la limite de 300 000 € par bénéficiaire.",
           "sources": [
             {
               "titre": "Les impôts sur le patrimoine des ménages",
@@ -1841,6 +1841,12 @@
               "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
               "media": "LCP",
               "date": "2026-12-21"
+            },
+            {
+              "titre": "Dons d'argent : vous pouvez donner 70 000 euros sans impôt en 2027, quel que soit votre âge, la loi est parue",
+              "url": "https://www.capital.fr/votre-argent/dons-d-argent-vous-pourrez-donner-70-000-euros-sans-impot-des-demain-quel-que-soit-votre-age-la-loi-est-parue-1532992",
+              "media": "Capital",
+              "date": "2026-12-31"
             }
           ]
         }
@@ -1869,5 +1875,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-27"
+  "derniereMiseAJour": "2027-01-01"
 }
