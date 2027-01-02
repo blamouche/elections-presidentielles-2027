@@ -8,9 +8,15 @@
   "couleur": "#7B3F61",
   "statutCandidature": "declare",
   "candidature": {
-    "texte": "Déclarée le 14 octobre 2026 dans la Grande Matinale de France Inter (« Je ne peux pas continuer à regarder mon pays s'effondrer »), puis dans une vidéo sur les réseaux sociaux. Elle présente une « candidature de rassemblement » visant les « orphelins de la politique », portée par le mouvement « Nous sommes la France » lancé fin août-début septembre 2026, qui revendique 60 000 sympathisants (chiffre non vérifié). Elle se réclame de la « gauche républicaine » et du gaullisme social ; Jean-Pierre Chevènement lui a apporté son soutien fin octobre 2026. Le 1er novembre 2026, elle revendiquait 174 promesses de parrainage de maires sur les 500 requis (déclaratif). LCP la classe parmi les candidats déclarés issus de la société civile. Le 17 décembre 2026 sur franceinfo, elle a affirmé avoir réuni 320 des 500 parrainages nécessaires. Le 20 décembre sur BFMTV, elle en revendiquait 324, ainsi que 12 000 militants actifs (chiffres déclaratifs).",
+    "texte": "Déclarée le 14 octobre 2026 dans la Grande Matinale de France Inter (« Je ne peux pas continuer à regarder mon pays s'effondrer »), puis dans une vidéo sur les réseaux sociaux. Elle présente une « candidature de rassemblement » visant les « orphelins de la politique », portée par le mouvement « Nous sommes la France » lancé fin août-début septembre 2026, qui revendique 60 000 sympathisants (chiffre non vérifié). Elle se réclame de la « gauche républicaine » et du gaullisme social ; Jean-Pierre Chevènement lui a apporté son soutien fin octobre 2026. Le 1er novembre 2026, elle revendiquait 174 promesses de parrainage de maires sur les 500 requis (déclaratif). LCP la classe parmi les candidats déclarés issus de la société civile. Le 17 décembre 2026 sur franceinfo, elle a affirmé avoir réuni 320 des 500 parrainages nécessaires. Le 20 décembre sur BFMTV, elle en revendiquait 324, ainsi que 12 000 militants actifs (chiffres déclaratifs). Le 1er janvier 2027, La Dépêche faisait état de 325 promesses de parrainage ; Thierry Cotelle, président du MRC, est l'un de ses porte-parole.",
     "date": "2026-10-14",
     "sources": [
+      {
+        "titre": "Présidentielle 2027 : Thierry Cotelle, un Toulousain dans l'équipe de Natacha Polony",
+        "url": "https://www.ladepeche.fr/2027/01/01/presidentielle-2027-thierry-cotelle-un-toulousain-dans-lequipe-de-natacha-polony-13727273.php",
+        "media": "La Dépêche du Midi",
+        "date": "2027-01-01"
+      },
       {
         "titre": "Natacha Polony annonce sa candidature à l'élection présidentielle",
         "url": "https://lcp.fr/actualites/natacha-polony-annonce-sa-candidature-a-l-election-presidentielle-443808",
@@ -792,5 +798,5 @@
       }
     ]
   },
-  "derniereMiseAJour": "2026-12-22"
+  "derniereMiseAJour": "2027-01-02"
 }

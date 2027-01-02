@@ -1733,8 +1733,51 @@
             }
           ]
         }
+      },
+      {
+        "id": "taxis-vtc-robotaxis",
+        "theme": "territoires-services-publics",
+        "type": "proposition",
+        "titre": "Donner aux villes un pouvoir sur les VTC et réguler les robotaxis",
+        "description": "Dans un courrier aux chauffeurs de taxi daté du 11 décembre 2026 et publié le 1er janvier 2027, cosigné par Antoine Armand, maire d'Annecy, il propose d'appliquer pleinement la loi du 25 juin 2026 contre la fraude des plateformes, de donner aux villes la main sur les VTC, de créer des zones dédiées autour des gares et des aéroports, de maintenir la distinction entre taxis et VTC et de contrôler l'obtention des licences de robotaxis. Il veut aussi ouvrir une réflexion sur le transport sanitaire et le rôle des complémentaires santé.",
+        "chiffres": [
+          "Aucun chiffrage donné"
+        ],
+        "date": "2026-12-11",
+        "sources": [
+          {
+            "titre": "Gabriel Attal et Antoine Armand s'adressent aux chauffeurs de taxi",
+            "url": "https://attalpresident.fr/actualites/taxis-courrier-gabriel-attal-antoine-armand",
+            "media": "Site de campagne de Gabriel Attal",
+            "date": "2027-01-01"
+          }
+        ],
+        "factCheck": {
+          "verdict": "non-verifie",
+          "analyse": "La loi citée existe : la loi n° 2026-534 du 25 juin 2026 interdit de prêter une inscription au registre des VTC et alourdit les sanctions. Mais les obligations de contrôle des plateformes peuvent n'entrer en vigueur que le 1er décembre 2027 au plus tard, selon L'Officiel des métiers. Le courrier ne précise pas quel pouvoir les villes obtiendraient sur les VTC. Aucune évaluation indépendante n'a été trouvée au 2 janvier 2027.",
+          "sources": [
+            {
+              "titre": "Taxis, VTC : la loi anti-fraudes est parue",
+              "url": "https://www.lofficieldesmetiers.fr/vtc-bientot-la-fin-des-gestionnaires-de-flotte-ou-du-rattachement-des-chauffeurs/",
+              "media": "L'Officiel des métiers",
+              "date": "2026-06-26"
+            },
+            {
+              "titre": "La lutte contre les fraudes est renforcée dans le secteur des VTC",
+              "url": "https://www.legisocial.fr/actualites-sociales/8016-lutte-contre-fraudes-renforcee-secteur-vtc.html",
+              "media": "LégiSocial",
+              "date": "2026-07-13"
+            },
+            {
+              "titre": "Gabriel Attal et Antoine Armand s'adressent aux chauffeurs de taxi",
+              "url": "https://attalpresident.fr/actualites/taxis-courrier-gabriel-attal-antoine-armand",
+              "media": "Site de campagne de Gabriel Attal",
+              "date": "2027-01-01"
+            }
+          ]
+        }
       }
     ]
   },
-  "derniereMiseAJour": "2027-01-01"
+  "derniereMiseAJour": "2027-01-02"
 }

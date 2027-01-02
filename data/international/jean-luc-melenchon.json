@@ -1,6 +1,6 @@
 {
   "id": "jean-luc-melenchon",
-  "derniereMiseAJour": "2026-12-30",
+  "derniereMiseAJour": "2027-01-02",
   "resume": "Jean-Luc Mélenchon veut que la France « prenne la tête du camp de la paix » : sortie de l'OTAN par étapes, confrontation assumée avec les règles européennes sans sortie de l'UE, et recherche d'une issue négociée en Ukraine. Son programme 2027 (« L'Avenir en commun », 6 novembre 2026) ajoute la protection du Groenland et le rejet de l'objectif de 5 % du PIB pour la défense demandé par les États-Unis. Ses propos du 7 novembre 2026 sur la consultation des habitants du Donbass ont été contestés par le gouvernement français et par la diplomatie ukrainienne.",
   "axes": {
     "europe": {
@@ -192,9 +192,21 @@
     "proche-orient": {
       "position": 2,
       "titre": "Sanctions, embargo et escorte des flottilles pour Gaza",
-      "resume": "Le programme « L'Avenir en commun » prévoit des sanctions contre le gouvernement de Benjamin Netanyahou, la suspension de l'accord d'association UE-Israël et un embargo sur les armes. Au meeting du Bourget (7 novembre 2026), il promet d'agir « frontalement au secours des Palestiniens » et déclare que des navires français escorteraient au besoin les flottilles civiles. Le programme défend la souveraineté de l'État de Palestine sur les territoires occupés depuis 1967 et envisage aussi un « État binational égalitaire ».",
-      "date": "2026-11-07",
+      "resume": "Le programme « L'Avenir en commun » prévoit des sanctions contre le gouvernement de Benjamin Netanyahou, la suspension de l'accord d'association UE-Israël et un embargo sur les armes. Au meeting du Bourget (7 novembre 2026), il promet d'agir « frontalement au secours des Palestiniens » et déclare que des navires français escorteraient au besoin les flottilles civiles. Le programme défend la souveraineté de l'État de Palestine sur les territoires occupés depuis 1967 et envisage aussi un « État binational égalitaire ». Dans la nuit du 1er au 2 janvier 2027, il condamne la reprise des frappes américaines et israéliennes contre l'Iran, y voit un risque d'« engrenage destructeur » et demande que la France marque « sans ambiguïté sa distance ».",
+      "date": "2027-01-02",
       "sources": [
+        {
+          "titre": "DIRECT. Guerre en Iran : Donald Trump confirme la reprise des frappes, Téhéran riposte et demande une réunion d'urgence de l'ONU",
+          "url": "https://www.ladepeche.fr/2027/01/02/direct-guerre-en-iran-donald-trump-confirme-la-reprise-des-frappes-teheran-riposte-et-demande-une-reunion-durgence-de-lonu-13728406.php",
+          "media": "La Dépêche du Midi",
+          "date": "2027-01-02"
+        },
+        {
+          "titre": "Frappes en Iran: Jean-Luc Mélenchon condamne la reprise des \"activités d'agressions militaires\" d'Israël et des États-Unis",
+          "url": "https://www.bfmtv.com/politique/video-frappes-en-iran-jean-luc-melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-israel-et-des-etats-unis_VN-202701020052.html",
+          "media": "BFMTV",
+          "date": "2027-01-02"
+        },
         {
           "titre": "Mélenchon promet d'agir « frontalement » contre Israël, l'ambassadeur israélien le renvoie à ses prédécesseurs fascistes",
           "url": "https://www.i24news.tv/fr/actu/france/artc-melenchon-promet-d-agir-frontalement-contre-la-politique-israelienne-s-il-est-elu",

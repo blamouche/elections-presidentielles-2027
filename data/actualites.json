@@ -1,7 +1,255 @@
 {
-  "miseAJour": "2027-01-01",
-  "periode": "2026-11-01/2027-01-01",
+  "miseAJour": "2027-01-02",
+  "periode": "2026-11-01/2027-01-02",
   "items": [
+    {
+      "date": "2027-01-02",
+      "candidats": [
+        "david-lisnard",
+        "bruno-retailleau"
+      ],
+      "categorie": "ralliement",
+      "titre": "Daniel Fasquelle, vice-président de LR et trésorier de campagne de Bruno Retailleau, rallie David Lisnard et appelle son parti à le suivre",
+      "sources": [
+        {
+          "titre": "« Plus de temps à perdre, faisons bloc derrière David Lisnard… » : Daniel Fasquelle annonce son ralliement en appelant les LR à le suivre",
+          "url": "https://www.lefigaro.fr/elections/presidentielles/plus-de-temps-a-perdre-faisons-bloc-derriere-david-lisnard-daniel-fasquelle-annonce-son-ralliement-en-appelant-les-lr-a-le-suivre-20270102",
+          "media": "Le Figaro",
+          "date": "2027-01-02"
+        },
+        {
+          "titre": "« David Lisnard a nettement creusé l'écart dans les sondages » : le vice-président des Républicains lâche Bruno Retailleau",
+          "url": "https://www.leprogres.fr/elections/2027/01/02/david-lisnard-a-nettement-creuse-l-ecart-dans-les-sondages-le-vice-president-des-republicains-lache-bruno-retailleau",
+          "media": "Le Progrès",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "candidats": [
+        "jean-luc-melenchon"
+      ],
+      "categorie": "international",
+      "titre": "Frappes américaines et israéliennes en Iran : Jean-Luc Mélenchon les condamne et demande que la France marque « sans ambiguïté sa distance »",
+      "sources": [
+        {
+          "titre": "DIRECT. Guerre en Iran : Donald Trump confirme la reprise des frappes, Téhéran riposte et demande une réunion d'urgence de l'ONU",
+          "url": "https://www.ladepeche.fr/2027/01/02/direct-guerre-en-iran-donald-trump-confirme-la-reprise-des-frappes-teheran-riposte-et-demande-une-reunion-durgence-de-lonu-13728406.php",
+          "media": "La Dépêche du Midi",
+          "date": "2027-01-02"
+        },
+        {
+          "titre": "Frappes en Iran: Jean-Luc Mélenchon condamne la reprise des \"activités d'agressions militaires\" d'Israël et des États-Unis",
+          "url": "https://www.bfmtv.com/politique/video-frappes-en-iran-jean-luc-melenchon-condamne-la-reprise-des-activites-d-agressions-militaires-d-israel-et-des-etats-unis_VN-202701020052.html",
+          "media": "BFMTV",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "candidats": [
+        "raphael-glucksmann"
+      ],
+      "categorie": "international",
+      "titre": "Raphaël Glucksmann est attendu en Estonie du 2 au 4 janvier ; il doit s'exprimer le 3 à Narva, à la frontière russe",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : pourquoi Raphaël Glucksmann a-t-il choisi l'Estonie pour sa rentrée politique ?",
+          "url": "https://www.cnews.fr/france/2027-01-02/presidentielle-2027-pourquoi-raphael-glucksmann-t-il-choisi-lestonie-pour-sa",
+          "media": "CNews",
+          "date": "2027-01-02"
+        },
+        {
+          "titre": "Cyberattaques, agenda législatif, présidentielle: les enjeux de la rentrée politique",
+          "url": "https://lcp.fr/actualites/cyberattaques-agenda-legislatif-presidentielle-les-enjeux-de-la-rentree-politique-447494",
+          "media": "LCP",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "candidats": [
+        "edouard-philippe"
+      ],
+      "categorie": "programme",
+      "titre": "Édouard Philippe doit présenter mardi 5 janvier ses propositions sur les finances publiques, puis inaugurer son QG au Havre",
+      "sources": [
+        {
+          "titre": "Cyberattaques, agenda législatif, présidentielle: les enjeux de la rentrée politique",
+          "url": "https://lcp.fr/actualites/cyberattaques-agenda-legislatif-presidentielle-les-enjeux-de-la-rentree-politique-447494",
+          "media": "LCP",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "candidats": [
+        "xavier-bertrand"
+      ],
+      "categorie": "candidature",
+      "titre": "Xavier Bertrand pourrait annoncer sa candidature en janvier ; il se voit comme un candidat « à la place », pas « de plus »",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : un candidat \"à la place, pas un de plus...\" Pourquoi Xavier Bertrand veut-il annoncer sa candidature dans les prochains jours ?",
+          "url": "https://www.ladepeche.fr/2027/01/02/presidentielle-2027-un-candidat-a-la-place-pas-un-de-plus-pourquoi-xavier-bertrand-veut-il-annoncer-sa-candidature-dans-les-prochains-jours-13727395.php",
+          "media": "La Dépêche du Midi",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "candidats": [
+        "jordan-bardella"
+      ],
+      "categorie": "autre",
+      "titre": "Mediapart publie une enquête sur les partages du compte X de Jordan Bardella ; il nie être l'auteur des messages antisémites révélés en septembre",
+      "sources": [
+        {
+          "titre": "Jordan Bardella piégé par ses propres partages sur X",
+          "url": "https://www.mediapart.fr/journal/france/020127/jordan-bardella-piege-par-ses-propres-partages-sur-x",
+          "media": "Mediapart",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "candidats": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "categorie": "sondage",
+      "titre": "À cent jours du vote, le compilateur du HuffPost place Marine Le Pen au-dessus de 31 % et Jean-Luc Mélenchon entre 17 et 19 %",
+      "sources": [
+        {
+          "titre": "Tous les sondages de la présidentielle 2027 agrégés dans notre compilateur à 100 jours du premier tour",
+          "url": "https://www.huffingtonpost.fr/politique/article/tous-les-sondages-de-la-presidentielle-2027-agreges-dans-notre-compilateur-a-100-jours-du-premier-tour_381911.html",
+          "media": "Le HuffPost",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Le remaniement est repoussé à fin février : les ministres engagés dans la campagne restent au gouvernement jusque-là",
+      "sources": [
+        {
+          "titre": "Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février",
+          "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html",
+          "media": "franceinfo",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "candidats": [],
+      "categorie": "autre",
+      "titre": "Temps de parole : l'Arcom doit revoir son calendrier après l'avancement du scrutin ; les premières règles s'appliquent le 4 janvier",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : l'Arcom contrainte de revoir son calendrier de contrôle des temps de parole à la télévision et à la radio",
+          "url": "https://entrevue.fr/politique/presidentielle-2027/presidentielle-2027-larcom-contrainte-de-revoir-son-calendrier-de-controle/",
+          "media": "Entrevue",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "david-lisnard"
+      ],
+      "categorie": "programme",
+      "titre": "CSG sur les salaires : le porte-parole de David Lisnard promet une baisse « tout de suite », mais le taux visé varie selon les interventions",
+      "sources": [
+        {
+          "titre": "Votre salaire net augmenterait « tout de suite » si David Lisnard est élu, promet son porte-parole Xavier Melki",
+          "url": "https://www.capital.fr/economie-politique/votre-salaire-net-augmenterait-tout-de-suite-si-david-lisnard-est-elu-promet-son-porte-parole-xavier-melki-1533009",
+          "media": "Capital",
+          "date": "2027-01-01"
+        },
+        {
+          "titre": "Contribution sociale généralisée (CSG)",
+          "url": "https://www.lafinancepourtous.com/decryptages/finance-perso/revenus-et-fiscalite/csg/",
+          "media": "La finance pour tous",
+          "date": "2026"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "gabriel-attal"
+      ],
+      "categorie": "programme",
+      "titre": "Gabriel Attal publie son courrier aux taxis : pouvoir des villes sur les VTC et contrôle des licences de robotaxis",
+      "sources": [
+        {
+          "titre": "Gabriel Attal et Antoine Armand s'adressent aux chauffeurs de taxi",
+          "url": "https://attalpresident.fr/actualites/taxis-courrier-gabriel-attal-antoine-armand",
+          "media": "Site de campagne de Gabriel Attal",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "natacha-polony"
+      ],
+      "categorie": "candidature",
+      "titre": "Natacha Polony revendique 325 promesses de parrainage sur les 500 requises, rapporte La Dépêche",
+      "sources": [
+        {
+          "titre": "Présidentielle 2027 : Thierry Cotelle, un Toulousain dans l'équipe de Natacha Polony",
+          "url": "https://www.ladepeche.fr/2027/01/01/presidentielle-2027-thierry-cotelle-un-toulousain-dans-lequipe-de-natacha-polony-13727273.php",
+          "media": "La Dépêche du Midi",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "categorie": "autre",
+      "titre": "Le RN renvoie à janvier la présentation de son programme ; Marine Le Pen attendue le 12 à Paris et le 16 à Vannes",
+      "sources": [
+        {
+          "titre": "Programme, tandem Le Pen-Bardella, rythme : en janvier, le RN à l'épreuve de l'accélération",
+          "url": "https://www.lopinion.fr/politique/programme-tandem-le-pen-bardella-rythme-en-janvier-le-rn-a-lepreuve-de-lacceleration",
+          "media": "L'Opinion",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "candidats": [
+        "eric-zemmour"
+      ],
+      "categorie": "programme",
+      "titre": "Sarah Knafo (Reconquête) dénonce « plus de 14 milliards » d'aide au développement ; le montant était de 13 milliards en 2025, selon un rapport du Sénat",
+      "sources": [
+        {
+          "titre": "« La générosité commencera chez nous » : Sarah Knafo s'attaque aux 14 milliards d'euros d'aide au développement",
+          "url": "https://www.capital.fr/economie-politique/la-generosite-commencera-chez-nous-sarah-knafo-s-attaque-aux-14-milliards-d-euros-d-aide-au-developpement-1533014",
+          "media": "Capital",
+          "date": "2027-01-01"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "candidats": [
